@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:text="@string/enc_titulo"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/enc_pregunta"
+            android:textSize="18sp" />
+
+        <!-- RadioGroup: solo permite marcar UNA calificación -->
+        <RadioGroup
+            android:id="@+id/rg_calificacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:id="@+id/rb_excelente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/enc_excelente" />
+
+            <RadioButton
+                android:id="@+id/rb_bueno"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/enc_bueno" />
+
+            <RadioButton
+                android:id="@+id/rb_regular"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/enc_regular" />
+
+            <RadioButton
+                android:id="@+id/rb_malo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/enc_malo" />
+        </RadioGroup>
+
+        <EditText
+            android:id="@+id/txt_comentario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:autofillHints=""
+            android:hint="@string/enc_hint_comentario"
+            android:inputType="textCapSentences" />
+
+        <Button
+            android:id="@+id/btn_enviar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/enc_enviar" />
+
+        <TextView
+            android:id="@+id/lbl_resumen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textSize="17sp" />
+
+        <Button
+            android:id="@+id/btn_volver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/btn_volver" />
+    </LinearLayout>
+</ScrollView>

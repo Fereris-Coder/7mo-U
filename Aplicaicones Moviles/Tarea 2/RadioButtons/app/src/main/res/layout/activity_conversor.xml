@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:text="@string/conv_titulo"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/conv_tipo"
+            android:textSize="18sp" />
+
+        <RadioGroup
+            android:id="@+id/rg_tipo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rb_longitud"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/conv_longitud" />
+
+            <RadioButton
+                android:id="@+id/rb_peso"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/conv_peso" />
+
+            <RadioButton
+                android:id="@+id/rb_temperatura"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.3"
+                android:text="@string/conv_temperatura" />
+        </RadioGroup>
+
+        <!-- Campos de LONGITUD (ocultos hasta elegir la opción) -->
+        <EditText
+            android:id="@+id/txt_metros"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:autofillHints=""
+            android:hint="@string/conv_hint_metros"
+            android:inputType="numberDecimal"
+            android:visibility="gone" />
+
+        <!-- Campos de PESO -->
+        <EditText
+            android:id="@+id/txt_kg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:autofillHints=""
+            android:hint="@string/conv_hint_kg"
+            android:inputType="numberDecimal"
+            android:visibility="gone" />
+
+        <!-- Campos de TEMPERATURA (acepta negativos) -->
+        <EditText
+            android:id="@+id/txt_celsius"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:autofillHints=""
+            android:hint="@string/conv_hint_celsius"
+            android:inputType="numberDecimal|numberSigned"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btn_convertir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/conv_convertir"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/lbl_resultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btn_volver"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/btn_volver" />
+    </LinearLayout>
+</ScrollView>

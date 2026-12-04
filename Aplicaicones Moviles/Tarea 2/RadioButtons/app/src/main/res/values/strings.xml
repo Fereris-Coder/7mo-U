@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">RadioButtons</string>
+
+    <!-- Menú principal -->
+    <string name="menu_titulo">Semana 2: RadioButtons</string>
+    <string name="menu_autor">Felipe Renato Ricaurte Solis · Aplicaciones Móviles</string>
+    <string name="btn_encuesta">1. Encuesta de Satisfacción</string>
+    <string name="btn_tema">2. Selector de Tema</string>
+    <string name="btn_quiz">3. Quiz Simple</string>
+    <string name="btn_propina">4. Calculadora de Propinas</string>
+    <string name="btn_conversor">5. Conversor de Unidades</string>
+    <string name="btn_volver">Volver al menú</string>
+
+    <!-- 1. Encuesta -->
+    <string name="enc_titulo">Encuesta de Satisfacción</string>
+    <string name="enc_pregunta">¿Cómo califica nuestro servicio?</string>
+    <string name="enc_excelente">Excelente</string>
+    <string name="enc_bueno">Bueno</string>
+    <string name="enc_regular">Regular</string>
+    <string name="enc_malo">Malo</string>
+    <string name="enc_hint_comentario">Comentario (opcional)</string>
+    <string name="enc_enviar">Enviar calificación</string>
+
+    <!-- 2. Tema -->
+    <string name="tema_titulo">Selector de Tema</string>
+    <string name="tema_pregunta">Elija el tema de la aplicación:</string>
+    <string name="tema_claro">Claro</string>
+    <string name="tema_oscuro">Oscuro</string>
+    <string name="tema_sistema">Sistema (según el teléfono)</string>
+    <string name="tema_aplicar">Aplicar tema</string>
+
+    <!-- 3. Quiz -->
+    <string name="quiz_titulo">Quiz: Desarrollo Android</string>
+    <string name="quiz_p1">1. ¿Qué lenguaje recomienda Google para Android?</string>
+    <string name="quiz_p1_a">Kotlin</string>
+    <string name="quiz_p1_b">Python</string>
+    <string name="quiz_p1_c">PHP</string>
+    <string name="quiz_p2">2. ¿Qué control agrupa RadioButtons para que solo uno se seleccione?</string>
+    <string name="quiz_p2_a">LinearLayout</string>
+    <string name="quiz_p2_b">RadioGroup</string>
+    <string name="quiz_p2_c">CheckBox</string>
+    <string name="quiz_p3">3. ¿Qué objeto se usa para abrir otra Activity?</string>
+    <string name="quiz_p3_a">Bundle</string>
+    <string name="quiz_p3_b">Toast</string>
+    <string name="quiz_p3_c">Intent</string>
+    <string name="quiz_p4">4. ¿En qué archivo se registran las Activities?</string>
+    <string name="quiz_p4_a">AndroidManifest.xml</string>
+    <string name="quiz_p4_b">strings.xml</string>
+    <string name="quiz_p4_c">build.gradle.kts</string>
+    <string name="quiz_p5">5. ¿Qué propiedad indica el RadioButton marcado en un RadioGroup?</string>
+    <string name="quiz_p5_a">isChecked</string>
+    <string name="quiz_p5_b">checkedRadioButtonId</string>
+    <string name="quiz_p5_c">selectedItem</string>
+    <string name="quiz_calificar">Calificar</string>
+    <string name="quiz_reiniciar">Reiniciar</string>
+
+    <!-- 4. Propina -->
+    <string name="prop_titulo">Calculadora de Propinas</string>
+    <string name="prop_hint_monto">Monto de la cuenta ($)</string>
+    <string name="prop_porcentaje">Porcentaje de propina:</string>
+    <string name="prop_10">10 %</string>
+    <string name="prop_15">15 %</string>
+    <string name="prop_20">20 %</string>
+    <string name="prop_calcular">Calcular propina</string>
+
+    <!-- 5. Conversor -->
+    <string name="conv_titulo">Conversor de Unidades</string>
+    <string name="conv_tipo">Tipo de conversión:</string>
+    <string name="conv_longitud">Longitud</string>
+    <string name="conv_peso">Peso</string>
+    <string name="conv_temperatura">Temperatura</string>
+    <string name="conv_hint_metros">Valor en metros (m)</string>
+    <string name="conv_hint_kg">Valor en kilogramos (kg)</string>
+    <string name="conv_hint_celsius">Valor en grados Celsius (°C)</string>
+    <string name="conv_convertir">Convertir</string>
+</resources>

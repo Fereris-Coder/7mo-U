@@ -1,0 +1,237 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>Calculadora Básica</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="abrirHistorial(true)">
+        Historial
+        <ion-badge color="light" class="ion-margin-start">
+          {{ historial.length }}
+        </ion-badge>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="calc-content ion-padding">
+  <div class="calc-wrapper">
+    <ion-card class="display-card">
+      <ion-card-content>
+        <div class="expression-row">
+          <ion-note class="expression-text">
+            {{ expresion || 'Listo para operar' }}
+          </ion-note>
+        </div>
+        <ion-input
+          class="display-input"
+          [value]="displayValue"
+          [readonly]="true"
+          aria-label="Pantalla de resultados">
+        </ion-input>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-grid class="keypad-grid">
+      <ion-row>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="danger" (click)="limpiar()">
+            CE
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="medium" (click)="borrarUltimo()">
+            &lt;-
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="tertiary" (click)="raizCuadrada()">
+            √x
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button
+            expand="block"
+            shape="round"
+            color="tertiary"
+            [fill]="operador === '^' ? 'outline' : 'solid'"
+            (click)="seleccionarOperacion('^')">
+            xʸ
+          </ion-button>
+        </ion-col>
+      </ion-row>
+
+      <ion-row>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('7')">
+            7
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('8')">
+            8
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('9')">
+            9
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button
+            expand="block"
+            shape="round"
+            color="warning"
+            [fill]="operador === '÷' ? 'outline' : 'solid'"
+            (click)="seleccionarOperacion('÷')">
+            ÷
+          </ion-button>
+        </ion-col>
+      </ion-row>
+
+      <ion-row>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('4')">
+            4
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('5')">
+            5
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('6')">
+            6
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button
+            expand="block"
+            shape="round"
+            color="warning"
+            [fill]="operador === '×' ? 'outline' : 'solid'"
+            (click)="seleccionarOperacion('×')">
+            ×
+          </ion-button>
+        </ion-col>
+      </ion-row>
+
+      <ion-row>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('1')">
+            1
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('2')">
+            2
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('3')">
+            3
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button
+            expand="block"
+            shape="round"
+            color="warning"
+            [fill]="operador === '-' ? 'outline' : 'solid'"
+            (click)="seleccionarOperacion('-')">
+            −
+          </ion-button>
+        </ion-col>
+      </ion-row>
+
+      <ion-row>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="medium" (click)="cambiarSigno()">
+            ±
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarNumero('0')">
+            0
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button expand="block" shape="round" color="light" (click)="ingresarDecimal()">
+            .
+          </ion-button>
+        </ion-col>
+        <ion-col size="3">
+          <ion-button
+            expand="block"
+            shape="round"
+            color="warning"
+            [fill]="operador === '+' ? 'outline' : 'solid'"
+            (click)="seleccionarOperacion('+')">
+            +
+          </ion-button>
+        </ion-col>
+      </ion-row>
+
+      <ion-row>
+        <ion-col size="12">
+          <ion-button expand="block" shape="round" color="success" (click)="calcular()">
+            =
+          </ion-button>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </div>
+
+  <ion-modal [isOpen]="mostrarHistorial" (didDismiss)="abrirHistorial(false)">
+    <ng-template>
+      <ion-header>
+        <ion-toolbar color="primary">
+          <ion-title>Historial de Operaciones</ion-title>
+          <ion-buttons slot="end">
+            <ion-button (click)="abrirHistorial(false)">Cerrar</ion-button>
+          </ion-buttons>
+        </ion-toolbar>
+      </ion-header>
+
+      <ion-content class="ion-padding">
+        <ion-list *ngIf="historial.length > 0; else sinHistorial">
+          <ion-item
+            button
+            *ngFor="let item of historial"
+            (click)="usarResultadoHistorial(item)">
+            <ion-label>
+              <h3>{{ item.expresion }}</h3>
+              <p>{{ item.hora }}</p>
+            </ion-label>
+            <ion-badge slot="end" color="primary">
+              = {{ item.resultado }}
+            </ion-badge>
+          </ion-item>
+        </ion-list>
+
+        <ng-template #sinHistorial>
+          <div class="empty-history">
+            <ion-note>Aún no has realizado operaciones.</ion-note>
+          </div>
+        </ng-template>
+
+        <ion-button
+          *ngIf="historial.length > 0"
+          expand="block"
+          color="danger"
+          fill="outline"
+          class="ion-margin-top"
+          (click)="confirmarLimpiarHistorial()">
+          Limpiar historial
+        </ion-button>
+      </ion-content>
+    </ng-template>
+  </ion-modal>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar>
+    <ion-title size="small" class="footer-title">
+      UNIANDES · Aplicaciones Móviles · Semana 5
+    </ion-title>
+  </ion-toolbar>
+</ion-footer>

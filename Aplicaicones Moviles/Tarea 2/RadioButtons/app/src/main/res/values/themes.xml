@@ -1,0 +1,5 @@
+<resources>
+    <!-- DayNight: permite que el Selector de Tema cambie entre claro y oscuro -->
+    <style name="Base.Theme.RadioButtons" parent="Theme.Material3.DayNight.NoActionBar" />
+    <style name="Theme.RadioButtons" parent="Base.Theme.RadioButtons" />
+</resources>

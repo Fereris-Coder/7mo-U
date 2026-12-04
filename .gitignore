@@ -1,0 +1,53 @@
+# ==============================================================================
+# 7mo Semestre UNIANDES — .gitignore
+# Excluye grabaciones pesadas (>100MB rechazadas por GitHub), builds y secretos
+# ==============================================================================
+
+# Grabaciones de clases y multimedia pesada (respaldadas en OneDrive / SharePoint)
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.wmv
+*.mp3
+*.wav
+
+# Archivos comprimidos y binarios pesados
+Recordings.zip
+*.rar
+*.7z
+*.apk
+*.aab
+
+# Sub-repositorios independientes
+Vinculacion/municipio-ibarra-frontend/
+Vinculacion/Vinculacion_RestServe_Entregar/Vinculacion_RestServer/
+
+# Dependencias, builds y cachés de desarrollo
+node_modules/
+.next/
+dist/
+build/
+out/
+.angular/
+.ionic/
+.gradle/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secretos y variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Temporales de Office y sistema operativo
+~$*
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store

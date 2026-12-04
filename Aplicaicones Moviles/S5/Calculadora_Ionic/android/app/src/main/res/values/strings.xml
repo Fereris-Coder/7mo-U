@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Calculadora Basica</string>
+    <string name="title_activity_main">Calculadora Basica</string>
+    <string name="package_name">ec.edu.uniandes.calculadora</string>
+    <string name="custom_url_scheme">ec.edu.uniandes.calculadora</string>
+</resources>

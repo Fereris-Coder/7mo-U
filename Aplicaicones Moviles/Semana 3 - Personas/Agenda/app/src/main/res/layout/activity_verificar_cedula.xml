@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#F8F9FA"
+    tools:context=".VerificarCedula">
+
+    <!-- Título de la Pantalla -->
+    <TextView
+        android:id="@+id/tv_titulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="24dp"
+        android:text="Verificación de Cédula"
+        android:textColor="#1E293B"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <!-- Etiqueta del campo -->
+    <TextView
+        android:id="@+id/tv_etiqueta_cedula"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Número de Cédula:"
+        android:textColor="#475569"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Campo numérico para la cédula (Exactamente 10 dígitos) -->
+    <EditText
+        android:id="@+id/txt_cedula"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@android:drawable/editbox_background_normal"
+        android:hint="Ingrese 10 dígitos de cédula"
+        android:inputType="number"
+        android:maxLength="10"
+        android:padding="12dp"
+        android:textSize="16sp" />
+
+    <!-- Botón de Verificación -->
+    <Button
+        android:id="@+id/btn_verificar"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="#4F46E5"
+        android:text="Verificar Cédula"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Separador / Espacio -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="24dp"
+        android:background="#CBD5E1" />
+
+    <!-- Etiqueta de Resultado -->
+    <TextView
+        android:id="@+id/tv_label_resultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Estado de la Consulta:"
+        android:textColor="#64748B"
+        android:textSize="14sp" />
+
+    <!-- TextView donde se muestra el resultado dinámico -->
+    <TextView
+        android:id="@+id/txt_resultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:padding="16dp"
+        android:text="Ingrese una cédula y presione Verificar"
+        android:textColor="#334155"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
