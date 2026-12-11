@@ -1,0 +1,51 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Detalle #{{ itemId }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card>
+    <ion-card-header>
+      <ion-card-subtitle>Parámetro recibido por ruta (:id = {{ itemId }})</ion-card-subtitle>
+      <ion-card-title>{{ nombre }}</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p><strong>Estado:</strong> {{ estado }}</p>
+      <p><strong>Descripción:</strong> {{ descripcion }}</p>
+      <p *ngIf="sesion" class="ion-margin-top">
+        <strong>Usuario en sesión:</strong> {{ sesion.usuario }} ({{ sesion.rol }})
+      </p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Almacenamiento Persistente (@capacitor/preferences)</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-item>
+        <ion-textarea
+          label="Observación persistente del bloque"
+          labelPlacement="stacked"
+          rows="3"
+          [(ngModel)]="notaGuardada"
+          placeholder="Escribe una observación y recarga la página para comprobar persistencia...">
+        </ion-textarea>
+      </ion-item>
+
+      <ion-button expand="block" class="ion-margin-top" (click)="guardarNota()">
+        Guardar Nota en Preferences
+      </ion-button>
+      <ion-button expand="block" color="warning" fill="outline" class="ion-margin-top" (click)="eliminarNota()">
+        Eliminar Nota
+      </ion-button>
+      <ion-button expand="block" color="medium" fill="clear" class="ion-margin-top" (click)="volverInicio()">
+        Volver al Inicio
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

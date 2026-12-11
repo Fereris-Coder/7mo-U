@@ -1,0 +1,39 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>Inicio · Sesión Activa</ion-title>
+    <ion-buttons slot="end">
+      <ion-button (click)="cerrarSesion()">Salir</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card *ngIf="sesion" color="light">
+    <ion-card-header>
+      <ion-card-subtitle>Recuperado con @capacitor/preferences</ion-card-subtitle>
+      <ion-card-title>{{ sesion.usuario }}</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p><strong>Rol:</strong> {{ sesion.rol }}</p>
+      <p><strong>Correo:</strong> {{ sesion.correo }}</p>
+      <p><strong>Ingreso:</strong> {{ sesion.fechaIngreso }}</p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-list inset="true">
+    <ion-list-header>
+      <ion-label>Navegación con parámetros (/detalle/:id)</ion-label>
+    </ion-list-header>
+
+    <ion-item button detail="true" *ngFor="let item of elementos" (click)="abrirDetalle(item)">
+      <ion-label>
+        <h2>{{ item.nombre }}</h2>
+        <p>ID: {{ item.id }} · Estado: {{ item.estado }}</p>
+      </ion-label>
+    </ion-item>
+  </ion-list>
+
+  <ion-button expand="block" color="danger" fill="outline" class="ion-margin-top" (click)="cerrarSesion()">
+    Cerrar Sesión y Borrar Preferences
+  </ion-button>
+</ion-content>

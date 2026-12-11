@@ -1,0 +1,51 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>Semana 6 · Iniciar Sesión</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-card>
+    <ion-card-header>
+      <ion-card-subtitle>UNIANDES · Aplicaciones Móviles</ion-card-subtitle>
+      <ion-card-title>Rutas y Variables de Sesión</ion-card-title>
+    </ion-card-header>
+
+    <ion-card-content>
+      <p class="ion-margin-bottom">
+        Ingresa tus datos para guardar la sesión con <strong>@capacitor/preferences</strong> y acceder a las rutas protegidas.
+      </p>
+
+      <ion-item>
+        <ion-input
+          label="Nombre de usuario"
+          labelPlacement="stacked"
+          [(ngModel)]="usuario"
+          placeholder="Ej. Felipe Ricaurte">
+        </ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-input
+          label="Correo institucional"
+          labelPlacement="stacked"
+          type="email"
+          [(ngModel)]="correo"
+          placeholder="correo@uniandes.edu.ec">
+        </ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-select label="Rol" labelPlacement="stacked" [(ngModel)]="rol">
+          <ion-select-option value="Estudiante">Estudiante</ion-select-option>
+          <ion-select-option value="Monitor de Campo">Monitor de Campo</ion-select-option>
+          <ion-select-option value="Supervisor">Supervisor</ion-select-option>
+        </ion-select>
+      </ion-item>
+
+      <ion-button expand="block" class="ion-margin-top" (click)="iniciarSesion()">
+        Guardar Sesión e Ingresar
+      </ion-button>
+    </ion-card-content>
+  </ion-card>
+</ion-content>
