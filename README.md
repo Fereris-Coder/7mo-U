@@ -2,7 +2,7 @@
 
 Repositorio central de administración de clases, deberes, talleres, **Proyecto Integrador (Grupo 4 - ValentRoses)** y documentación de **Vinculación (GAD Municipal de Ibarra)**.
 
-> **Última actualización:** 11 de diciembre de 2026  
+> **Última actualización:** 12 de diciembre de 2026  
 > **Nota sobre archivos pesados:** Las grabaciones `.mp4` y `Recordings.zip` se excluyen automáticamente en `.gitignore` (respaldadas en OneDrive / SharePoint) para mantener el repositorio liviano y sincronizable desde cualquier computadora.  
 > **Código Frontend de Vinculación:** `https://github.com/Fereris-Coder/municipio-ibarra-frontend`
 
@@ -15,7 +15,7 @@ Repositorio central de administración de clases, deberes, talleres, **Proyecto 
 | `Aplicaicones Moviles/` | Clases y rutas S1-S6, proyectos Android/Ionic (`S5/Calculadora_Ionic`, `S6/Rutas_Almacenamiento_Ionic`), guiones de video y guías de estudio. |
 | `Gobierno TI/` | Clases y sílabo (`S1-S7`), talleres (`Taller_1.1` a `Taller_1.8` con infografía + `.drawio` editable) y entregas del proyecto (`Entrega_1` a `Entrega_6`). |
 | `documentos cientificos/` | Clases S1-S7, rúbricas, casos hipotéticos S6 y artículo científico preliminar completo S7 (`ValentRoses`). |
-| `Proyecto_Integrador_ValentRoses/` | `PROYECTO_INTEGRADOR_GRUPO4_VALENTROSES_OFICIAL.pdf/.docx` (14 págs.), `PLAN_MAESTRO_PI_VALENTROSES.md` y respaldo de Planner del Grupo 4. |
+| `Proyecto_Integrador_ValentRoses/` | `PROYECTO_INTEGRADOR_GRUPO4_VALENTROSES_OFICIAL.pdf/.docx` (**27 págs., versión oficial APA 7**), `PLAN_MAESTRO_PI_VALENTROSES.md` y respaldo de Planner del Grupo 4. |
 | `Tutorias/` | Matriz de Proyectos Integradores y `Plantila PI.docx` (20 páginas oficiales). |
 | `Vinculacion/` | Documentación SIME/GAD Ibarra, `RESUMEN_Y_ACCIONES_VINCULACION_02DIC.md`, `Avances_Equipo_Frontend_02DIC/` y entregables individuales de `Entregables_Planner/`. |
 
@@ -33,7 +33,7 @@ Repositorio central de administración de clases, deberes, talleres, **Proyecto 
 | Gobierno TI | Taller 1.7 Gobernanza TI con COBIT | Enviado (11/12) | [GRUPO 4_Taller1.7_Gobernanza_TI_COBIT_ValentRoses.pdf](Gobierno%20TI/Taller_1.7/GRUPO%204_Taller1.7_Gobernanza_TI_COBIT_ValentRoses.pdf) |
 | Gobierno TI | Entrega 6 Documento Final | Enviado (11/12) | [GRUPO 4_Entrega6_Documento_Final_Gobierno_TI_ValentRoses.pdf](Gobierno%20TI/04_Proyecto_Integrador/Entrega_6/GRUPO%204_Entrega6_Documento_Final_Gobierno_TI_ValentRoses.pdf) |
 | Gobierno TI | Taller 1.8 COBIT 5 (vence Lun 14/12 08:00) | Listo para subir | [GRUPO 4_Taller1.8_COBIT5_Implementacion_ValentRoses.pdf](Gobierno%20TI/Taller_1.8/GRUPO%204_Taller1.8_COBIT5_Implementacion_ValentRoses.pdf) · [Editable .drawio](Gobierno%20TI/Taller_1.8/Infografia_Fases_Implementacion_COBIT_ValentRoses.drawio) |
-| Proyecto Integrador | Documento Oficial ValentRoses (14 págs.) | Consolidado | [PROYECTO_INTEGRADOR_GRUPO4_VALENTROSES_OFICIAL.pdf](Proyecto_Integrador_ValentRoses/PROYECTO_INTEGRADOR_GRUPO4_VALENTROSES_OFICIAL.pdf) |
+| Proyecto Integrador | Documento Oficial ValentRoses (27 págs., APA 7) | Oficial actualizado | [PROYECTO_INTEGRADOR_GRUPO4_VALENTROSES_OFICIAL.pdf](Proyecto_Integrador_ValentRoses/PROYECTO_INTEGRADOR_GRUPO4_VALENTROSES_OFICIAL.pdf) · [DOCX](Proyecto_Integrador_ValentRoses/PROYECTO_INTEGRADOR_GRUPO4_VALENTROSES_OFICIAL.docx) |
 
 ### Entregas Individuales Recientes (S6-S8)
 

@@ -1,58 +1,43 @@
-# Plan Maestro — Proyecto Integrador 7mo Semestre (Grupo 4: ValentRoses)
+# Plan Maestro - Proyecto Integrador 7mo Semestre (Grupo 4: ValentRoses S.A.)
 
-**Tema Oficial (Matriz 01/12/2026):**  
-*Aplicación móvil para el monitoreo, geolocalización de focos y control de plagas en cultivos florícolas de la empresa “Valentroses” en la ciudad de Tabacundo.*
-
-**Integrantes (Grupo 4):**
-- **Felipe Renato Ricaurte Solis** *(Coordinador)*
-- **Angel Stalim Aucancela Tamay**
-- **Guido Fernando Rea Valverde**
-
+**Documento Oficial Vigente (27 páginas, APA 7):** `PROYECTO_INTEGRADOR_GRUPO4_VALENTROSES_OFICIAL.docx` / `.pdf`  
+**Título Oficial:** *Aplicación móvil para el monitoreo, geolocalización de focos y control de plagas en cultivos florícolas de la empresa ValentRoses S.A. en la ciudad de Tabacundo*  
+**Integrantes (Grupo 4):** Felipe Renato Ricaurte Solis · Angel Stalim Aucancela Tamay · Guido Fernando Rea Valverde  
 **Tutor:** Ing. Diego Paul Palma Rivera  
-**Período Académico:** Octubre 2026 – Marzo 2027 *(Módulo de 9 semanas: 26 Oct – 27 Dic 2026)*  
-**Plantilla Oficial:** `Tutorias/Plantila PI.docx` (**20 páginas exactas**)  
-**Microsoft Planner (En vivo):** https://planner.cloud.microsoft/ui/web/plan/_D90q2W4ekKvlXuT2oAea2QABaRs/view/board?tid=db49f171-9aed-4477-afdc-bcab069eb75b
+**Período Académico:** Octubre 2026 - Marzo 2027 (Módulo de 9 semanas: 26 Oct - 27 Dic 2026)  
+**Microsoft Planner PI:** https://planner.cloud.microsoft/ui/web/plan/_D90q2W4ekKvlXuT2oAea2QABaRs/view/board?tid=db49f171-9aed-4477-afdc-bcab069eb75b
 
 ---
 
-## 1. Mapa de Insumos Ya Desarrollados (Lo que YA tenemos listo)
+## 1. Línea Base Oficial del PI (Datos Canónicos a Mantener en Todas las Materias)
 
-| Sección de `Plantila PI.docx` | Extensión Oficial | Materia(s) que aportan | Archivo(s) Base Ya Desarrollados | Estado Actual |
-| :--- | :---: | :--- | :--- | :---: |
-| **Resumen + Palabras Clave** | ~0.5 pág (250 pal., pasado) | Doc. Científicos (S3, S6) | `documentos cientificos/Tareas/Actividad_03_Semana6_Articulo_Completo_Discusion_Conclusiones.docx` | 🟢 85% listo (ajustar a 250 palabras en pasado) |
-| **Introducción** *(Antecedentes: 1 mundial, 1 Latam/EC, 1 local; Justificación 1 párrafo; Problema; Objetivos; Importancia)* | ~2.5 págs | Doc. Científicos (S4, S6) + Tutoría | `Actividad_04_Semana4_Introduccion_ProyectoIntegrador.docx` + `Actividad_03_Semana6...docx` + Matriz `01/12/2026` | 🟡 80% listo (verificar las 3 citas: mundial, nacional y local) |
-| **Fundamentación Teórico–Metodológica** *(Marco teórico + Metodología, población y muestra)* | **6 páginas** | Doc. Científicos (S5) + Gobierno TI (S1–S4) + App Móviles (S1–S5) | `Actividad_03_Semana5_Materiales_Metodos_Resultados.docx` + `Entrega_1` y `Entrega_4` de Gobierno TI | 🟡 70% listo (unificar marco teórico de App Móvil, Seguridad, GCS y COBIT) |
-| **Resultados** *(Integración de las 5 asignaturas + Tablas, figuras, arquitectura, prototipo móvil)* | **10 páginas** | **App Móviles + Gobierno TI + Seguridad Informática + GCS + Doc. Científicos** | `GRUPO 4_Entrega4_Proyecto_GobiernoTI.docx` (TOGAF/SLA/KPIs) + App móvil de Angel + `Actividad_03_Semana6...docx` | 🟠 45% listo (falta consolidar evidencias de App Móvil, Seguridad, GCS y COBIT) |
-| **Conclusiones** *(Resultados vs. Objetivo General y Específicos)* | **1 página** | Doc. Científicos (S6) + Tutoría | `Actividad_03_Semana6_Articulo_Completo_Discusion_Conclusiones.docx` | 🟡 75% listo (alinear 1 a 1 con objetivos) |
-| **Referencias Bibliográficas** *(15–20 citas, ≥50% últimos 5 años, APA)* | ~1 pág | Doc. Científicos (S2–S6) | Referencias acumuladas en `Actividad_03_Semana6` y `Gobierno TI` | 🟡 70% listo (auditar ≥50% entre 2022–2026) |
-| **Anexos** *(Capturas App, arquitectura, BD, encuestas, Git/CI-CD)* | Variable | Todas las materias | Prototipo móvil + Diagramas TOGAF + Evidencia ValentRoses | 🔴 20% listo (recopilar capturas reales) |
+| Dimensión | Especificación oficial del PI (27 págs.) |
+| :--- | :--- |
+| **Aplicaciones Móviles** | App nativa Android (**Kotlin + SQLite Offline-First**) + API REST **.NET 8 (Dapper)** + Portal analítico **Angular (PrimeNG)** con mapas de calor. Catálogo único `bloque -> nave -> cama -> cuadro` y plagas (`ácaros, trips, botritis`). |
+| **Gobierno de TI** | Modelo integrado **EDM (ISO/IEC 38500:2024)** y **PBRM (COBIT 2019)**, **ITIL 4**, **TOGAF (10.ª ed.)**, Comité de TI + Comité de Auditoría/Riesgos/Cumplimiento, Matriz RACI (Tabla 2), **Costeo ABC** (`USD 45,00/bloque/mes`, `USD 35,00/ha Wi-Fi`, `USD 0,008/tallo exportado`), meta **SLA ≥ 99,80 %**. Metas proyectadas (no medidas en piloto): ahorro agroquímicos ≥ 12 %, merma < 0,5 %, cero rechazos. |
+| **Seguridad Informática** | Segmentación **DMZ/LAN** (IIS en DMZ sobre **HTTPS 443**; **SQL Server** en LAN con puerto **1433** bloqueado al exterior), **JWT/RBAC** (monitoreador, supervisor agrónomo, administrador), consultas parametrizadas Dapper, respaldos diarios **NAS + UPS 6 kVA**, **ISO/IEC 27001:2022**, **NIST CSF 2.0**, **LOPDP (2021)**. |
+| **Gestión de Configuración (GCS)** | Alineada a **BAI06 / BAI10** de COBIT 2019: repositorios **Git** con ramas por módulo, revisión de código, etiquetado de versiones y listas de verificación previas al despliegue. |
+| **Documentos Científicos (Piloto)** | Diseño cuasiexperimental pre-post (**n = 120**: 60 papel/Excel + 60 app móvil) y usabilidad **SUS (n = 10)**: reporte `312,5 ± 38,4` a `4,6 ± 1,2 min` (`-98,5 %`, *p* < 0,001); captura `3,9 ± 0,8` a `1,4 ± 0,3 min` (`-64,1 %`, *p* < 0,001); errores `11,7 % (7/60)` a `1,7 % (1/60)` (`-85,5 %`, *p* = 0,061, no significativa); completitud `86,7 %` a `100 %` (*p* = 0,006); sincronización offline `60/60` en `2,6 ± 0,5 s`; seguridad `30/30` (15 tramas + 15 accesos); **SUS `85,2 ± 4,9 / 100`** (rango `77,5–92,5`, inducción 20 min). |
 
 ---
 
-## 2. Cronograma Integrado por Semanas (S6 a S9 — Dic 2026)
+## 2. Calendario de Entrega Final del PI y Evaluaciones (Corte: 12/12/2026)
 
-### 🔴 SEMANA 6 (30 Nov – 06 Dic 2026) — *Aprobación Verde en Matriz + Cierre Base Técnica*
-- **[02/12/2026]** Revisar observación de Tutoría S6 (por qué Grupo 4 quedó en amarillo/rojo) y pasar a 🟢 **Verde** en la Matriz.
-- **[04/12/2026]** **Gobierno TI — Taller 1.5 (Gobierno de TICs)** *(Vence 04/12)* → Reutilizar marco EDM/PBRM para sección Resultados del PI.
-- **[05/12/2026]** **App Móviles (S5–S6):** Integrar y probar el prototipo móvil de ValentRoses (monitoreo fitosanitario, geolocalización de focos, modo offline/SQLite + sincronización API REST) y capturar pantallas/flujos.
-- **[06/12/2026]** **Seguridad Informática & GCS:** Documentar controles aplicados a la app (JWT/RBAC, cifrado local, LOPDP) + estructura de repositorio Git (ramas, commits, versionamiento).
+| Fecha | Hito / Entregable | Responsable | Estado |
+| :--- | :--- | :--- | :---: |
+| **Vie 11/12/2026** | Gobierno TI (`Taller 1.7`, `Entrega 6`) + Doc. Científicos (`Semana 7 Actividad`) | Grupo 4 / Felipe | Enviados en Blackboard |
+| **Lun 14/12 08:00** | Gobierno TI (`Taller 1.8 COBIT 5`: infografía + `.drawio` editable alineado al PI oficial) | Grupo 4 | Listo para subir |
+| **Mar 15 - Mié 16/12** | **Revisión final del PI oficial (27 págs.) con el Tutor (Ing. Diego Paul Palma Rivera)** en Tutoría S8 + Doc. Científicos `Semana 8 Padlet` (16/12) | Grupo 4 / Felipe | Pendiente |
+| **Jue 17/12 23:59** | Doc. Científicos `SEMANA 8: ACTIVIDAD` (Borrador final del artículo ajustado a revista) | Felipe | Pendiente |
+| **Mié 16 - Vie 18/12** | Preparar **diapositivas de defensa** y **demo en vivo / video respaldo** de la app móvil + portal | Grupo 4 | Pendiente |
+| **Vie 18 - Dom 20/12** | **Entrega oficial del Proyecto Integrador (PI)** y **Evaluaciones Parcial II** | Grupo 4 / Individual | Pendiente |
+| **Lun 21 - Dom 27/12** | **Evaluaciones Finales** (incl. Gobierno TI Parcial 2 el `22/12`) y cierre de actas | Individual | Pendiente |
 
-### 🟠 SEMANA 7 (07 Dic – 13 Dic 2026) — *Ensamblaje del Documento de 20 Páginas*
-- **[09/12/2026]** **Gobierno TI — Taller 1.6 (COBIT) y Entrega 5 (Gobierno y Marcos)** *(Vencen 09/12)* → Integrar tabla de procesos COBIT/ISO 38500 en Resultados del PI.
-- **[10/12/2026]** **Ensamblaje Borrador Completo en `Plantila PI.docx`:**
-  - Unificar Introducción (3 antecedentes obligatorios) + Fundamentación Teórico-Metodológica (6 págs).
-  - Completar **Resultados (10 págs)** articulando explícitamente las 5 asignaturas:
-    1. *Aplicaciones Móviles:* Arquitectura móvil, pantallas, geolocalización y modo offline.
-    2. *Gobierno de TI:* Diagnóstico AS-IS/TO-BE, Arquitectura Empresarial TOGAF, SLA/KPIs y COBIT para ValentRoses.
-    3. *Seguridad Informática:* Autenticación, roles, integridad del dato fitosanitario y cumplimiento LOPDP.
-    4. *Gestión de la Configuración de Software (GCS):* Flujo Git, control de versiones, trazabilidad y despliegue.
-    5. *Construcción de Documentos Científicos:* Análisis estadístico/tablas pre-post y redacción APA.
-- **[13/12/2026]** **Gobierno TI — Entrega 6 (Documento Final)** *(Vence 13/12)* + Revisión de referencias (15–20 citas APA, ≥50% últimos 5 años).
+---
 
-### 🟡 SEMANA 8 (14 Dic – 20 Dic 2026) — *Parcial II + Entrega Final y Defensa PI*
-- **[15/12/2026]** Revisión final de formato (exactamente **20 páginas**, Resumen 250 palabras en pasado, tablas/figuras numeradas en APA, Anexos completos) en Tutoría S8.
-- **[17/12/2026]** Preparación de diapositivas de defensa y demo en vivo (o video respaldo) de la app móvil de **ValentRoses**.
-- **[18–20/12/2026]** **Evaluaciones Parcial II** (Aplicaciones Móviles, Gobierno TI, Documentos Científicos, Seguridad, GCS) + Entrega oficial del PI.
+## 3. Evidencias Técnicas por Validar Antes de la Defensa del PI
 
-### 🟢 SEMANA 9 (21 Dic – 27 Dic 2026) — *Evaluaciones Finales y Cierre*
-- **[21–27/12/2026]** **Evaluaciones Finales** acumulativas y cierre de actas del nivel Séptimo.
+1. **App Móvil (Kotlin + SQLite) + API .NET 8 + Portal Angular:** Confirmar con Angel y Guido la demo ejecutable y capturas del catálogo `bloque -> nave -> cama -> cuadro`, modo offline y mapa de calor.
+2. **Respaldo estadístico (Anexos 2 y 3):** Mantener en Excel la matriz de las `120` inspecciones (`60` manuales + `60` móviles) y las `10` respuestas del cuestionario SUS (`85,2/100`) para sustentar la Tabla 3.
+3. **Evidencia de Seguridad (Anexo 5):** Capturas de las `30/30` pruebas (15 tramas rechazadas + 15 accesos JWT/RBAC bloqueados) y diagrama DMZ/LAN.
+4. **Evidencia de GCS (Git):** Repositorio con ramas por módulo, historial de commits y tags de versión visibles.
