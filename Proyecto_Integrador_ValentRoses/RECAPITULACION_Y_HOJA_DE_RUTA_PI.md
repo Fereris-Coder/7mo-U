@@ -98,11 +98,15 @@ El permiso de ValentRoses para el piloto hay que pedirlo ya.
 7. Android: `ionic build` → `npx cap add android` → `npx cap sync` → `npx cap open android`
 8. Trabajar en rama propia: `git checkout -b feature/<modulo>`, `git push` y pull request hacia `develop`.
 
-## 9. Decisiones pendientes del equipo
+## 9. Decisiones del equipo (11/12/2026)
 
-- [ ] **Tecnología de la app:** Ionic + Angular + Capacitor (propuesta) o Kotlin nativo.
-- [ ] **Backend y base de datos:** .NET 8 + SQL Server o Node.js/PHP + MySQL.
-- [ ] **Repositorio de código:** uno aparte para el software; 7mo-U para documentos.
+Guía de ejecución local publicada: **https://valentroses-guia-local.vercel.app** (copia en `Proyecto_Integrador_ValentRoses/guia-ejecucion-local/index.html`).
+
+- [x] **Apps móviles:** Ionic + Angular + Capacitor como app principal; Kotlin para un módulo nativo puntual (captura GPS sin conexión). Ambas consumen la misma API.
+- [x] **Backend y portal:** Next.js sobre Node.js — responsable Felipe (líder).
+- [x] **Base de datos:** PostgreSQL + PostGIS (Docker en local; Supabase o Neon en la nube).
+- [x] **Contacto con la finca:** Angel.
+- [ ] **Repositorio de código:** crear uno aparte para el software; 7mo-U queda para documentos.
 - [ ] **Corrección del informe:** cifras del piloto a metas; cambiar referencias no verificables.
 - [ ] **Acceso a la finca:** quién gestiona el permiso y las fechas del piloto.
 - [ ] **Materias de la segunda fase:** confirmar GCS y Seguridad Informática.
