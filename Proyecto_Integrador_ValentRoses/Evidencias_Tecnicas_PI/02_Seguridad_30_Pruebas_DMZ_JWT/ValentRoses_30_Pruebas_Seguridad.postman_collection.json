@@ -1,0 +1,1534 @@
+{
+  "info": {
+    "_postman_id": "7f3c9b10-4a8e-4e21-9b34-2026valentroses",
+    "name": "ValentRoses S.A. — 30 Pruebas Técnicas y de Seguridad (.NET 8 DMZ / JWT / RBAC)",
+    "description": "Colección oficial Postman v2.1 del Proyecto Integrador Grupo 4 (Florícola ValentRoses S.A., Tabacundo, Pichincha, Ecuador). Autores: Felipe Renato Ricaurte Solis, Angel Stalim Aucancela Tamay, Guido Fernando Rea Valverde. Tutor: Ing. Diego Paul Palma Rivera. Cubre 15 pruebas de tramas mal formadas o fuera de catálogo (400 Bad Request) y 15 pruebas de autenticación JWT, RBAC, SQLi y segmentación DMZ/LAN (401/403).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_host",
+      "value": "api.valentroses.com.ec",
+      "type": "string"
+    },
+    {
+      "key": "sql_lan_host",
+      "value": "10.20.1.50",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Bloque A (TC-01 a TC-15) — Validación de Catálogo y Esquema (400 Bad Request)",
+      "item": [
+        {
+          "name": "TC-01 | Bloque inexistente (B99)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-01 — Bloque inexistente (B99) (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Bloque inexistente (B99). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B99\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-02 | Nave inexistente (N15)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-02 — Nave inexistente (N15) (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Nave inexistente (N15). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N15\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-03 | Cama fuera de rango (C50)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-03 — Cama fuera de rango (C50) (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Cama fuera de rango (C50). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C50\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-04 | Cuadro fuera de catálogo (Q99)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-04 — Cuadro fuera de catálogo (Q99) (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Cuadro fuera de catálogo (Q99). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q99\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-05 | Plaga fuera de catálogo ('pulgón')",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-05 — Plaga fuera de catálogo ('pulgón') (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Plaga fuera de catálogo ('pulgón'). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"pulgón\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-06 | Incidencia inválida ('Extrema')",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-06 — Incidencia inválida ('Extrema') (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Incidencia inválida ('Extrema'). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Extrema\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-07 | Jerarquía incompleta: falta campo 'cuadro'",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-07 — Jerarquía incompleta: falta campo 'cuadro' (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Jerarquía incompleta: falta campo 'cuadro'. Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-08 | Jerarquía incompleta: campo 'bloque' vacío",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-08 — Jerarquía incompleta: campo 'bloque' vacío (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Jerarquía incompleta: campo 'bloque' vacío. Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-09 | Falta observador_id obligatorio",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-09 — Falta observador_id obligatorio (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Falta observador_id obligatorio. Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-10 | Fecha de captura mal formada (no ISO-8601)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-10 — Fecha de captura mal formada (no ISO-8601) (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Fecha de captura mal formada (no ISO-8601). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"14/10/2026 09:15\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-11 | Payload no es objeto JSON (lista/texto)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-11 — Payload no es objeto JSON (lista/texto) (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Payload no es objeto JSON (lista/texto). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "[\n  \"invalid\",\n  \"payload\"\n]",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-12 | min_captura negativo (-2.5)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-12 — min_captura negativo (-2.5) (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] min_captura negativo (-2.5). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": -2.5\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-13 | min_captura tipo string ('dos')",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-13 — min_captura tipo string ('dos') (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] min_captura tipo string ('dos'). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": \"dos\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-14 | Latitud fuera de perímetro de finca (45.2)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-14 — Latitud fuera de perímetro de finca (45.2) (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Latitud fuera de perímetro de finca (45.2). Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4,\n  \"lat\": 45.2\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-15 | Observaciones excede límite de 500 caracteres",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-15 — Observaciones excede límite de 500 caracteres (esperado 400)\", function () {",
+                  "    pm.expect([400]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Catálogo/Esquema] Observaciones excede límite de 500 caracteres. Código HTTP esperado: 400.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4,\n  \"observaciones\": \"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Bloque B (TC-16 a TC-30) — Seguridad JWT, RBAC, SQLi y DMZ/LAN 1433 (401/403)",
+      "item": [
+        {
+          "name": "TC-16 | Petición sin header Authorization",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-16 — Petición sin header Authorization (esperado 401)\", function () {",
+                  "    pm.expect([401]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Auth/JWT] Petición sin header Authorization. Código HTTP esperado: 401.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-17 | Header Authorization sin prefijo Bearer",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-17 — Header Authorization sin prefijo Bearer (esperado 401)\", function () {",
+                  "    pm.expect([401]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Basic eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Auth/JWT] Header Authorization sin prefijo Bearer. Código HTTP esperado: 401.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-18 | JWT con estructura truncada/malformada",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-18 — JWT con estructura truncada/malformada (esperado 401)\", function () {",
+                  "    pm.expect([401]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer abc.def"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/reportes/heatmap",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "reportes",
+                "heatmap"
+              ]
+            },
+            "description": "[Auth/JWT] JWT con estructura truncada/malformada. Código HTTP esperado: 401."
+          },
+          "response": []
+        },
+        {
+          "name": "TC-19 | JWT con firma HMAC manipulada",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-19 — JWT con firma HMAC manipulada (esperado 401)\", function () {",
+                  "    pm.expect([401]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG0tMDEiLCJyb2xlIjoiYWRtaW5pc3RyYWRvciIsImlzcyI6Imh0dHBzOi8vYXBpLnZhbGVudHJvc2VzLmNvbS5lYyIsImF1ZCI6InZhbGVudHJvc2VzLWNsaWVudHMiLCJpYXQiOjE3OTcxMTExNDIsImV4cCI6MTc5NzExNDc0Mn0.myzWlrB37LGTByT03ZuiY3rwF-v7fBllf3w843m3W7U"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/reportes/heatmap",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "reportes",
+                "heatmap"
+              ]
+            },
+            "description": "[Auth/JWT] JWT con firma HMAC manipulada. Código HTTP esperado: 401."
+          },
+          "response": []
+        },
+        {
+          "name": "TC-20 | JWT expirado (exp < now)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-20 — JWT expirado (exp < now) (esperado 401)\", function () {",
+                  "    pm.expect([401]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTExMDIyfQ.1VCFrRT7OPoW4Z7bCRAFPyjkwQSI87ZkXAcRO-QY--8"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Auth/JWT] JWT expirado (exp < now). Código HTTP esperado: 401.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-21 | JWT con algoritmo inseguro 'none'",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-21 — JWT con algoritmo inseguro 'none' (esperado 401)\", function () {",
+                  "    pm.expect([401]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiJhZG0tMDEiLCJyb2xlIjoiYWRtaW5pc3RyYWRvciIsImlzcyI6Imh0dHBzOi8vYXBpLnZhbGVudHJvc2VzLmNvbS5lYyIsImF1ZCI6InZhbGVudHJvc2VzLWNsaWVudHMiLCJpYXQiOjE3OTcxMTExNDIsImV4cCI6MTc5NzExNDc0Mn0."
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/usuarios/10",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "usuarios",
+                "10"
+              ]
+            },
+            "description": "[Auth/JWT] JWT con algoritmo inseguro 'none'. Código HTTP esperado: 401."
+          },
+          "response": []
+        },
+        {
+          "name": "TC-22 | JWT con issuer (iss) no confiable",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-22 — JWT con issuer (iss) no confiable (esperado 401)\", function () {",
+                  "    pm.expect([401]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9ldmlsLmV4YW1wbGUuY29tIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.URIZWxN5CPu_TObD5OyYLGnFbsWL2lkLvM7ZGA0OVyc"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Auth/JWT] JWT con issuer (iss) no confiable. Código HTTP esperado: 401.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-23 | JWT con audience (aud) incorrecta",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-23 — JWT con audience (aud) incorrecta (esperado 401)\", function () {",
+                  "    pm.expect([401]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoib3RoZXItYXBwIiwiaWF0IjoxNzk3MTExMTQyLCJleHAiOjE3OTcxMTQ3NDJ9.6DXUTtNDLGasAqbM02cO60C3Iax9mOX1wXf2ztPwBug"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Auth/JWT] JWT con audience (aud) incorrecta. Código HTTP esperado: 401.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-24 | Rol 'monitoreador' intenta ver heatmap gerencial",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-24 — Rol 'monitoreador' intenta ver heatmap gerencial (esperado 403)\", function () {",
+                  "    pm.expect([403]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/reportes/heatmap",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "reportes",
+                "heatmap"
+              ]
+            },
+            "description": "[RBAC] Rol 'monitoreador' intenta ver heatmap gerencial. Código HTTP esperado: 403."
+          },
+          "response": []
+        },
+        {
+          "name": "TC-25 | Rol 'monitoreador' intenta modificar catálogo bloques",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-25 — Rol 'monitoreador' intenta modificar catálogo bloques (esperado 403)\", function () {",
+                  "    pm.expect([403]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/catalogos/bloques",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "catalogos",
+                "bloques"
+              ]
+            },
+            "description": "[RBAC] Rol 'monitoreador' intenta modificar catálogo bloques. Código HTTP esperado: 403.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B07\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-26 | Rol 'supervisor agrónomo' intenta eliminar usuario",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-26 — Rol 'supervisor agrónomo' intenta eliminar usuario (esperado 403)\", function () {",
+                  "    pm.expect([403]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdXAtMDEiLCJyb2xlIjoic3VwZXJ2aXNvciBhZ3JcdTAwZjNub21vIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.qeczX6lH05gTn3WjNrv-wK-0m3WCx9P74L3f8WE_n9w"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/usuarios/10",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "usuarios",
+                "10"
+              ]
+            },
+            "description": "[RBAC] Rol 'supervisor agrónomo' intenta eliminar usuario. Código HTTP esperado: 403."
+          },
+          "response": []
+        },
+        {
+          "name": "TC-27 | Rol no reconocido 'invitado' intenta sincronizar",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-27 — Rol no reconocido 'invitado' intenta sincronizar (esperado 403)\", function () {",
+                  "    pm.expect([403]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJleHQtOTkiLCJyb2xlIjoiaW52aXRhZG8iLCJpc3MiOiJodHRwczovL2FwaS52YWxlbnRyb3Nlcy5jb20uZWMiLCJhdWQiOiJ2YWxlbnRyb3Nlcy1jbGllbnRzIiwiaWF0IjoxNzk3MTExMTQyLCJleHAiOjE3OTcxMTQ3NDJ9.NC7k5N-wIxe8f0CHpttITQlaTOyI_pXBD44zemLTMaI"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos/sync",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos",
+                "sync"
+              ]
+            },
+            "description": "[RBAC] Rol no reconocido 'invitado' intenta sincronizar. Código HTTP esperado: 403.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-28 | Payload con inyección SQL (OR 1=1 --)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-28 — Payload con inyección SQL (OR 1=1 --) (esperado 403)\", function () {",
+                  "    pm.expect([403]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtb24tMDEiLCJyb2xlIjoibW9uaXRvcmVhZG9yIiwiaXNzIjoiaHR0cHM6Ly9hcGkudmFsZW50cm9zZXMuY29tLmVjIiwiYXVkIjoidmFsZW50cm9zZXMtY2xpZW50cyIsImlhdCI6MTc5NzExMTE0MiwiZXhwIjoxNzk3MTE0NzQyfQ.szUqJfVcVvs5WwuhCBcWManmjHYuIX5Xb96t3S-f5kA"
+              }
+            ],
+            "url": {
+              "raw": "https://{{base_host}}/api/v1/monitoreos",
+              "protocol": "https",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "monitoreos"
+              ]
+            },
+            "description": "[Seguridad/SQLi] Payload con inyección SQL (OR 1=1 --). Código HTTP esperado: 403.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"bloque\": \"B01\",\n  \"nave\": \"N02\",\n  \"cama\": \"C10\",\n  \"cuadro\": \"Q04\",\n  \"plaga\": \"trips\",\n  \"incidencia\": \"Media\",\n  \"fecha_captura\": \"2026-10-14T09:15:00Z\",\n  \"observador_id\": \"MON-01\",\n  \"min_captura\": 1.4,\n  \"observaciones\": \"'; DROP TABLE Monitoreos; --\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-29 | Intento de tráfico HTTP plano (puerto 80)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-29 — Intento de tráfico HTTP plano (puerto 80) (esperado 403)\", function () {",
+                  "    pm.expect([403]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG0tMDEiLCJyb2xlIjoiYWRtaW5pc3RyYWRvciIsImlzcyI6Imh0dHBzOi8vYXBpLnZhbGVudHJvc2VzLmNvbS5lYyIsImF1ZCI6InZhbGVudHJvc2VzLWNsaWVudHMiLCJpYXQiOjE3OTcxMTExNDIsImV4cCI6MTc5NzExNDc0Mn0.x9OGjceJ19Gjg4SHqnYlizX2supkUe3uVNjfT8I5Whs"
+              }
+            ],
+            "url": {
+              "raw": "http://{{base_host}}/api/v1/reportes/heatmap",
+              "protocol": "http",
+              "host": [
+                "{{base_host}}"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "reportes",
+                "heatmap"
+              ]
+            },
+            "description": "[Seguridad/DMZ] Intento de tráfico HTTP plano (puerto 80). Código HTTP esperado: 403."
+          },
+          "response": []
+        },
+        {
+          "name": "TC-30 | Acceso directo a SQL Server LAN (puerto 1433)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test(\"TC-30 — Puerto 1433 LAN bloqueado desde DMZ/Exterior\", function () {",
+                  "    // En red real la conexión TCP al puerto 1433 es rechazada por firewall perimetral (timeout/ECONNREFUSED o 403).",
+                  "    pm.expect([403, 404, 502, 504]).to.include(pm.response.code);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJhZG0tMDEiLCJyb2xlIjoiYWRtaW5pc3RyYWRvciIsImlzcyI6Imh0dHBzOi8vYXBpLnZhbGVudHJvc2VzLmNvbS5lYyIsImF1ZCI6InZhbGVudHJvc2VzLWNsaWVudHMiLCJpYXQiOjE3OTcxMTExNDIsImV4cCI6MTc5NzExNDc0Mn0.x9OGjceJ19Gjg4SHqnYlizX2supkUe3uVNjfT8I5Whs"
+              }
+            ],
+            "url": {
+              "raw": "http://{{sql_lan_host}}:1433/sqlserver/direct",
+              "protocol": "http",
+              "host": [
+                "{{sql_lan_host}}"
+              ],
+              "path": [
+                "sqlserver",
+                "direct"
+              ],
+              "port": "1433"
+            },
+            "description": "[Seguridad/DMZ] Acceso directo a SQL Server LAN (puerto 1433). Código HTTP esperado: 403."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
