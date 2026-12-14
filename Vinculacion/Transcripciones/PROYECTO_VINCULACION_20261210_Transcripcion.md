@@ -1,0 +1,587 @@
+# Transcripción: PROYECTO_VINCULACION_20261210
+
+- **Duración:** 35.7 min
+
+---
+
+- **[00:01]** ¿Buenas noches si me escuché?
+- **[00:03]** ¿Buenas noches si me escuché?
+- **[00:07]** ¿Buenas noches si me escuché?
+- **[00:08]** ¿Buenas noches.
+- **[00:10]** Bueno, el día de hoy vamos a realizar las,
+- **[00:14]** la reunión de vinculación debido a el día de mañana
+- **[00:17]** y una actividad en la universidad y no va
+- **[00:21]** y no voy a poder asistir entonces
+- **[00:23]** por eso la hicimos el día de hoy,
+- **[00:26]** será que ya no hay más clientes.
+- **[00:32]** ¿Sabes en clases o o no?
+- **[00:38]** Sí, estamos tres.
+- **[00:40]** Pero ya terminaron.
+- **[00:42]** Sí, ya terminamos.
+- **[00:44]** Allá.
+- **[00:45]** Bueno, entonces,
+- **[00:47]** para los que estamos aquí,
+- **[00:49]** nos vamos a ver jóvenes.
+- **[00:55]** A ver nosotros,
+- **[00:59]** les había enviado
+- **[01:01]** enlace
+- **[01:02]** para que carguen lo que son las
+- **[01:05]** asfichas de diciembre.
+- **[01:07]** ¿No lo hizo, Nari?
+- **[01:08]** Sí, ingeniero todo cuballas,
+- **[01:13]** subimos la fichad.
+- **[01:15]** Y también, muy bien.
+- **[01:17]** Sí, eso decía,
+- **[01:18]** ¿qué raro que no me aparezca de Nari
+- **[01:20]** será que no me acorgiza estos?
+- **[01:23]** Déjeme ver.
+- **[01:27]** Ya.
+- **[01:29]** Mejeme.
+- **[01:30]** La meterme a la nube,
+- **[01:37]** parece que es un problema de synchronización vermas.
+- **[01:41]** Bueno, mientras se sin croniza esto,
+- **[02:52]** en cuanto a lo que es el proyecto como tal,
+- **[02:58]** veníamos nuestro,
+- **[03:02]** nuestro talero,
+- **[03:04]** de que hemos las actividades.
+- **[03:07]** Entonces, dentro de las actividades,
+- **[03:10]** había visto lo que en hecho,
+- **[03:12]** los compañeros,
+- **[03:14]** en un 5 del 116,
+- **[03:18]** aquí me faltaba
+- **[03:21]** allá no han subido.
+- **[03:23]** Ok,
+- **[03:29]** ya.
+- **[03:31]** Bueno,
+- **[03:32]** igualmente quería conversar
+- **[03:34]** con ustedes,
+- **[03:35]** respecto a la explicación
+- **[03:37]** que recibimos
+- **[03:39]** los que estuvieron ahí presentes
+- **[03:41]** y, igual,
+- **[03:42]** la grabación ya está subida
+- **[03:44]** para empezar a desarrollarla
+- **[03:50]** la parte del plan de negocios
+- **[03:52]** que dudas tienen que estrictivas,
+- **[03:55]** no sé,
+- **[03:57]** como les podemos ayudar
+- **[03:58]** para seguir desarrollando esto.
+- **[04:02]** O está todo claro.
+- **[04:06]** Disculpí,
+- **[04:07]** general,
+- **[04:08]** me puse en contacto
+- **[04:09]** tal como se me dijo
+- **[04:10]** hace dos inunas.
+- **[04:12]** Hay con el compañero,
+- **[04:13]** con los compañeros,
+- **[04:15]** con los dos.
+- **[04:16]** Ya me dieron acceso
+- **[04:17]** a lo que es el servidor,
+- **[04:19]** ya le revisé lo que tiene el servidor.
+- **[04:22]** Bueno,
+- **[04:24]** también me dieron el usuario
+- **[04:26]** para revisar la página
+- **[04:28]** directamente,
+- **[04:29]** que están mandingando ellos.
+- **[04:31]** Eso me dieron en día
+- **[04:32]** de allí,
+- **[04:33]** así que todavía no le he revisado
+- **[04:34]** la verdad.
+- **[04:35]** Yo he comentado
+- **[04:38]** que me estaba dando problemas
+- **[04:40]** el turbo pack,
+- **[04:41]** que están mandando
+- **[04:42]** lo de la página web
+- **[04:43]** el de fronten.
+- **[04:45]** Él me dijo que
+- **[04:47]** él ha tenido abierto la página
+- **[04:49]** por un diente
+- **[04:50]** de la página web.
+- **[04:51]** Entonces,
+- **[04:52]** la página web
+- **[04:54]** es un diente
+- **[04:55]** de la página web
+- **[04:57]** que se va a sucedido
+- **[04:59]** así que,
+- **[05:00]** capaz que está,
+- **[05:01]** está un diente
+- **[05:03]** de esa parte,
+- **[05:04]** tal vez sí están usando el web.
+- **[05:06]** Espey,
+- **[05:07]** no sé cómo era.
+- **[05:08]** Pero me recomieno
+- **[05:09]** la ejecutarle de otra forma,
+- **[05:11]** porque se ejecutra
+- **[05:13]** con turbo pack automático.
+- **[05:15]** Tal vez para lanzarle
+- **[05:17]** ejecutaron con el otro.
+- **[05:18]** Pero sólo no lo he dejado
+- **[05:23]** a través del navegador
+- **[05:24]** de la página.
+- **[05:26]** recién el hierme pasó
+- **[05:29]** lo de la usuación.
+- **[05:32]** Ya.
+- **[05:34]** Antes de allí,
+- **[05:35]** me pasaron el link de la página,
+- **[05:37]** y el hierme de la usuaria
+- **[05:39]** así que todavía no le he revisado.
+- **[05:41]** Sóbvio el la página y ve que
+- **[05:43]** que tiene su local cosa.
+- **[05:45]** Ok.
+- **[05:47]** Bueno,
+- **[05:49]** con el proceso que ellos hicieron del semestre pasado,
+- **[05:57]** donde tenemos el sitio web, donde tenemos los datos de los emprendedores,
+- **[06:03]** los datos del emprendimiento y los datos del modelo de negocio
+- **[06:08]** que ustedes pudieron escuchar que son base,
+- **[06:11]** para poder realizar lo que nosotros vamos a hacer ahora, que es el plan de negocio.
+- **[06:17]** Entonces, de acuerdo a lo que recibimos,
+- **[06:23]** donde lo tenía yo, en descargas de vista,
+- **[06:28]** y aquí está este plan de negocios chocopun.
+- **[06:45]** La idea sería llegar a esto que ellos le llaman dashboard, no,
+- **[06:49]** donde está el resumen de todos los datos que manejan con su negocio.
+- **[06:58]** Y partir de esta fecha, creo yo,
+- **[07:09]** donde, bueno, estos datos ya lo tendríamos dentro del,
+- **[07:16]** dentro del que, dentro del modelo de negocios,
+- **[07:21]** esto de aquí que dice objetivo de venta mensual,
+- **[07:28]** y esto no lo tenemos, esto debe ser calculado en base algo,
+- **[07:34]** entonces esto no lo tendríamos todavía.
+- **[07:43]** Esto de aquí del segmento de clientes no se si estará dentro del modelo de negocios que ya hicieron,
+- **[07:50]** o sería de crearlo, esta parte que dice investigación de mercado,
+- **[07:55]** de lo que yo le escuché a la economista del municipio,
+- **[07:59]** dijo que esto es lo que se tiene que realizar.
+- **[08:03]** Entonces, esto no es que sean datos que vienen predeterminados,
+- **[08:08]** o predeterminados.
+- **[08:09]** Si no más bien, son datos que los técnicos del municipio,
+- **[08:13]** en este caso, sería los que van a ingresar esto.
+- **[08:16]** Toda esta información, no es que la maneja directamente los emprendedores,
+- **[08:22]** sino toda la información, la maneja en los técnicos del municipio,
+- **[08:26]** el emprendedor únicamente recibe el reporte, que ya le da el sistema,
+- **[08:31]** pero en sí quienes van a manejar el sistema, sería los técnicos del municipio.
+- **[08:37]** Esta parte, sino no hay no.
+- **[08:41]** El producto y todos estos costos que ponen aquí.
+- **[08:47]** Entonces, esto lo está calculando con fórmulas,
+- **[08:58]** en base a estos datos iniciales de por aquí,
+- **[09:02]** está haciendo los cálculos de esto.
+- **[09:06]** Entonces, es lo que tendríamos que automatizarnos,
+- **[09:10]** los productos, los costos fijos,
+- **[09:13]** esto de la inversión,
+- **[09:15]** esto del financiamiento, lo de la proyección,
+- **[09:19]** y lo que dijo los tres escenarios, no el conservador,
+- **[09:23]** que es al 70%, el base que sería el dato,
+- **[09:31]** al 100%, y el optimista donde se tiene una ganancia de 0.3 segundos.
+- **[09:42]** Esto del canvas, sí lo tenía hecho en la parte del modelo de negocio.
+- **[09:49]** El plan de acción es como son datos,
+- **[09:54]** entonces son cosas que simplemente tiene que ingresar,
+- **[09:59]** no se hace ningún cálculo.
+- **[10:03]** Y esta última parte de la evaluación financiera, si es cálculo.
+- **[10:07]** Entonces, deberíamos empezar por aquí,
+- **[10:13]** por esto del mercado, pero yo, o de los productos.
+- **[10:20]** Para que lo empiezan a hacer.
+- **[10:35]** Entonces, aprovechamos en estos días, que de pronto vamos a estar un poquito más lojos,
+- **[10:40]** que la próxima semana de hacer.
+- **[10:43]** Mircoles no tenemos clases, ¿no?
+- **[10:45]** Ella no tenemos clases.
+- **[10:48]** Entonces, tratar de ver si se entusteres,
+- **[10:53]** se pueden realizar estas actividades un poquito para tener algo ya,
+- **[11:02]** y no quedarnos ahí sin hacer nada hasta enero.
+- **[11:08]** Entonces, comenten, digan, vanigisten.
+- **[11:14]** Bueno, por mi parte de como el grupo de documentación,
+- **[11:18]** bueno, no estaba el primer de acuerdo para hacer una reunión.
+- **[11:21]** Y pues seguir avanzando con el proyecto.
+- **[11:24]** Entonces, no sé, ahí sí con las otras partes, no sé.
+- **[11:31]** La idea sería que los quienes están al frente de cada equipo
+- **[11:37]** conversen entre ustedes y se pongan de acuerdo.
+- **[11:40]** Y en base a eso, poder no os, que se pueden organizarnos.
+- **[11:47]** Entonces, no sé, la próxima semana,
+- **[11:50]** en pejueves gobiernes, podrían hacer una primera reunión
+- **[11:55]** para ver que más que todo para definir,
+- **[11:58]** que es lo que van a hacer, y que puedan aprovechar esos días un poquito.
+- **[12:05]** Y después, cuando ya regresemos en elero,
+- **[12:08]** y ahí viendo lo que de pronto conversaron,
+- **[12:11]** aunque avanzaron en que se quedaron sin saber qué hacer,
+- **[12:15]** y a partir de eso seguir desarrollando el proyecto.
+- **[12:19]** Y hasta aquí, por toda la serie de cosas que han pasado,
+- **[12:24]** que no se reunían, que no nos daban información,
+- **[12:28]** y pasamos relativamente relajados, se puede decir.
+- **[12:33]** Pero a partir de enero el trabajo,
+- **[12:35]** sí, va a ser bastante largo, va a ser bastante,
+- **[12:39]** vamos a estar bastante estrechos de tiempo,
+- **[12:43]** por todo lo que no hemos realizado hasta aquí.
+- **[12:49]** Entonces, durante todo este mes delero,
+- **[12:54]** necesitaremos avances, si es posible, cada semana.
+- **[12:59]** Una primera, en la segunda, tercera, a cuarta, cuatro avances.
+- **[13:04]** Entonces, ahí sí, vamos a trabajar un poquito más argumentemente.
+- **[13:09]** Eso para indicarles a ustedes cómo está en la situación,
+- **[13:16]** para que ustedes vayan,
+- **[13:18]** viviendo lo que se tiene que hacer, por eso les decía que de pronto,
+- **[13:23]** como tenemos clases hasta el día miércoles hasta el 16.
+- **[13:28]** Me pronto, el viernes 18, podrían reunirse un ratito.
+- **[13:33]** Y planificar qué es lo que se va a ser.
+- **[13:38]** Eso.
+- **[13:41]** Entonces, ya sabiendo lo que se hace, bueno,
+- **[13:43]** hay cada uno hacer lo que tenga que hacer en estos 10 de caro.
+- **[13:48]** Y listo.
+- **[13:50]** Y en la primera semana que regresemos de las vacaciones,
+- **[13:54]** pues el viernes 8 de enero,
+- **[13:58]** nos pondríamos a ver qué es lo que hicieron,
+- **[14:03]** que no pudieron hacer, que adelantamos,
+- **[14:07]** ya deberíamos estar manejando el,
+- **[14:13]** lo que necesitamos de frongend, de baguete,
+- **[14:17]** y ya con los asesos hacia toda la puerta por,
+- **[14:22]** entonces, el compañero nos dice que,
+- **[14:24]** ayer ontienes resindandados las claves para que las,
+- **[14:28]** y no sé si sería algo ni de a compartirla o mejor soluced,
+- **[14:33]** que dece con esas claves y conforme le vayan pidiendo alguien
+- **[14:37]** en el específico elevadano, no les deatoros.
+- **[14:41]** Sí.
+- **[14:41]** Sí, ingeniero exactamente eso también me dijo el que,
+- **[14:45]** yo del servidor, que, como solo diga,
+- **[14:47]** visual información, validar lo que le hemos buscado a los de cuerd,
+- **[14:51]** que no de a todo mundo me pidió,
+- **[14:54]** porque, de hecho, dañen la base,
+- **[14:56]** se dañen el servidor y aquí no hacemos responsables.
+- **[15:00]** Exactamente es mejor que,
+- **[15:04]** más bien cualquier cambio lo que sea,
+- **[15:06]** lo cortíden con usted,
+- **[15:08]** y lo hagan, ¿no?
+- **[15:10]** Pero hagan un específico, no,
+- **[15:13]** no a todos.
+- **[15:14]** Así que, sí, no, no se está alimentando en cua,
+- **[15:16]** porque en lo que lo va a ser,
+- **[15:20]** los no recordó quién fue,
+- **[15:22]** pero de uno de los coordinadores,
+- **[15:24]** nos pasó también un jos de la base de datos,
+- **[15:27]** y en son también les indicar los demás miembros de cua,
+- **[15:31]** que no traten de modificar nada y que,
+- **[15:34]** esa que dejen lo estar como esta,
+- **[15:36]** que correntó el local cosa de no dañer las cosas.
+- **[15:40]** Un claro.
+- **[15:41]** Bueno, bueno,
+- **[15:42]** va de un respaldo por si acaso.
+- **[15:44]** Sí, sí, sí, es bueno.
+- **[15:46]** Entonces, como pueden darse cuenta, por ejemplo,
+- **[15:49]** ahorita estamos cinco compañeros de ustedes y mi persona.
+- **[15:53]** Sí, sí, sí.
+- **[15:56]** Entonces,
+- **[15:58]** hoy realmente empieza el trabajo ardo,
+- **[16:02]** y si es que no aprovechamos estos días,
+- **[16:04]** pues en el nero vamos a estar más apretados de lo que pensamos.
+- **[16:09]** Entonces, tratemos de realizar las actividades.
+- **[16:13]** Y como ya tienen los accesos y todo no demás,
+- **[16:19]** ayuda a me con la,
+- **[16:21]** como es la dirección,
+- **[16:23]** si le puedes describir aquí en el chat del sitio.
+- **[16:25]** No, la dirección del sitio ya le pasa.
+- **[16:29]** Sí, sí, sí.
+- **[16:32]** Sí, acá está el teléfono.
+- **[16:34]** Y acá es más sobre el tico.
+- **[16:38]** ¿Cómo pierde?
+- **[16:39]** ¿Cómo pierde?
+- **[16:42]** Le dejo mandando aunque no sé si le creó un usuario o les mando el usuario que tengo.
+- **[16:49]** Eh, creo que tenían dejan de ver.
+- **[16:54]** Me pasaron el usuario de administrador o lo que vi.
+- **[16:58]** Ya veras, porque ahí hay que examen.
+- **[17:04]** Exacto.
+- **[17:07]** Ya, lo que te iba a decir es que creo que la gente del
+- **[17:11]** municipio ingresó unos dos registros de emprendedores y los dejo ahí.
+- **[17:17]** O sea, ya no puedo seguir más.
+- **[17:20]** Porque, de acuerdo al flujo del proceso anterior,
+- **[17:26]** un emprendedor se registra y un técnico o sea de ver un usuario técnico del municipio
+- **[17:36]** que va a ser quien le apruebe o le niegue ese registro.
+- **[17:41]** Entonces, ellos creo que no manejaron eso.
+- **[17:46]** Entonces, ahorita, tú que tienes como administrador,
+- **[17:49]** vas a poder ver quién que usuarios están creados,
+- **[17:52]** creo que sólo estaba creado el supervisor del municipio y nada más.
+- **[17:56]** Sí, ayer me pasaron la verdad todavía no le revisaron la del usuario.
+- **[18:00]** Ya.
+- **[18:00]** Pero no te decísamos en con los códigos que teníamos.
+- **[18:05]** Es que hay una puga máxima de información,
+- **[18:08]** porque, por ejemplo, el pasante tiene acceso histórico a todo.
+- **[18:13]** Ya.
+- **[18:14]** Y eso, yo te gasi.
+- **[18:16]** Esto que ha hecho.
+- **[18:16]** Eso se lo puede restringir.
+- **[18:18]** No, ahorita, no, esto quería un poco centrarnos en la parte de,
+- **[18:24]** ya ir realizando la parte del plan de negocio, ¿no?
+- **[18:30]** Entonces, de pronto esa parte de seguridad,
+- **[18:33]** si es importante, pero la vamos a dejar un poquito del lado
+- **[18:37]** para poder avanzar en lo que nos interesa,
+- **[18:40]** que es del plan de negocios.
+- **[18:43]** Y lo que yo quiero es que entiendan bien el flujo.
+- **[18:48]** No es que solamente el usuario,
+- **[18:51]** todo depende del usuario técnico o del usuario supervisor,
+- **[18:56]** sino que depende de todas.
+- **[18:59]** Para que esa información fluya hasta donde debe llegar.
+- **[19:04]** En esta primera instancia, igual en la documentación que se les dio,
+- **[19:09]** había un ejemplo del modelo de negocio, ¿no?
+- **[19:13]** Que ellos ingresaron y lo pudieron generar todos sin ningún problema,
+- **[19:19]** con lo que está implementada hasta ahorita.
+- **[19:22]** Pero, como te digo, no, tenía que el supervisor aprobar
+- **[19:27]** esos ingresos de información de los emprendedores,
+- **[19:30]** de los emprendimientos, y luego pasa a la parte del modelo,
+- **[19:35]** en este caso, ¿no?
+- **[19:37]** Y a partir de eso, ya teniendo el ingreso de los datos de emprendedor,
+- **[19:43]** de los datos del emprendimiento, y de los datos del modelo,
+- **[19:47]** ya cuando tengan esas tres cosas,
+- **[19:49]** ahí recién pueden ingresar lo que es el plan.
+- **[19:53]** Sí, más a menos para que tenga su idea del de cómo debería ir el flujo de información.
+- **[20:01]** Y así mismo, el plan de negocios ya teniendo el modelo,
+- **[20:05]** lo tiene que ingresar un técnico.
+- **[20:07]** Sí, una vez que el técnico ingresa la información,
+- **[20:10]** el supervisor deberá aprobar esa información que ingresó el técnico.
+- **[20:16]** Entonces, ahí hay otro punto de control, ¿no?
+- **[20:23]** Pero necesitamos que ustedes desarrollen algo
+- **[20:26]** para hacer una nueva reunión enero
+- **[20:29]** con la persona de un principio.
+- **[20:31]** Un ligero inconveniente.
+- **[20:33]** A ver, te no existe el váltonico.
+- **[20:37]** Y tres roles, a bien, no me acuerdo.
+- **[20:40]** Hay los siguientes roles,
+- **[20:42]** han ministrador, supervisor,
+- **[20:43]** pasante, y lector.
+- **[20:46]** Y lector, administrador, supervisor.
+- **[20:52]** Pasante, y lector, nada más.
+- **[20:57]** ¿Parece que había un técnico?
+- **[21:00]** No, esos son todos los roles que aparecen para crear.
+- **[21:02]** Eso le revisamos ya.
+- **[21:05]** ¿Y si no tienes los datos del emprendedor?
+- **[21:10]** Los datos del emprendedor puede ser ingresado por pasante
+- **[21:14]** y si más no recordo el supervisor.
+- **[21:16]** Bueno, el administrador pueda ser de todo, pero igual.
+- **[21:20]** Su permiso de parte cita.
+- **[21:22]** Bueno, de pronto le pusieron otro nombre, pero es, o sea,
+- **[21:26]** dentro de la estructura del testa de apartamento de desarrollo económico,
+- **[21:31]** está el, el, el, el pasante que puede ingresar
+- **[21:36]** datos, pero nada más,
+- **[21:38]** está bien con el caso.
+- **[21:40]** El pasante también visualizado todos los emprendedores,
+- **[21:43]** todos los emprendimientos, con toda la información.
+- **[21:45]** No sólo en las que se los locales, stringir.
+- **[21:49]** De pronto, no sé, en lugar de pasante ponerle técnico,
+- **[21:54]** porque el técnico lo que hace es ingresar la información.
+- **[21:58]** No, del, del emprendedor, del emprendimiento,
+- **[22:02]** ellos ingresan la información.
+- **[22:05]** Y luego el supervisor es que en la prueba o niega ese ingreso de información,
+- **[22:10]** algo así funciona el, el, el flujo, ¿no?
+- **[22:13]** El lector es el que ya está incluido.
+- **[22:15]** Ha hí зан bleiben.
+- **[22:17]** Sí después es quealo otros,
+- **[22:19]** elles están ahí son los Son cycles cuatro existentes.
+- **[22:22]** En primer caso de Leyvas son los datos para que le ingrese,
+- **[22:26]** för a que le veo de hay mismo.
+- **[22:30]** En el, el, el, me acuerdo creo que lo,
+- **[22:32]** Clarista va, con,
+- **[22:34]** admigate en el,
+- **[22:35]** que le tendimos a Estabado,
+- **[22:37]** de la te,
+- **[22:38]** ya no vale este,
+- **[22:39]** y se lo han cambiado.
+- **[22:43]** ¿ close a lo Pastor en loסario?
+- **[22:45]** si por WhatsApp pasa me pero. Perfecto ya el envío,
+- **[22:50]** eh, a ver,
+- **[22:53]** vinculación,
+- **[23:02]** hay el envío de los suagres.
+- **[23:05]** Ya, aquí estoy como administradora ahorita.
+- **[23:37]** Sí, eso es el furio del administrador.
+- **[23:40]** Ya.
+- **[23:41]** Y ha sido el único suario que hay ahorita que le veo.
+- **[23:44]** Ya, bueno,
+- **[23:46]** entonces hay
+- **[23:48]** estos datos creo que lo ingresaron desde el municipio,
+- **[23:51]** ¿no?
+- **[23:54]** Un prendimiento de cada uno y hasta aquí hablan llegada.
+- **[24:01]** Sí, en un suario solamente está uno.
+- **[24:04]** Sí.
+- **[24:05]** En un suario.
+- **[24:06]** Al ingresar nuevo suario y aparecen los roles.
+- **[24:11]** Ya.
+- **[24:12]** Entonces,
+- **[24:13]** este que dice modelo de marketing no es.
+- **[24:16]** Lo que tendríamos que hacer una vez que
+- **[24:19]** ingresemos.
+- **[24:21]** No.
+- **[24:22]** No.
+- **[24:23]** No.
+- **[24:26]** Ya,
+- **[24:32]** ustedes tienen el manual de usuario de esta.
+- **[24:35]** De esta aplicación,
+- **[24:36]** ciertos sí les pasamos.
+- **[24:42]** Sí,
+- **[24:43]** me no alce le tenemos en que quiero.
+- **[24:44]** Esa para que,
+- **[24:46]** que puedan seguir el flujo.
+- **[24:48]** O sea, lo importante,
+- **[24:49]** ahorita,
+- **[24:50]** por ejemplo,
+- **[24:51]** el trabajo de ustedes sería
+- **[24:53]** realizar un flujo completo.
+- **[24:56]** De,
+- **[24:57]** de esto,
+- **[24:58]** de crear un prendedor.
+- **[25:01]** Esy,
+- **[25:02]** ya la entendí mal дисculpara lo que hemos estado
+- **[25:05]** viendo es qué partes,
+- **[25:07]** hay gente.
+- **[25:08]** cannot.
+- **[25:09]** ese,
+- **[25:10]** o no lijemos enfermas.
+- **[25:12]** Entonces,
+- **[25:13]** ahora sería.
+- **[25:15]** deber como offensear la aplicación ahorita,
+- **[25:16]** no.
+- **[25:18]** Esy ahorita.
+- **[25:19]** Ningel primero está un prendedor.
+- **[25:21]** Aciんだ un rendimiento.
+- **[25:25]** De pronto,
+- **[25:26]** o banana del secuelto, desde aquí, le ingresamos los datos de esta persona, de este
+- **[25:34]** choco boom, aquí un hombre cualquiera le ponen y con este caso, para irle así en
+- **[25:42]** base a este, aquí, sí, y una vez que le podamos generar el famoso modelo de negocio,
+- **[25:53]** y a poder hacerlo lo que es la continuación,
+- **[25:58]** deja me ver, si es que donde tenía yo, la del modelo de negocio,
+- **[26:04]** pero que era,
+- **[26:07]** lo lo hice, se llamaba esta persona, ella,
+- **[26:15]** por aquí creo que tenía,
+- **[26:19]** ¿caquestaron las manuales?
+- **[26:22]** O está y los anteriores en el celular, pero que se puede ver.
+- **[26:38]** Y me he borrado y podemos cambiar por acá,
+- **[27:28]** o lo tenía por acá, deje de la verdad.
+- **[27:44]** No, no está aquí,
+- **[27:48]** en esta,
+- **[27:53]** aquí, aquí, aquí, aquí, aquí,
+- **[27:56]** ahí,
+- **[28:05]** en esta del modelo,
+- **[28:24]** no, este lo es,
+- **[28:27]** bueno, voy a buscarle
+- **[28:29]** no va sin eternamente, a ver cómo le hacemos, pero la idea, como te digo, es precisamente eso, no,
+- **[28:40]** ingresar un ejemplo, un loz, con el emprendimiento y generado el famoso modelo de negocios,
+- **[28:52]** y la idea sería que, quien tiene un modelo de negocios, pasar al plan de negocios, es decir, habría que hacer como una verificación,
+- **[29:03]** no, no sé ponerle mucho, algo de que ya tiene el modelo de negocio, y ahí sí, poder le activar la parte del plan de negocio,
+- **[29:13]** y que no tiene un modelo de negocio, pues no se activa el plan de negocio, eso no lo vemos.
+- **[29:19]** Perfecto, ya le he reviso que funciona hacia el programa.
+- **[29:27]** Eso, eso tocaría a ver.
+- **[29:36]** Y el montón lo del vol, con el mismo que daría como el técnico, porque de los cuatro que hay no.
+- **[29:43]** Yo pienso que el de, el de pasante que tiene, o sea, está el nombre de pasante, pero parece que puede hacer ingresar la información que es lo que nos interesa.
+- **[29:53]** Si puede ingresar la información y ver la historia, no debería ser un pasante.
+- **[30:00]** No, solamente cambia el el nombre, no te pongo.
+- **[30:05]** Ya les mandó con un informe, así, para que eso, eso se canviste.
+- **[30:11]** Ya, entonces eso para hacerlo y tener esa, esa ruta, ¿no?
+- **[30:17]** Y justo lo que que va a hacer ahorita, es también un poco, es poco intuitivo, el programa, no sé si eso no me impresiona.
+- **[30:26]** Pero todos los de cuán le vimos medio poco intuitivo.
+- **[30:30]** Ya, no nos moveamos tan quisquisiosos, porque ahorita no tenemos más.
+- **[30:37]** Ya, de lo que está hecho, no nos preocupemos mucho de lo que está hecho, más bien preocupemos de lo que nosotros vamos a hacer.
+- **[30:46]** Lo que necesitamos es los datos a partir de aquí, lo que ya tenemos de imprenedores, de imprenimientos y a partir de ahí el resto.
+- **[30:59]** Si estuvo intuitivo, no intuitivo, ahí dejemos, tratemos de utilizar estas plantillas con estos colores, eso sí,
+- **[31:08]** para seguir manteniendo la misma línea, los tipos de letras, todo eso, sigamos utilizando lo mismo.
+- **[31:18]** Si, más bien, sentemos en la parte de la funcionalidad del plan de negocios, de lo que tenemos que hacer que es esto, ¿no?
+- **[31:28]** Esto es lo que necesitamos.
+- **[31:32]** En alguna parte, ya cuando yo entre a la parte del plan de negocios, debo tener un sitio donde yo pueda ingresar esta información.
+- **[31:43]** Esto de la ficha, esto del mercado, de los productos, de los costos fijos, de la inversión, del financiamiento, de la producción, esto es lo que necesitamos.
+- **[31:58]** Y lo que necesitamos es que lo necesitamos, es que no lo entendemos, pero no te preocupes, no es lo que dice.
+- **[32:08]** También es parte de lo que necesitamos de saber, ¿no?
+- **[32:13]** Sí, sí, pues no pasamos del anterior.
+- **[32:17]** Ya, llebre.
+- **[32:19]** Ya, verán entonces de aquí,
+- **[32:22]** como tenemos a estermiércoles,
+- **[32:24]** ya, salvo que hay alguna necesidad,
+- **[32:28]** nos convocaríamos para la próxima semana,
+- **[32:32]** si no de aquí nos veríamos en energía.
+- **[32:36]** Y yo le da de mañana,
+- **[32:38]** todo lo que hablamos aquí les voy a mandar al grupo
+- **[32:41]** para que lo le estoy acompañados también
+- **[32:44]** y también conciencia y ya,
+- **[32:47]** hay que darnos cuenta que estamos 41 personas.
+- **[32:51]** No estamos solo seis o diez que estamos aquí.
+- **[32:55]** Estamos 41, entonces,
+- **[32:57]** cada uno debe realizar su aporte.
+- **[33:00]** Sí,
+- **[33:03]** entonces necesitamos un poco que,
+- **[33:06]** en este caso,
+- **[33:07]** David, líderes de esta parte
+- **[33:09]** con los compañeros que son cabeza de los otros grupos
+- **[33:13]** para que realicen las actividades que tienen que realizar.
+- **[33:17]** Y cualquier cosa, obviamente,
+- **[33:19]** lo coordinas conmigo,
+- **[33:20]** si es que necesitas de mi apoyo,
+- **[33:22]** para que lo realicen, ¿no?
+- **[33:24]** Sí.
+- **[33:25]** No hay que venir.
+- **[33:26]** Ya,
+- **[33:27]** listo.
+- **[33:28]** Entonces,
+- **[33:29]** es que no hay otra situación
+- **[33:32]** que la ríamos hasta ahí y nos veríamos
+- **[33:34]** el otro año,
+- **[33:37]** entonces,
+- **[33:40]** dependen de lo que necesiten,
+- **[33:42]** si es que no necesitan algo más,
+- **[33:43]** durante la próxima semana,
+- **[33:45]** me avisaron un hasta
+- **[33:47]** para reunirse lo que sea.
+- **[33:49]** David, Tim.
+- **[33:51]** He discutido.
+- **[33:52]** Yo tenía una duda,
+- **[33:53]** pero eso es a fuera de lo de vinculación
+- **[33:56]** de que la vio escrita el vasap.
+- **[33:58]** Sí,
+- **[33:59]** es que me quedaron,
+- **[34:00]** no, no, no,
+- **[34:01]** no, no, no, no, no.
+- **[34:02]** Fíjme estado desumiendo con algunos compañeros
+- **[34:04]** y en lo del trabajo me dijieron que
+- **[34:07]** hay el empase que estaba de convencimiento en eso.
+- **[34:10]** Siempre podría ayudar con ese
+- **[34:12]** la firm en el archivo que le pasé por favor.
+- **[34:16]** Algoazar,
+- **[34:17]** mismo, me pasaste.
+- **[34:18]** Sí.
+- **[34:19]** Algoaza.
+- **[34:20]** Algoaza,
+- **[34:21]** te voy a esperar mucho.
+- **[34:25]** ¿Cuál?
+- **[34:28]** Este de aquí.
+- **[34:29]** Este de aquí.
+- **[34:32]** Infórmula.
+- **[34:34]** Infórmula.
+- **[34:36]** Este.
+- **[34:37]** Este.
+- **[34:39]** Sí.
+- **[34:40]** Infórmula.
+- **[34:42]** Sí.
+- **[34:43]** Este que dice informe actividades
+- **[34:45]** vinculación.
+- **[34:46]** Sí.
+- **[34:47]** Sí.
+- **[34:48]** A ver, esperate un betal.
+- **[34:50]** Ah, ya.
+- **[34:54]** Ok.
+- **[34:57]** Ya.
+- **[34:58]** Ya le revisí,
+- **[34:59]** mañana, también.
+- **[35:00]** Entonces.
+- **[35:01]** Sí.
+- **[35:02]** Por favor, ingeniero.
+- **[35:03]** Solo sí.
+- **[35:04]** Ya, ya.
+- **[35:05]** No te preocupes.
+- **[35:06]** ¿Cómo gusta?
+- **[35:07]** Echísimas gracias.
+- **[35:08]** Ya, de pronto de los otros compañeros
+- **[35:10]** alguna duda largo.
+- **[35:12]** No.
+- **[35:14]** No.
+- **[35:15]** Pate.
+- **[35:16]** No, ingeniero.
+- **[35:17]** Un día.
+- **[35:18]** Entonces, a trabajar.
+- **[35:20]** Entonces, estamos entregar eso y cumplirlos
+- **[35:24]** los tiempos que tenemos determinados así que
+- **[35:27]** cualquier cosa en mi informa.
+- **[35:29]** Y seguimos trabajando.
+- **[35:31]** Te sacas con mucho la presencia
+- **[35:33]** y nos veremos en otra oportunidad.
+- **[35:35]** Espero que lo hago con jóvenes.
+- **[35:37]** Bueno.
+- **[35:38]** Bueno.
+- **[35:39]** Bueno.
+- **[35:40]** Bueno.
+- **[35:41]** Muchas gracias.

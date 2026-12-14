@@ -1,0 +1,1131 @@
+# Transcripción: Semana 7 - Clase 2 Gestión de Servicios de Acceso a Datos App Moviles-20261211_183021-Grabación de la reunión
+
+- **Duración:** 121.2 min
+
+---
+
+- **[00:31]** las actes de un recco.
+- **[00:38]** Hola, Pampavlos, van a marches,
+- **[00:39]** vemos un rotito, este conigno del demás, por favor.
+- **[01:11]** Tienca el teremca el desto, que no,
+- **[01:13]** no, wait, tienca, no,
+- **[01:14]** ¿Y está?
+- **[01:15]** En la noche van a marcher con todos.
+- **[02:37]** ¿Mas dos noches, ingen?
+- **[03:04]** Hola, mate, buenas noches.
+- **[03:06]** Bien, buenas noches.
+- **[03:10]** Hola, les buenas noches.
+- **[03:14]** Y esto, buenas noches con todos.
+- **[04:14]** Vamos a dar inicio, la clase número 2, de la semana 7.
+- **[04:20]** El tema que nos compete en día de hoy,
+- **[04:22]** es un digestión de servicio de acceso a datos.
+- **[04:25]** Vamos a plantear el objetivo de la clase,
+- **[04:28]** que es implementar servicios de acceso a datos.
+- **[04:32]** En una aplicación yón y con angular,
+- **[04:35]** que centralizen la comunicación,
+- **[04:37]** como servidor mediante a 7e cliente,
+- **[04:40]** para enviar peticiones y procesar las respuestas.
+- **[04:45]** Para eso antes de empezar,
+- **[04:47]** vamos a colocar una pizarrita,
+- **[04:50]** que ahora que me iba de responder en la pregunta.
+- **[04:54]** Les pasó el inlace de la pizarrita
+- **[04:59]** por el chat de la video llamada.
+- **[05:01]** Recortamos de igual forma que la clase anterior
+- **[05:03]** ya hicimos la configuración y algunos elementos
+- **[05:06]** dentro del proyecto que estamos empezando a desarrollar.
+- **[05:10]** Pero dejamos simplemente hecho el funcionamiento
+- **[05:15]** de la petición, del web service,
+- **[05:18]** pero sin acceso a datos reales todavía.
+- **[05:21]** Estó antes con ese...
+- **[05:24]** preambulo nosotros vamos a continuar el día de hoy
+- **[05:27]** y para eso les pido a su colaboración
+- **[05:29]** en la pizarrita que me sacaba de pasar el inlace.
+- **[05:36]** Me van colocando sus aportes por favor.
+- **[13:14]** Estos les agradezco a sus aportes,
+- **[13:16]** como bien mencionamos,
+- **[13:18]** son componentes de una aplicación
+- **[13:21]** que permite que sirve de intermediario
+- **[13:23]** para conectarnos con la base de datos
+- **[13:25]** desde algún otro.
+- **[13:27]** Lo otro programa, o desde varios programas,
+- **[13:30]** tener la conexión
+- **[13:33]** con los datos de la aplicación
+- **[13:35]** donde estén alojando.
+- **[13:37]** Estos vamos a continuar
+- **[13:39]** entonces ahora sí vamos a proyectar
+- **[13:41]** la presentación del día de hoy.
+- **[13:43]** Y como les había mencionado,
+- **[13:47]** vamos a hablar sobre
+- **[13:50]** y gestión de servicios de asexo datos.
+- **[13:53]** Pero la clase anterior
+- **[13:55]** haciendo un...
+- **[13:57]** ¿Recuerdo?
+- **[13:58]** Nosotros creamos el proyecto
+- **[14:01]** de agenda
+- **[14:03]** utilizamos
+- **[14:05]** o mejor dicho,
+- **[14:06]** importamos
+- **[14:07]** el ProvaIDach.tpclient
+- **[14:09]** en el app.tpmo.tc
+- **[14:12]** creamos un servicio que se llamaba
+- **[14:15]** acceso a servicio en el cual
+- **[14:17]** se construyó
+- **[14:19]** un método
+- **[14:21]** que era post data
+- **[14:23]** creo que mano recuerdo
+- **[14:25]** que gestionaba
+- **[14:26]** buen bien información
+- **[14:27]** en el web service,
+- **[14:29]** en este caso estaba
+- **[14:31]** gestionado
+- **[14:32]** mediante
+- **[14:33]** XMP
+- **[14:34]** como herramienta
+- **[14:35]** para crear el servicio web
+- **[14:38]** y
+- **[14:39]** accediamos
+- **[14:40]** con los conectados
+- **[14:42]** con una
+- **[14:43]** con un archivo
+- **[14:45]** punto de pecho
+- **[14:46]** en el cual tenía
+- **[14:48]** un método
+- **[14:50]** que simplemente verificamos
+- **[14:51]** y es que lo que enviaba
+- **[14:52]** desde el Android
+- **[14:53]** era igual a lo que
+- **[14:54]** teníamos puesto
+- **[14:55]** y el pecho
+- **[14:56]** con código quemado.
+- **[14:58]** Eso,
+- **[14:59]** básicamente,
+- **[15:00]** lo que símos a la clase anterior
+- **[15:02]** y dejamos
+- **[15:03]** creando
+- **[15:04]** la estructura
+- **[15:05]** de la aplicación
+- **[15:06]** las páginas
+- **[15:07]** y el servicio principal.
+- **[15:09]** El día de hoy
+- **[15:11]** vamos a continuar
+- **[15:13]** en base de ese proyecto
+- **[15:14]** a ver el servicio de exceso
+- **[15:16]** de datos
+- **[15:17]** y a la petición
+- **[15:19]** con información.
+- **[15:21]** Vamos a hacer
+- **[15:22]** las acciones
+- **[15:23]** de web service
+- **[15:24]** de persona.php
+- **[15:26]** el iniciarse
+- **[15:27]** y el consultar
+- **[15:30]** a hacer
+- **[15:31]** un verificarse
+- **[15:32]** de una que al cuenta
+- **[15:33]** recuperar clave
+- **[15:34]** y haremos todo
+- **[15:35]** esos paso a paso.
+- **[15:37]** Cuando lo objetivo
+- **[15:38]** y hacia la mencionado
+- **[15:40]** entonces vamos a
+- **[15:41]** ingresar.
+- **[15:42]** Como bien,
+- **[15:43]** hemos indicado la clasión anterior.
+- **[15:45]** Nosotros vamos a tener
+- **[15:46]** esta estructura,
+- **[15:47]** la página que va
+- **[15:48]** a hacer la del Android.
+- **[15:50]** De nuestro aplicativo
+- **[15:52]** de nuestro dispositivo
+- **[15:53]** vamos a tener
+- **[15:54]** un acceso de servicio.
+- **[15:56]** Este acceso
+- **[15:57]** de servicio
+- **[15:58]** va a ser el que
+- **[15:59]** se conecte
+- **[16:00]** directamente
+- **[16:01]** con el pecho
+- **[16:02]** el pecho
+- **[16:04]** en este caso
+- **[16:05]** con persona pecho
+- **[16:06]** y persona
+- **[16:07]** pecho
+- **[16:08]** va a ser la que
+- **[16:14]** se generamos
+- **[16:16]** una
+- **[16:17]** variable
+- **[16:18]** donde
+- **[16:19]** colocamos
+- **[16:20]** la horele
+- **[16:21]** del servidor
+- **[16:22]** que en este caso
+- **[16:23]** de la persona
+- **[16:24]** de pecho
+- **[16:25]** pecho
+- **[16:28]** en el local
+- **[16:29]** entonces
+- **[16:30]** de igual forma
+- **[16:31]** se creó un
+- **[16:32]** post de actora
+- **[16:33]** donde
+- **[16:34]** hacíamos
+- **[16:35]** la petición
+- **[16:37]** con achete
+- **[16:38]** pecho
+- **[16:39]** para enviar
+- **[16:40]** y recibir
+- **[16:42]** información
+- **[16:43]** con eso
+- **[16:45]** en este caso
+- **[16:47]** de la petición
+- **[16:49]** nosotros también
+- **[16:51]** vamos a
+- **[16:52]** estionar y
+- **[16:54]** centralizar
+- **[16:55]** la parte de los mensajes
+- **[16:57]** y las sesiones
+- **[16:59]** para que
+- **[17:02]** todo
+- **[17:03]** que
+- **[17:07]** de gestionado
+- **[17:08]** por el acceso
+- **[17:09]** servicio.
+- **[17:10]** Entonces
+- **[17:11]** nosotros vamos a generar
+- **[17:13]** bueno,
+- **[17:14]** esto ya lo generamos
+- **[17:18]** tenemos un constructor donde
+- **[17:20]** creamos
+- **[17:21]** un achete
+- **[17:22]** de pecho
+- **[17:23]** o que nacía
+- **[17:24]** de achete
+- **[17:25]** de pecho
+- **[17:26]** ahora vamos a utilizar
+- **[17:27]** el toas control
+- **[17:28]** para generar
+- **[17:29]** un mensaje
+- **[17:30]** de petición.
+- **[17:32]** generamos
+- **[17:33]** y el postata
+- **[17:34]** donde se envía
+- **[17:35]** un cuerpo
+- **[17:36]** y me recede
+- **[17:37]** bien.
+- **[17:38]** ahora vamos a generar
+- **[17:39]** el mostrador
+- **[17:40]** un mensaje
+- **[17:41]** que va a ser
+- **[17:42]** un aviso
+- **[17:43]** con todo
+- **[17:45]** vamos a generar
+- **[17:46]** un ejercicio
+- **[17:48]** y un serrar
+- **[17:49]** sesión
+- **[17:50]** que va a hacer
+- **[17:51]** los que van a permitir a mi
+- **[17:52]** gestionar
+- **[17:54]** y deser el caso
+- **[17:56]** en imitar el acceso
+- **[17:58]** en base a generar
+- **[17:59]** el acceso
+- **[18:00]** de la baseatos
+- **[18:01]** si es que lo tuviremos
+- **[18:02]** en este caso
+- **[18:03]** para
+- **[18:06]** reestringir
+- **[18:07]** en base a perfiles
+- **[18:09]** es
+- **[18:10]** el aire
+- **[18:13]** entonces
+- **[18:14]** en el módulo
+- **[18:15]** nosotros ya habíamos
+- **[18:16]** insertado
+- **[18:17]** el provei de htpcline
+- **[18:19]** haciendo la importación
+- **[18:21]** y dentro de los proveis
+- **[18:23]** habíamos definido
+- **[18:24]** también el provei htpcline
+- **[18:26]** y con eso
+- **[18:27]** con ese registro
+- **[18:29]** que se hacía
+- **[18:30]** dentro de los proveis
+- **[18:31]** nosotros ya
+- **[18:32]** podíamos
+- **[18:33]** utilizar el acceso
+- **[18:34]** service
+- **[18:36]** en cualquiera
+- **[18:37]** de las páginas
+- **[18:40]** de igual manera
+- **[18:41]** generamos
+- **[18:42]** este postata
+- **[18:43]** donde vía
+- **[18:44]** vamos las cabeceras
+- **[18:46]** y dijimos
+- **[18:47]** y al por post
+- **[18:49]** al servidor
+- **[18:50]** que era la horele
+- **[18:51]** que estaba definida
+- **[18:53]** enviábamos el bodi
+- **[18:55]** en Jason
+- **[18:56]** y enviábamos las cabeceras
+- **[18:58]** los genders
+- **[19:01]** y sí modeste ejemplo
+- **[19:02]** de enviar
+- **[19:03]** el acción
+- **[19:04]** de los usuarios
+- **[19:05]** la clave con código
+- **[19:06]** que me ha dado
+- **[19:07]** para probar que
+- **[19:08]** el web services
+- **[19:09]** conectando
+- **[19:10]** de forma
+- **[19:11]** correcta
+- **[19:12]** con el
+- **[19:13]** y en este caso
+- **[19:21]** de ahí también
+- **[19:22]** lo que vamos a hacer
+- **[19:23]** es que nosotros hacer
+- **[19:24]** una petición
+- **[19:25]** en un post
+- **[19:26]** recibíamos
+- **[19:27]** información
+- **[19:28]** entonces
+- **[19:29]** estuvimos que
+- **[19:30]** hacer un subscribe
+- **[19:31]** para poder
+- **[19:32]** esperar la respuesta
+- **[19:33]** y dentro de hacer
+- **[19:34]** un subscribe
+- **[19:35]** utilizamos
+- **[19:36]** una variable
+- **[19:37]** que puede ser
+- **[19:38]** reesa
+- **[19:39]** puede ser cualquier variable
+- **[19:40]** que en un principio
+- **[19:42]** la dejamos
+- **[19:43]** de siempre
+- **[19:44]** res
+- **[19:45]** para obtener
+- **[19:46]** información
+- **[19:48]** y lo que vamos a hacer
+- **[19:49]** es decir
+- **[19:50]** los genders
+- **[19:52]** y vamos a hacer
+- **[19:53]** dos puntos
+- **[19:55]** de ahí
+- **[19:56]** para poder recibir
+- **[19:57]** cualquier tipo de información
+- **[19:58]** y ahora
+- **[19:59]** la forma más fácil
+- **[20:00]** de poder tener acceso
+- **[20:01]** a los diferentes
+- **[20:05]** claves
+- **[20:06]** que viene dentro del Jason
+- **[20:08]** y también vimos
+- **[20:11]** la parte de verros
+- **[20:12]** que fallaba
+- **[20:13]** la respuesta desde el servicio
+- **[20:15]** ahora
+- **[20:16]** como les ha indicado
+- **[20:17]** vamos a generar
+- **[20:18]** este
+- **[20:20]** es el texto
+- **[20:21]** me va a mostrar un mensaje
+- **[20:23]** de esta manera
+- **[20:24]** no tengo que estar llamando
+- **[20:25]** constante
+- **[20:26]** o no tengo que estar construyendo
+- **[20:27]** mejor dicho
+- **[20:28]** cada que necesite
+- **[20:29]** todas hacer
+- **[20:30]** todo este proceso
+- **[20:31]** y no simplemente
+- **[20:32]** llamamos
+- **[20:33]** el mensaje
+- **[20:34]** el texto
+- **[20:35]** y este
+- **[20:36]** sin cargarale
+- **[20:37]** mostrarlo
+- **[20:38]** como
+- **[20:41]** entonces
+- **[20:56]** que
+- **[21:00]** vamos
+- **[21:02]** a tratar de
+- **[21:03]** hacer
+- **[21:05]** la idea de hablar
+- **[21:07]** y haciendo la conexión
+- **[21:08]** con la base
+- **[21:09]** de datos
+- **[21:11]** o estereamente
+- **[21:12]** haremos la consulta
+- **[21:13]** haremos también
+- **[21:14]** una verificación
+- **[21:15]** de cedo
+- **[21:16]** la creación de la cuenta
+- **[21:17]** y el cambio de clave
+- **[21:19]** entonces
+- **[21:20]** estos procesos
+- **[21:23]** vamos a tener
+- **[21:24]** respuestas
+- **[21:25]** y vamos a jugar
+- **[21:26]** con una variabilita
+- **[21:27]** que va a ser
+- **[21:28]** el estado
+- **[21:29]** que me va a de ver
+- **[21:30]** si es que la respuesta
+- **[21:31]** sea cual sea
+- **[21:32]** estos acciones
+- **[21:34]** pues verdadera
+- **[21:36]** fue falsa para
+- **[21:37]** yo poder controlar
+- **[21:38]** y mandar diferentes mensajes
+- **[21:40]** ahora vamos
+- **[21:41]** a consumir el servicio
+- **[21:42]** desde las páginas
+- **[21:44]** por ejemplo
+- **[21:45]** en el ojin
+- **[21:47]** yo necesito enviar
+- **[21:48]** el usuario
+- **[21:49]** la clave
+- **[21:50]** que en el usuario
+- **[21:51]** dijite
+- **[21:52]** en la aplicación
+- **[21:53]** y eso construí
+- **[21:55]** el cuerpo
+- **[21:58]** y ese cuerpo
+- **[21:59]** enviar al postata
+- **[22:01]** recibir
+- **[22:03]** a través del res
+- **[22:05]** y acceder a los diferentes claves
+- **[22:08]** que vienen y el cheizo
+- **[22:11]** y
+- **[22:13]** crear una sesión
+- **[22:15]** mostrar un mensaje
+- **[22:16]** y redereccionar
+- **[22:17]** a través del
+- **[22:18]** nav control
+- **[22:20]** recordemos
+- **[22:21]** que nosotros vivimos
+- **[22:22]** varias formas de trabajar
+- **[22:23]** para el redireccionamiento
+- **[22:25]** con
+- **[22:26]** una con las rutas
+- **[22:28]** a través del router
+- **[22:30]** y otra vez el nav control
+- **[22:32]** en cuál era la diferencia
+- **[22:34]** entre trabajar
+- **[22:35]** con el nav control
+- **[22:37]** o el trabajar con el router
+- **[22:41]** alguien está en vez de acuerdo
+- **[23:00]** alguien está en vez de trabajar
+- **[23:04]** con el nav control
+- **[23:06]** o trabajar con el router de angula
+- **[23:08]** a llamar a las diferentes páginas
+- **[23:21]** en este caso era
+- **[23:22]** que el nav control era
+- **[23:23]** el apropio de guionic
+- **[23:25]** y el router
+- **[23:27]** era propio de anglón
+- **[23:29]** entonces mayor beneficio
+- **[23:31]** tenemos al trabajar con el nav control
+- **[23:33]** porque
+- **[23:36]** utilizaba las animaciones
+- **[23:38]** propias de guionic
+- **[23:39]** básicamente
+- **[23:40]** y en cierta manera
+- **[23:42]** hasta un poco más sencillo
+- **[23:44]** la gestión del redireccionamiento
+- **[23:46]** y el envío de información
+- **[23:48]** entonces ahí vamos a hacer
+- **[23:49]** nosotros un login
+- **[23:51]** para enviar la información
+- **[23:53]** y hacer redireccionamiento
+- **[23:55]** aquí estoy generando un
+- **[23:59]** alguien me puede hacer
+- **[24:01]** acuerdo
+- **[24:02]** que así el navigate
+- **[24:12]** en redireccionó la página
+- **[24:14]** principal
+- **[24:15]** gracias Antonio
+- **[24:20]** Sí, redireccionaba
+- **[24:21]** en este caso
+- **[24:22]** a adireccionale a minú
+- **[24:24]** y me no va a quedar
+- **[24:25]** como que fuera una página
+- **[24:27]** principal
+- **[24:28]** no voy a poder hacer
+- **[24:29]** el atrás
+- **[24:30]** ahora eso
+- **[24:31]** funcionaba
+- **[24:32]** cuando nosotros estamos probando en el explorador
+- **[24:34]** o sólo se va a funcionar
+- **[24:36]** cuando yo ejecute
+- **[24:38]** en este caso
+- **[24:53]** en este caso
+- **[25:09]** en la vía de route
+- **[25:10]** va a funcionar
+- **[25:13]** en únicamente cuando
+- **[25:18]** ya esté probando en un dispositivo
+- **[25:20]** en el web
+- **[25:21]** no me va
+- **[25:23]** a
+- **[25:25]** funcionar esto
+- **[25:26]** del rúdic y agatrás
+- **[25:27]** y que no se
+- **[25:28]** lo que es aparte
+- **[25:29]** si no simplemente
+- **[25:30]** nada
+- **[25:31]** funcionar cuando yo lo provee
+- **[25:32]** dentro del dispositivo
+- **[25:35]** y unirse para mostrar el mensaje
+- **[25:37]** como está
+- **[25:40]** igual manera
+- **[25:41]** nosotros daremos
+- **[25:43]** o recogeremos
+- **[25:45]** un generador
+- **[25:47]** de sesiones
+- **[25:48]** para que cuando una persona
+- **[25:50]** inicie sesión
+- **[25:52]** obtener el código de esa persona
+- **[25:54]** para en base a ese código
+- **[25:56]** carga
+- **[25:57]** los contactos que le pertenece
+- **[25:59]** en esa persona
+- **[26:01]** y en base a ese código
+- **[26:02]** también
+- **[26:03]** consulta la información
+- **[26:07]** de esa persona para mostrar
+- **[26:09]** y para metrizar
+- **[26:10]** o personalizar
+- **[26:11]** se podría decir
+- **[26:12]** el menú
+- **[26:13]** donde el usuario va a iniciar
+- **[26:15]** sesión
+- **[26:16]** para que se nos llevó
+- **[26:17]** la fausto
+- **[26:18]** que no
+- **[26:19]** o la pepito
+- **[26:20]** pérrez
+- **[26:21]** o la María Chucho
+- **[26:23]** dependiendo de la persona
+- **[26:24]** que inicie sesión
+- **[26:26]** entonces
+- **[26:28]** eso
+- **[26:29]** vamos a desarrollarlo
+- **[26:31]** prácticamente
+- **[26:32]** igual manera
+- **[26:33]** vamos a generar
+- **[26:35]** la cuenta
+- **[26:36]** pérrez
+- **[26:37]** punto ochete
+- **[26:41]** mela
+- **[26:42]** está
+- **[26:44]** la venta mitad
+- **[26:45]** donde voy a hacer
+- **[26:46]** que un usuario
+- **[26:47]** sea autogener
+- **[26:48]** de su cuenta
+- **[26:49]** y vamos a hacer
+- **[26:51]** primero que verifique
+- **[26:52]** si es que es
+- **[26:53]** hacerla y existen
+- **[26:54]** porque si existen
+- **[26:55]** las sedos
+- **[26:56]** no va a ser datos
+- **[26:57]** eso quiere decir que
+- **[26:58]** los usuarios
+- **[27:03]** tiene esa cuenta
+- **[27:04]** entonces
+- **[27:05]** en el crear
+- **[27:06]** igual manera
+- **[27:08]** vamos en la información
+- **[27:10]** de la idea
+- **[27:14]** para tomar un camino
+- **[27:17]** o otro
+- **[27:18]** en base que se creó
+- **[27:19]** o no se creó la cuenta
+- **[27:21]** aquí tenemos
+- **[27:22]** el barricar clave
+- **[27:23]** para verificaciones
+- **[27:24]** que coinciden
+- **[27:25]** y en el guía
+- **[27:26]** esto solamente les estoy explicando
+- **[27:29]** porque ya lo vamos a hacer
+- **[27:31]** en la práctica
+- **[27:32]** aquí tenemos
+- **[27:33]** el crearseción
+- **[27:34]** y el obtener sesión
+- **[27:37]** y el serarseción
+- **[27:38]** que vamos a trabajar
+- **[27:39]** con el preferencia
+- **[27:40]** porque trabajamos con el preferencia
+- **[27:44]** de qué me sirve
+- **[27:45]** para qué me sirve
+- **[27:46]** o qué hace el preferencia
+- **[27:53]** creo que guardaba en
+- **[27:54]** preferencias
+- **[27:55]** o sea en memoria
+- **[27:56]** de guací
+- **[27:59]** gracias Antonio
+- **[28:00]** pero guardaba en memoria
+- **[28:02]** y se borrara
+- **[28:03]** o se mantenía
+- **[28:05]** ese en preferencia
+- **[28:06]** se mantenía
+- **[28:08]** gracias Antonio
+- **[28:09]** y corre entonces
+- **[28:10]** se me va a permitir
+- **[28:11]** guardar y se va a mantener
+- **[28:18]** igual manera
+- **[28:20]** vamos a
+- **[28:21]** modificar
+- **[28:23]** el poste
+- **[28:24]** tan para que
+- **[28:25]** si es que
+- **[28:26]** tarda
+- **[28:27]** más de 8 segundos
+- **[28:28]** la respuesta
+- **[28:29]** me salga un mensaje
+- **[28:31]** de que no se pudo
+- **[28:32]** con el conservador
+- **[28:33]** por ejemplo
+- **[28:34]** para que
+- **[28:35]** para darle
+- **[28:36]** una experiencia
+- **[28:37]** de los usuarios
+- **[28:38]** más enriquecedor
+- **[28:39]** y que no se quede
+- **[28:40]** ahí pensando
+- **[28:41]** y el usuario
+- **[28:43]** piensa que está procesando
+- **[28:45]** cuando el servicio
+- **[28:46]** y ese puede ver
+- **[28:47]** caído
+- **[28:48]** o el servicio
+- **[28:51]** este aparato
+- **[28:52]** es un error
+- **[28:53]** del sistema
+- **[28:54]** y me muestra el mensaje
+- **[28:56]** como está
+- **[29:01]** listo
+- **[29:02]** entonces vamos a
+- **[29:03]** la práctica
+- **[29:07]** me permiten
+- **[29:10]** voy a abrir
+- **[29:12]** el dicho
+- **[29:13]** el estudio
+- **[29:14]** de
+- **[29:15]** se reban
+- **[29:16]** esto es también
+- **[29:17]** lo voy haciendo
+- **[29:18]** la par
+- **[29:38]** entonces hasta ahí
+- **[29:39]** nos debíamos quedado
+- **[29:40]** el anterior
+- **[29:41]** que hace
+- **[29:42]** y me ando
+- **[29:44]** información
+- **[29:47]** y
+- **[29:49]** entonces
+- **[29:52]** que vamos
+- **[29:54]** vamos a
+- **[29:57]** empezar
+- **[29:58]** creando
+- **[29:59]** en el acceso
+- **[30:01]** de este
+- **[30:02]** aquí tengo
+- **[30:03]** el post data
+- **[30:04]** que me envía
+- **[30:05]** y me recibe
+- **[30:06]** la información que envía
+- **[30:07]** el web sales
+- **[30:08]** ahora vamos
+- **[30:09]** a crear
+- **[30:10]** el para generar
+- **[30:12]** los diferentes
+- **[30:14]** y variable
+- **[30:15]** de sesión que voy a utilizar
+- **[30:18]** entonces
+- **[30:19]** vamos a generar
+- **[30:21]** un
+- **[30:22]** método
+- **[30:23]** que va a ser
+- **[30:24]** a cinco
+- **[30:25]** que se va a llamar
+- **[30:26]** y
+- **[30:27]** crear
+- **[30:33]** se siente
+- **[30:34]** este crear
+- **[30:35]** se siente
+- **[30:36]** lo que va a recibir
+- **[30:37]** el juguiden
+- **[30:38]** que va a ser
+- **[30:39]** estring
+- **[30:44]** y también va a recibir
+- **[30:46]** el valor
+- **[30:47]** de igual manera
+- **[30:48]** va a ser estring
+- **[30:51]** los cada que crea
+- **[30:52]** una sesión
+- **[30:53]** lo va a decir que me mande líder
+- **[30:54]** y que me mande el valor
+- **[30:56]** que se va a guardar en ese
+- **[30:59]** el valor
+- **[31:01]** y voy a llamar
+- **[31:03]** el preferenz
+- **[31:05]** preferenz.7
+- **[31:09]** y lo digo que
+- **[31:10]** con lo que
+- **[31:11]** en que
+- **[31:17]** el idea que me venía
+- **[31:19]** la persona
+- **[31:21]** y en valor
+- **[31:26]** el valor que me venía
+- **[31:27]** la persona
+- **[31:29]** y con eso voy a generar
+- **[31:31]** yo
+- **[31:32]** la sesión
+- **[31:34]** como te
+- **[31:38]** entonces ahí estoy haciendo
+- **[31:39]** el crear sesión
+- **[31:42]** no se hace mayor cosa
+- **[31:45]** de igual manera voy a hacer
+- **[31:46]** un obtener sesión
+- **[31:48]** ni esta obtener sesión
+- **[31:56]** ni tal que le voy a pedir
+- **[31:57]** es el item
+- **[31:58]** y el item
+- **[31:59]** dos puntos de string
+- **[32:01]** porque me va a salir de
+- **[32:03]** yo consulto
+- **[32:04]** y obtengo
+- **[32:06]** el
+- **[32:08]** el valor que esté
+- **[32:09]** almacenado en ese
+- **[32:11]** retorno
+- **[32:16]** a white
+- **[32:17]** preference
+- **[32:23]** de
+- **[32:47]** la
+- **[33:02]** y ahora vamos a generar el cerrar sesión, en este cerrar sesión, yo no voy a pedir nada,
+- **[33:20]** lo único que voy a hacer es eliminar todos las sesiones que tengan abiertas, podría
+- **[33:25]** que decir, pero es por el punto clara, así es que me han no recordamos, y con eso
+- **[33:31]** tendría que crear sesión, que lo obtener sesión y el cerrar sesión, que sería
+- **[33:42]** los tres que me van a permitir a mi generarlas variables, como el preface, a
+- **[33:47]** les espero un ratito por si alguien está copiando, y esto es los continuos, aquí en el
+- **[36:30]** acceso, también voy a generar una función para que me permitamos tradar mensajes, si
+- **[36:37]** acueres en que todas tienen una estructura que yo debo generar, entonces vamos a generar
+- **[36:42]** esa estructura para unicamente llamarlo, enviando el mensaje o el texto que quiero
+- **[36:48]** esto, y con eso me ahorro algunas líneas, y reutilizo el código, entonces voy a empezar
+- **[36:55]** importando el toad control, que es el que yo voy a necesitar, en el constructor aparte de
+- **[37:05]** la chite de peculent, voy a generar un toad, ceterl, que va a ser del tipo toad control,
+- **[37:25]** estoy generando un toad ceterl, que es simplemente es una variable que yo le pongo, cualquier
+- **[37:30]** nombre, lo pueden colocar, y entonces voy a generar el método que va a ser la construcción,
+- **[37:42]** se podría decir de todas las puntuales, y voy a llamarle mostrar mensaje, en este
+- **[37:52]** motor de mensaje, yo le voy a decir el usuario que me envía el texto que se quiere
+- **[37:57]** demostrar, entonces este texto va a ser un estrín, voy a generar una constante que va a ser
+- **[38:06]** a un té o todas con que yo les voy a ver ustedes, al white, disbunto todo, todo es control,
+- **[38:17]** un toad, la visión de palentas, y ahora sí de lo ya, y pongo los paranos, meseí, y manda el
+- **[38:27]** texto que me va a enviar en usuario, va a poner la duración, va a ponerle de 3.000,
+- **[38:36]** la posición, le voy a poner que sea top y muestra en la parte superior y nada.
+- **[38:46]** Los con esto, yo ya tengo y en otro mensaje que me hace la construcción y es simplemente
+- **[38:56]** lo voy a llonar, así me olvidé poner el presente, ahí sí está funcionando, no le construyó
+- **[39:09]** en base al mensaje que me me ilozoario y lo amastro, ya.
+- **[39:15]** Los con esto, teníamos y a los funciones necesarias creo y yo, si necesitamos algún otro
+- **[39:22]** mensaje más adelante la crea, vamos a ver si es que no hay ningún error, si, si, a la
+- **[39:32]** agenda, yo digo, ser para lanzar la aplicación, ahí le vamos a lanzar ahí, esperamos un
+- **[39:40]** ratito y debo el manera les queda visible en nuestro mensaje por si están copiando, y
+- **[39:55]** como pudieron ver si este eje cutano sin ningún problema, ahí les esperó un rato para
+- **[39:59]** que acaban de copiar el mensaje en la más, entonces continuamos, vamos a hacer ahora el
+- **[43:48]** formulario del loge, y vamos entonces nos vamos a ir al home el home actor de loge,
+- **[43:55]** porque ese es el que va a estar por defecto, ¿no? Entonces en el home, vamos nosotros aquí
+- **[44:01]** en vez de blan, vamos a ponerle a agenda, voy a eliminar todo el idiom content y aquí en
+- **[44:10]** el idiom content, vamos a ponerle este full screen, voy a evitar y le voy a poner un
+- **[44:16]** plaz, y le vamos a poner y yo un pedi, no primero, yo un pedi, perdos veces clas,
+- **[44:34]** las y un pedi, aquí voy a generar un y un imput, voy a generar un imput, vamos a poner
+- **[44:48]** un label dentro del imput para nuestra poniendo otro label ahí mismo, vamos a
+- **[44:53]** ponerle usuario, vamos a ponerle un label placement, un label placement, y vamos a
+- **[45:19]** ponerle latín, y vamos a dar un nombre, vamos a dar un nombre con el engimo, ahí está
+- **[45:37]** vamos a dar un nombre, en este caso me da poner un texto en usuario, estamos ahí con el
+- **[46:54]** idiom, vamos a hacer lo mismo, como algo parecido mejor dicho, vamos a colocar otro idiom
+- **[47:00]** imput, y un imput, en este idiom, igual manera, vamos a poner un label, vamos a hacer clave,
+- **[47:13]** vamos a colocar este type password, el engimo del proyecto, y le vamos a poner un type password, ahí está
+- **[47:57]** vemos, el engimo del label, no importa que esté como ayúscula, ahí perdón, en la primera, gracias
+- **[48:18]** gracias gracias, vamos a colocar un y un buton, esta y un buton, vamos a ponerle expente, que se
+- **[48:32]** pongan bloque, expente bloque, el color le vamos a poner el supses, y vamos a generar un evento
+- **[48:45]** clic, pero vamos a decirle que cuando de clic, llame al login, un método que todavía no no te
+- **[48:57]** me crea algo, y vas a ponerle aquí, y no, si era una vez vamos a generar, voy a poder
+- **[49:11]** botar un para mostrar escribiendo tu intodo de me, uno que se va a llamar, crear cuenta, este
+- **[49:25]** crear cuenta, vamos a poner con un filpler para que se diferencia, que no se igualito
+- **[49:32]** no le vamos a poner expándolo, ni lo vamos a poner, no vamos a llamar ningún evento, sin
+- **[49:53]** no voy a, en este caso voy a utilizar el router, el router link, para birecionar el editamente,
+- **[50:01]** a uno que se llama, con la cuestión cuenta cuenta cuenta, y le digo que vamos a hacer
+- **[50:10]** que la mía la cuenta, a la página cuenta, voy a meter el router excesario, porque no tengo
+- **[50:21]** creato excesario en el router, está y escribiendo y te que se clave ni el login como tal, entonces
+- **[50:29]** ahí les despero un ratito, si es que está en copiendo, le está creado, entonces ahí tenemos
+- **[53:12]** la parte de disson, ahora vamos con la parte de el tabescript, entonces vamos a hacer un
+- **[53:19]** page.tc, aquí voy a definirte que esté usuario, los puntos de string y van a comir con
+- **[53:31]** mía, de que esté mirada, ven, los puntos de string, mía familla, y con eso ya debería
+- **[53:43]** verse y no los de acá, de esto, vamos a generar el login, entonces ahí, así aquí si nos
+- **[53:55]** es esto, entonces voy a borrar esto, que hicimos anteriormente, que lo hicimos únicamente
+- **[54:01]** para demostración, entonces no voy a utilizar, no voy a utilizar el login y así que
+- **[54:12]** le voy a eliminar, es más que voy a quitar la implementación, que hicimos solo para hacer esa
+- **[54:18]** parte de cita, y voy a generar con el acceso servicio y aquí está en lo utilizar el
+- **[54:25]** map control, entonces voy a llamar el map control, y a entonces el map control
+- **[54:41]** y entonces acá también tensía yo, que colocar un map, se tiene el leque va a ser de
+- **[54:48]** un map control, ahí esto, y porque esta no acabo a estos, aquí estamos, voy a bajar para
+- **[55:03]** que se vea mejor, esto, esto le ganó así, ahí estaríamos, pero voy a ser pagando por
+- **[55:20]** ese caso, ya, ahora sí, y va a ser el login, con esto ya no daría tener errores,
+- **[55:31]** y voy a ver, y casi es que se está cargando la página sin ningún inconveniente, sí, correcto,
+- **[55:38]** y todo es como pueden ver, se está cargando ya a usuario, y se hace para arriba, clave, se hace
+- **[55:45]** para arriba, porque les posee flotin, ¿no? De aquí está el iniciar sesión y aquí está el
+- **[55:52]** crear cuenta que se ve diferente, por lo que le pusimos transferente en el fil, estamos
+- **[56:00]** hasta ahí, entonces, perdón, vamos a login, el login vamos a construir lo que vamos
+- **[56:16]** a enviar al web service, con datos, va a ser igual a los datos, va a ser igual a acción,
+- **[56:35]** aquí vamos a enviar login, también vamos a enviar un usuario, y aquí en un usuario vamos
+- **[56:51]** a enviar lo que tiene la caja de texto, textos, usuario, enclave, vamos a enviar lo que tiene
+- **[57:01]** la caja de texto, texto, claro, y no necesitan enviar nada más, entonces ahí construí todos
+- **[57:11]** los datos que yo voy a enviar al web service, ahora voy a llamar al service, y es punto
+- **[57:24]** servicio, punto post data, que era el método que ya creamos los otros, ahí le envió
+- **[57:32]** que voy a enviar los datos, punto, me es suscribo, dentro de esa suscripción, yo voy a
+- **[57:44]** decir que voy a recibir un res, y este res va a ser de tipo en mi, y recibo, ahí estamos,
+- **[58:02]** ahora aquí, yo recibo, y voy a preguntar si es que res, que es la variante de color que
+- **[58:14]** ya lo he sido, he estado, es igual igual al trum, es que he estado, es igual igual al trum,
+- **[58:44]** vamos nosotros a ser una acción, y caso a otra área vamos a hacer otra acción, si es que le
+- **[58:50]** estado, o si es que el usuario que se está tratando de lo que era no estar en trode la base de
+- **[58:56]** eso, entonces qué voy a hacer, si es que el estado es igual al trum, yo voy a crear una variable
+- **[59:03]** de esa acción, sobre general, una white, y es punto servicio, punto, yo aquí tengo el creo
+- **[59:13]** sesión, se los eseción, y todos los demás, no, está más ahí, entonces, hago el punto
+- **[59:51]** de servicio y aquí tengo el creo de acción, voy a crear una acción, aunque voy a crear una
+- **[59:57]** acción, ahí, pero voy a crear una acción que se vaya a llamar con el persona, es la variable
+- **[60:08]** que estoy creando, no, y en esta copa persona le digo que coja res, punto código, y voy a
+- **[60:16]** verme de ese, el buen servicio, a través del res voy a poner punto código, estamos, entonces
+- **[60:28]** es que ya funciona esto, si es que esto no me da ningún error, pero no, ahí en el agua
+- **[60:39]** y no posee, no está lo, con personal, es código, en el servicio le posee la white, perdón,
+- **[61:01]** aquí va a llegar a white, ya, si es que se asoma ese, y está todo bien, voy a ir seleccionar
+- **[61:11]** entonces aquí voy a utilizar en Navigate, RUT, y le voy a decir que me enviye a la página
+- **[61:20]** no, me enviye a la página menos, caso contrario, si es que no está todo bien, si es que no
+- **[61:30]** encontró al usuario, entonces, ahí, yo voy a hacer que mande un mensaje, y ese mensaje,
+- **[61:40]** también lo voy a recibir desde el pH pick, pero ahora estamos poniendo sí un punto
+- **[61:49]** como, le digo RIS, punto mensaje, entonces de esta forma, tendría yo hecho todo el proceso
+- **[62:03]** para validar el loch, ya, ahí les espero de igual manera en un ratito, listo, ahora
+- **[68:16]** vamos a modificar el post data, con lo que les había dicho, para poder, en este caso,
+- **[68:28]** controlar si es que se cae el tiempo de espera, de la aplicación, entonces aquí en el
+- **[68:36]** acceso, vamos a importar dos cosas más, el time out, y vamos a importar también dentro
+- **[68:48]** del time out mismo, catch, error, y el empty, es lo estores, vamos a importar, si les tenemos
+- **[69:00]** separar para que esta que ingenie, no esta aquí, vamos a modificar un poquito el post data, por
+- **[69:06]** eso le voy a separar, entonces aquí en el post data, y tengo que recibir el código, tengo la
+- **[69:13]** creación de las constantes, para que se la podran en una sola línea para que no parece
+- **[69:18]** que se acción un montón de código, y tengo el retú, aquí en el retú, vamos a dividir,
+- **[69:27]** retú, 10.87, ten, ten, vuel post, en el post, perdón aquí, en el post, yo he envido
+- **[69:40]** al servidor, envido el body y com, hubo un puro en los gerdos, que voy a enviar, aquí voy
+- **[69:47]** a llamar el pipe, y este pipe me va a ayudar a comprar, dentro del pipe voy a mandar
+- **[69:57]** el time out, y le voy a decir que el time out le vamos a dar 8 segundos, se lo
+- **[70:03]** a dar 8 mil, si es que el time out da algún problema, no a dar respuesta, vamos a capturar,
+- **[70:11]** ese rosa, capturamos ese error, y vamos a mostrar un mensaje, dispunto, un mensaje, que es lo
+- **[70:29]** que teníamos de hecho, y vamos a enviar el texto de no ser pudo, conectar o el servidor,
+- **[70:42]** ese va a ser el mensaje, que vamos a mostrar, y si no, que retarde, y ahí estamos, con esa
+- **[70:58]** variación, controlamos en el propio post data, si es que el tiempo despera pasa y me
+- **[71:06]** vamos a mostrar el mensaje, nos va a decir que hemos, nos va a decir que hemos por favor
+- **[71:12]** el post data, hay les despera de igual manera un ratito, y por favor lo hago en los vuestras
+- **[72:30]** las librerías que importamos arriba por favor, claro, me visas para subir, no hay problema,
+- **[72:36]** creo que estamos ahí, me confirme, ah, es poco que arriba, estos son es que importen, gracias
+- **[76:54]** vamos a seguir modificando a este, ahora vamos a hacer que asome el espinner de que está
+- **[77:02]** cargando, si es loadink, para dejarle ya todo ok, entonces, que voy importar, para hacer que
+- **[77:13]** se asome, comence el cargando, vamos a utilizar un loadink control, es el loadink control
+- **[77:22]** me va a crear el espinner y me va a permitir mostrar el cargando ahí, el que va
+- **[77:28]** estar dando las vueltitas, entonces vamos a importar, eh, from, que igual manera es el
+- **[77:38]** era que estamos anterior, vamos a importar un switch, switch, switch map, eh, from,
+- **[77:49]** switch map y finaliz, finalize, eso es 3 más importantes, from, switch map, finaliz, y vamos
+- **[78:05]** a importar el loadink control, loadink control, loadink control es importe en el AC, al lado
+- **[78:13]** del todas controles, importe el loadink control, entonces, en el constructor, teníamos ya
+- **[78:27]** el primer hit, ahora sí lo va a poner a parte porque ya será celular, y aquí voy a poner
+- **[78:35]** otro, que va a ser el todas controles, todo loadink, loadink, loadink, loadink, se terele,
+- **[78:48]** el vez te va a ser del loadink control, ya, y vamos ahora a crear un método más, acá
+- **[79:03]** bajo, voy a crear otro método que va a ser el mostrar cargando y el ocultar el cargando,
+- **[79:11]** sin que mostrar cargando, este mostrar cargando, voy a ser que reciba un texto, pero lo
+- **[79:29]** va a poner un texto por defecto, si es que no se envía, texto le vamos a poner aquí cargando
+- **[79:36]** y punto a sus principios, y ahora sí voy a generar 10.1.1t control, perdón, 10.1,
+- **[79:51]** 10.1, ya me faltó crear una variada, pues no, acá arriba después del server, voy
+- **[80:02]** voy a crear una variable para el... para el Odinque.
+- **[80:09]** Voy a poner el private,
+- **[80:11]** lo Odinque va a ser igual.
+- **[80:15]** Lo Odinque voy a mandar con html y lo Odinelment.
+- **[80:32]** Lo voy a hacer para que lo vea.
+- **[80:37]** Lo Odinque, esto es una variable,
+- **[80:39]** le estoy pegando por defecto con la olión, lo Odinelment.
+- **[80:43]** Ahora, con esta variable en Rodinque.
+- **[80:53]** Yo voy a mostrarles,
+- **[80:54]** el cargán de un lodo,
+- **[80:57]** esto que cabe de general,
+- **[81:01]** va a ser igual a un awight
+- **[81:04]** y voy a hacer con un control de list,
+- **[81:06]** dis.lo Odinque,
+- **[81:09]** un tocreat,
+- **[81:11]** voy a hacer cuenta todos en concred,
+- **[81:14]** ablame,
+- **[81:15]** y mensaj,
+- **[81:17]** mes es los puntos el texto que está por defecto y lo llamo
+- **[81:31]** es punto de espontal y punto de presenta,
+- **[81:39]** con eso lo llamo, si gustan esto le ponemos de una sola línea para que no se vea,
+- **[81:45]** como que es mucho colido, a esta demostrar cargando y ahora vamos a hacer el ocultar cargando,
+- **[81:55]** así, ocultar,
+- **[81:59]** grando,
+- **[82:05]** este ocultar cargando,
+- **[82:07]** la guayt,
+- **[82:08]** y es punto,
+- **[82:10]** lo adim que era la variable que habíamos creado,
+- **[82:12]** anteriormente,
+- **[82:14]** lo adim punto de smis,
+- **[82:20]** y es punto,
+- **[82:24]** lo adim que después de que ya lo cerramos,
+- **[82:28]** le pongo que va a ser igual a un de fin,
+- **[82:31]** y estaría,
+- **[82:34]** ahí sol estamos creando las dos pulsiones,
+- **[82:36]** el mostrar cargando y el ocultar cargando,
+- **[82:40]** recuerden que ahorita como que estuvieramos armando todo
+- **[82:42]** para después solamente ocupar ocupar ocupar,
+- **[82:45]** ahí les desperonamente,
+- **[82:48]** me avisan si tengo que subirles,
+- **[82:50]** esto,
+- **[84:50]** espero que copieron,
+- **[84:52]** si no me avisan,
+- **[84:54]** si入es lo atrás,
+- **[85:03]** igual,
+- **[85:05]** ok gracias,
+- **[85:07]** ahora vamos a modificar el povos de aptal,
+- **[85:12]** en el post de la parte de recibir el利,
+- **[85:15]** voy a declarar una variable que se vaya a mercargando,
+- **[85:18]** que porda el pector,
+- **[85:20]** a poner tru.
+- **[85:22]** en los colas del cargando.
+- **[85:24]** caregando por defecto,
+- **[85:26]** a poner 2 jevers.
+- **[85:30]** Y ahora,
+- **[85:32]** vamos a poner o a dividir mejor dicho esta parte del server ya para que no
+- **[85:44]** quede muy amontonado podríamos decir entonces este de aquí vamos a ponerle
+- **[85:53]** con petición, ahí es mal, petición va a ser igual a todo esto dis punto
+- **[86:02]** del server y el headers, vamos a decir aquí con el post
+- **[86:13]** voy a multiplicar un poco aquí que pondras en y las ahí, ahí estamos
+- **[86:22]** los en petición van a desde el disdis punto de chité de bepo, diserver y hasta los
+- **[86:27]** headers, eso va en petición, ahora quime queda el pipe, esto le voy a poner a que
+- **[86:36]** bajito, aquí voy a hacer un reto y voy a mandar la variar le cargando
+- **[86:47]** si es que es igual a tru, pronto, dis punto a nuestra cargada, dis punto a mostrar cargada, abre
+- **[87:03]** si es lo, hablo si es lo paréntalo, dos puntos, aquí en el pipe, pero el pipe también lo
+- **[87:34]** vamos a modificar, yo tengo el reto cargando, esto va a separar, pronto, dis punto a mostrar
+- **[87:44]** cargando, qué es este from, este cargando, este no lo estoy cargando, solo se va a ejecutar
+- **[87:49]** cuando se, este, como se dice, cuando este, el formularía para ejecución, entonces espera
+- **[88:03]** que lo di que esté visible y ahí recién envía la información en los plas, si es que lo
+- **[88:09]** di que no está visible, no vamos a mostrar la, no va a enviar la ejecución del formular, más
+- **[88:14]** o menos así, entonces, aquí está el cargando, tengo el mostrar, tengo el from,
+- **[88:33]** tengo el null, dicen, ya, ahora tengo el pipe, venga el pipe voy a mandar un switch, se
+- **[88:44]** cuera que importamos un switch map, este switch map me va a permitir a enviar la
+- **[88:52]** petición o hacer la finalización, despendiendo del cargando que tenemos ahí arriba, entonces
+- **[89:00]** este switch map, le voy a decir que llame a petición, me llame a petición, come, hay bien
+- **[89:13]** el time out de los 8000, bien el cachezos, bien el todo lo que ya teníamos, y aquí le voy
+- **[89:24]** a poner en finales, a lo que es lo, a lo que es lo, y preguntó, es que cargando, y
+- **[89:44]** preguntó, es que el cargando está, pero le digo que lo mande a pultar, a apultar cargando,
+- **[90:03]** si es lo este, y me falta una llave, si es que no estoy mal, sé, ahora que me dice,
+- **[90:19]** por ahí me falta alguna llave, si me ayudan por ahí a ver, como que no existe,
+- **[90:25]** vamos a trascar cargando, y el acceso servicio, donde está el acceso servicio,
+- **[90:32]** el cargando, ah, el porque me falta hacer algo, creo, sí, me falta hacer una llave,
+- **[90:52]** creo, a ver, abrimos, cerramos, abrimos, cerramos, abrimos, cerramos, abrimos, cerramos,
+- **[91:08]** no, es esta bien, el pipe, a mi vista bien, pero el pipe está cerrando acá, en switch,
+- **[91:21]** también el cach, acerrando, esta cerrando, esto es lo mismo, si me ayudan a ver cuál me
+- **[91:34]** falta, sería el lexito, acá estaba la coma, ahí, primera cosa, y me falta cerrar algo,
+- **[91:46]** porque no me reconoce, si me falta alguna aparente, si es por aquí, y cargando, y
+- **[92:16]** su curta cargando, abro, cerro, cerro, abro, cerro, llave llave, me ayudan a ver,
+- **[92:42]** todo vale un poquito el código inger, dime dime dime, un poquito a su vale el código para
+- **[92:52]** ver todo el, todo la función, ahí está todo, si me espera que me da un groso,
+- **[93:05]** a ver el género está bien, está bien, está bien, está bien, está bien, está bien, está bien,
+- **[93:11]** está bien, está bien, le tú, abro, aparente, si es cargando, fron, disnos cercargando,
+- **[93:24]** si es redos puntos, fron, autoparente, si, tu, tu, tu, tu, tu pipe, aproparente, si, switch map,
+- **[93:39]** comapetición, comatenya 8000, cacherros, 10 puntos nuestros mensajes, abro, cerro,
+- **[93:54]** recto un tiempo, si es el cacherros, y si es el paréntesis, el cacherros, estamos ok,
+- **[94:11]** aquí me parece cerro, en chose que te el finalis si es un cargando,
+- **[94:29]** de cuator cargando si es, si es un cargado, me parece que es un cargando, no lo
+- **[94:47]** de dónde, no de dónde, cuando, no de dónde, cuando, y tanto de este
+- **[94:53]** y esa parte de Núli, ¿?, ¿Qué tan doble, esta parte de quién es Núli?
+- **[95:04]** No, es Yúli, que tan 2P, no sé, a mí si me es, si me se uvian lo sé,
+- **[95:10]** ¿No es que Dome que me está rena un equipo?
+- **[95:48]** No.
+- **[96:04]** He ido así de envía el chat.
+- **[96:06]** T cha cha cha.
+- **[96:51]** Mmm-mmm...
+- **[97:01]** Ah, ¿qué es Tenúli? ¿Quién no muerto?
+- **[97:11]** ¿Whis ¿Y je?
+- **[97:12]** ¿No va a dire?
+- **[97:19]** Me ha zenganado y...
+- **[97:21]** Para ti...
+- **[97:22]** No, no, no, no, no, no...
+- **[97:50]** No, no, no, no, no, no, no.
+- **[97:52]** Ok, disculpe, creo, creo que la línea 37...
+- **[98:00]** No está bien cerrada la llave.
+- **[98:05]** ya le revisé, pero ya están allá, salvo que ustedes hayan puesto alguna llave que me
+- **[98:14]** falta para irles de actuar a la herrós, y tal que vamos a hacer misión o no or,
+- **[98:22]** mostrar caragando, eso es su servicio, creo que se está cerrando la clase a que se
+- **[98:36]** es un servicio antes de tiempo, justo lo que me acabas de hacer mira que me declinen
+- **[98:49]** este mes, esta es el anguesta, porque ahí está el guía, pero ahí me da la boca, y ahí es donde
+- **[99:05]** se de quita el no, y ahí se va el de rol, así me sirvió, así, verdad es, por ahora no funcionen,
+- **[99:15]** es que decía que no, que eso lo hace que aceptaba, se o va, se o, como ese esto, se o va lo es, pero
+- **[99:24]** ahí va a vio, pues no de, todos de mi historia no se lo va a beble y yo, entonces es que me dijo eso, no es
+- **[99:35]** gente, pero no, pero no lo hay, se es que no, pero no, pero ya que no vio para ponerlo
+- **[99:41]** observable, ya se le hace un crónico, pero problema, ver cómo eso, entonces para probarle
+- **[99:51]** ahí un tú tú tú, y ya estoy esta en el home page.tese, datos, usuario, clave o se
+- **[100:13]** mirando al acción de logina. Ya, vamos a usar, al, al, al, al como es al web service a ser logina,
+- **[100:20]** entonces entonces, un tú voy a hacer el servicio primero, start, start, salada y vamos a usar
+- **[101:02]** la carpeta, claro, la carpeta, double, double S16, persona, double S26 en persona, entonces así tenemos
+- **[101:31]** este vamos a dejarle, porque lo copremos después, pero ya con datos, y voy activarle este
+- **[101:41]** login de acá, y ver y piquemos a ver si funciona o no funciona, y un excerpte para lo
+- **[101:54]** que no acuerdos con los lados, me usuario que clave tengo guardado, y ser uno de los
+- **[102:18]** estudios de estado, no se pudo conectar con el servidor dice que el pasado, que no existe la
+- **[102:43]** clase personal dice, eh, eh, no, 28, que bueno, eso es el HPP, ah, y me olvidé que le comenté anteriormente,
+- **[102:57]** ha dado comentado el requer, vemos ahí, y ahora que me sabe, no dejo esto, a lo origen,
+- **[103:17]** este de los decoros, igual es en el HPP, mi me, un error en esta cosa, usuario, clave, voy a
+- **[103:30]** abrir el celeste personal para ver que me está haciendo, si me está entrando a la
+- **[103:34]** con la consulta, que estamos en login, login, login, login, yo se entencia a ver que me
+- **[103:47]** está haciendo, no, no, no está entrando, no está entrando acá, con esa la ciudad, no está
+- **[104:09]** con los, eh, persona, a clave persona, eh, eh, y ver que, eh, persona entra a modelo, no está
+- **[104:37]** pues, sabe, esa persona, la conexión, el config, debí en bajo agenda, usuario a los claves
+- **[106:25]** con fíjito fechipim, no sé si fue indirecto en la conexión,
+- **[106:35]** no está la conexión con la conexión con la conexión con la conexión,
+- **[106:39]** la conexión de este que una arriba, con fíjito con fíjito, ¿pechipim?
+- **[106:46]** Este es los depechipim.
+- **[106:55]** En persona dice que me encuentre conexión en conexión en la línea dos,
+- **[107:10]** a veces está dentro de ese.
+- **[107:22]** Bueno, ahí estoy en mi ando polmeno, tiene una meterosa, ok?
+- **[107:37]** Usario dice mi.
+- **[107:40]** En la conexión, va a estar la conexión, suario, en la conexión,
+- **[108:04]** axama, suario. Bueno, está funcionando en la espine.
+- **[108:14]** Ah, ya, bueno, ahorita ya me está dando porque estoy en la línea de imprimirlo de la...
+- **[108:20]** persona. Chau, este hecho.
+- **[108:27]** Y encerles a persona también, chau, este hecho, ¿de qué?
+- **[108:31]** Se ve mucho argumento.
+- **[108:43]** La línea dos, se dice, se le va a estar escoprón.
+- **[108:47]** No, no, sí.
+- **[108:50]** ¿Qué pasa? Yo pensé que este persona estaba bien,
+- **[108:53]** ¿eh? ¿Qué tenemos teniendo errores aquí?
+- **[108:58]** Encerles que propersona a verse y persona, anclave, usuario clamen.
+- **[109:05]** Voy a ver cuál es el error.
+- **[109:08]** Bueno, acá, está bien.
+- **[109:29]** La sentencia está bien.
+- **[109:34]** Entonces aquí no es la problema.
+- **[109:38]** En persona te chipe.
+- **[109:42]** En ese persona, se les de persona.
+- **[109:49]** El sol manroje en posto, usuario, el posto clave.
+- **[109:54]** Se les de persona me devuelve un error ese,
+- **[109:58]** es que un rosa que está mal, pues.
+- **[110:05]** Eres ese.
+- **[110:32]** Si yo me senté, no sé ¿eh?
+- **[110:37]** En ese, ¿eh?
+- **[110:39]** Oggi, en ese, en ese,
+- **[110:43]** que se, mayor que se erroró un esicurificio sobre ni un eser espresta, pero por eso
+- **[110:51]** hay creo que está, me voy a mandar de me voy a dar repentía, o sea, la esponciona
+- **[111:06]** alguien está probando, tal vez, oye, estoy solita con el mundo, tengo algún error
+- **[111:38]** de conexión y no es logro verlo, bueno, estoy enmeando, no hay ese cual es cuéreo, ni
+- **[112:00]** conseguida, vale, lo gobabar el medio, lo han por favor, alguien por ahí, algo
+- **[112:33]** me inúme 1 dice, me dice, me dice cuelde, me dice, me dice, me dice que lo í,
+- **[112:40]** taí dice que me dice, si esto te le dice cuelde, me dice que lo í, en la coneció,
+- **[112:48]** me dice que lo í con écten, lo dice que se me dice, pero dijo malo, yo puedo
+- **[113:19]** ser suario, puedo sclar, yo puedo su alma, no hay un juego de nese
+- **[115:43]** El de persona no se quime dice el error.
+- **[115:50]** Ah, ya se les os.
+- **[115:54]** Perdón, bueno, eh.
+- **[115:56]** Ese no va a hacer el error.
+- **[116:04]** Ya funcionó.
+- **[116:06]** La medicuenta que estoy utilizando la misma variable.
+- **[116:09]** Y aquí en Cornel estaba llamando el método conectar,
+- **[116:12]** pero nunca llamaba el objeto que llamaba el método conectar.
+- **[116:15]** Y ahí me estábamos el error.
+- **[116:16]** Un pequeño error, me imprenta.
+- **[116:18]** Que de lo que me decuente, tenía el entoito, se lo misguí.
+- **[116:21]** Me no seguía de acá.
+- **[116:23]** Y, entonces, esta forma ya está funcionando.
+- **[116:26]** Y a me regresa, ya me ingresé el menú, ¿no?
+- **[116:28]** Si todo un usuario que no exista,
+- **[116:31]** ya me sale usuario clave incorrecto,
+- **[116:34]** si 2 debaja al servicio del samp,
+- **[116:40]** o no lo ingestaba la patch.
+- **[116:46]** Hayme va a dar el error de que no encuentran la conexión del servidor.
+- **[116:50]** Me esperaba yo segundos.
+- **[116:53]** Y me dice que no se puedo conectar con el servidor, ¿no?
+- **[116:56]** Entonces, hasta ahí estamos todo, OK, funcionando.
+- **[116:59]** Ahí estaba hasta el espina.
+- **[117:03]** De me ayudan y esa parte.
+- **[117:06]** Listo, chicos, vamos a la parte de las preguntas.
+- **[117:08]** Y aparece el ando de la clase, por favor.
+- **[117:12]** La pregunta es, ¿dónde se habilita chute?
+- **[117:14]** Te playen un proyecto con en Gimogos.
+- **[117:17]** Estoy a la hice la clase anterior igual.
+- **[117:21]** ¿Hay el trabajo?
+- **[117:30]** ¿En el colecto?
+- **[117:35]** Sí, pero no.
+- **[117:37]** En el apetemodo el tese.
+- **[117:40]** Sí, pero sí.
+- **[117:44]** ¿Y en qué parte de la pepemodo el punto test?
+- **[117:47]** Porque en la pepemodo el punto test, yo lo importo.
+- **[117:50]** Pero ¿dónde lo habilito?
+- **[118:02]** En Providers, ¿no?
+- **[118:03]** Aquí es en que en Prohiba del día hoy,
+- **[118:04]** yo le colocaba el Providerachite Tepe clic en para y habilitar,
+- **[118:08]** aparte de importarlo, no, obviamente.
+- **[118:10]** Eso estaba en un poco recto ustedes.
+- **[118:13]** La otra vez, ¿qué deba elachite te poso?
+- **[118:16]** ¿Y cuándo se envía la pepeción en base al...
+- **[118:21]** ¿Codigo que acabamos de colocar?
+- **[118:25]** ¿Quién devuelve un achete te poso?
+- **[118:31]** Y devuelve un observable.
+- **[118:34]** Correcto.
+- **[118:36]** ¿Y cuándo se envía la pepeción?
+- **[118:41]** Ya envía llamar a suscríbrio.
+- **[118:43]** Como suscríbrio se envía la pepeción.
+- **[118:45]** Yo os suscribo y estoy a la espera de esa pepeción.
+- **[118:49]** ¿Qué capa indica si la operación?
+- **[118:52]** ¿Cuál es si tosa?
+- **[118:53]** En el ejemplo que acabamos de hacer.
+- **[119:05]** Igual en suscríbrio.
+- **[119:08]** Sí, en suscríbrio, pero...
+- **[119:10]** Bueno, en el que hemos pasado...
+- **[119:12]** En los años...
+- **[119:15]** Sí.
+- **[119:16]** Pero teníamos una variable que me daba.
+- **[119:21]** Si es que la operación necesitosa,
+- **[119:22]** necesitosa que era el estado, ¿no?
+- **[119:24]** ¿Qué venía el túfals?
+- **[119:25]** ¿Qué viene desde el PHP?
+- **[119:31]** Bueno, esto no alcanzamos hacer.
+- **[119:33]** ¿Qué hacía un comprego así la...
+- **[119:34]** Una cedo logia existe?
+- **[119:37]** En este caso es la vez, ¿dólen?
+- **[119:40]** Y ¿qué me tode eliminar todas las variables y una sesión?
+- **[119:45]** En el método que acabamos de creer de...
+- **[119:47]** Se rarse.
+- **[119:48]** El un set.
+- **[119:56]** El set es un set.
+- **[119:57]** Un set, un set, un set, un set, un set.
+- **[120:01]** Sí, pero...
+- **[120:03]** No.
+- **[120:04]** En el clara, cuarte no, el cler, ¿no?
+- **[120:05]** En el preference.cler es el que elimina.
+- **[120:08]** Todas.
+- **[120:13]** Todas las variables que se hayan creado en el preference.
+- **[120:17]** Listo.
+- **[120:19]** Entonces, con eso terminamos la clase del día de hoy.
+- **[120:23]** La próxima semana, ya empezamos a hacer el cruz completo,
+- **[120:27]** y simplemente si no es una validación del log.
+- **[120:30]** Y no sé si alguien tiene alguna pregunta por favor.
+- **[120:33]** ¿Y qué solo por favor que nos ha ido abilitando la tarea de esta semana?
+- **[120:41]** Sí, sí, ahora y también.
+- **[120:44]** No, probable.
+- **[120:49]** Lista chicos, entonces, yo les agradezco por su presencia.
+- **[120:52]** Y Dios me diante, no destaremos viendo.
+- **[120:56]** La próxima semana.
+- **[120:57]** Una buena noche con todos.
+- **[120:58]** Cuídese en por ser bien.
+- **[121:00]** Chau, Chau.
+- **[121:01]** Es noche, señor.
+- **[121:03]** Chau, chau.
+- **[121:04]** No, no, chau.
+- **[121:05]** No, chau.
+- **[121:07]** Chau, chau.

@@ -1,0 +1,420 @@
+# Transcripción: Reunion_Tecnica_GAD_Ibarra_20261208
+
+- **Duración:** 30.5 min
+
+---
+
+- **[00:00]** La verdad es que la parte de cuya de la presentación, algo me constes, pero un dashico.
+- **[00:13]** ¿De qué ha dado dinero?
+- **[00:15]** No, no, no, no, no, no, no, no, no, no, no, no.
+- **[00:19]** No, no, no.
+- **[00:32]** Sí, no.
+- **[00:35]** Pero, y de eso, no es más en el cual.
+- **[00:37]** Una vez más.
+- **[00:39]** ¿Verdad?
+- **[00:40]** Una vez más más más más más más más más más más más más.
+- **[00:42]** Ministro, bienvenidos a esta presentación y entrega
+- **[00:47]** de la aplicación muerte desarrollada por dos estudiantes
+- **[00:52]** de la sola en la Universidad de la Universidad,
+- **[00:55]** todos los últimos años.
+- **[00:56]** En este sentido, vamos a iniciar,
+- **[01:01]** hasta dónde la protecial de un venir del hospital.
+- **[01:04]** LAIntro a quien a mi mensual o residente al limpio de,
+- **[01:07]** siוא� a Oregon,
+- **[01:08]** ese compañera,
+- **[01:08]** para que validate los pesticiones
+- **[01:13]** recibaban las presentaciones unBER 1976 que
+- **[01:18]** yaMaryd spendan 2018.
+- **[01:19]** La moderrilla por favor Hugoisticios
+- **[01:21]** y lo agregan cinco puntos.
+- **[01:23]** Entonces,
+- **[01:26]** yandro tudo va a tener ged Protestant a Grammarón
+- **[01:30]** otros como proyecto de circulación con la comunidad
+- **[01:33]** hemos desarrollado una aplicación web
+- **[01:35]** para la automatización del modelo de negocio
+- **[01:38]** en el canto nivel.
+- **[01:40]** Para esto, hemos encontrado que uno de nuestros clientes
+- **[01:45]** es el emprendedor, principalmente,
+- **[01:48]** está desarrollado para él el sistema
+- **[01:51]** y tenemos el supporte como total del municipio,
+- **[01:55]** un actor totalmente importante
+- **[01:58]** y el que va en el que va a recaer la responsabilidad
+- **[02:01]** y llevar adelante el buen funcionamiento del sistema.
+- **[02:05]** Luego tenemos una base de datos
+- **[02:07]** donde en esta base de datos almacenará
+- **[02:10]** el perfil del emprendedor, donde está,
+- **[02:12]** edad, género, mi piel,
+- **[02:15]** es posible que muchos emprendedores
+- **[02:17]** ya tengan el rook, tengan una marca, tengan permisos.
+- **[02:20]** Y demás, todo esto va a arrojar como,
+- **[02:24]** si tienen prendedor, perdón, si tienen un emprendimiento,
+- **[02:27]** o si desea emprender como tal
+- **[02:31]** y luego tenemos un perfil de salida.
+- **[02:34]** En esta parte, el municipio tiene varias opciones
+- **[02:40]** para llevar adelante la asistencia técnica en este momento
+- **[02:45]** para este spring, nos hemos enfocado solamente en el modelo de negocio.
+- **[02:50]** Dentro del modelo de negocio, tenemos que presentamos
+- **[02:55]** en 13 de julio, un primer mock-up donde este fue aprobado.
+- **[03:01]** En esta presentamos cómo se iba a ser en ingreso
+- **[03:05]** de los datos del emprendedor y del emprendimiento como tal.
+- **[03:10]** Luego de eso presentamos otro mock-up,
+- **[03:13]** donde ya nos enfocamos directamente en el modelo de negocio.
+- **[03:18]** Pero creo que en esta parte ya necesitamos enfocarnos más
+- **[03:22]** en el producto como tal.
+- **[03:23]** Entonces, marco, te doy la palabra.
+- **[03:27]** OK.
+- **[03:34]** Listo, entonces, para contender vamos a presentarlo que es el sistema
+- **[03:41]** como tal, ¿no?
+- **[03:42]** Si es que, igualmente, es que tenemos ya una inquieto,
+- **[03:47]** una pregunta lo puede lo que se hacer,
+- **[03:49]** porque la cogeza de la cilera, ¿no?
+- **[03:53]** No, no, no, no, no.
+- **[03:55]** Entonces, vamos a tener ese hombre.
+- **[03:57]** OK.
+- **[03:58]** Muy buenas, muy buenas de todas.
+- **[04:01]** Soy marco de Salas.
+- **[04:02]** Y bueno, voy a presentar la cá,
+- **[04:04]** rápidamente el sistema.
+- **[04:08]** Bueno, acá, como primero, se ha rachosión.
+- **[04:11]** Acá sería el licenciación del sistema.
+- **[04:13]** Bueno, esta sería primero que todo lo que ya vería,
+- **[04:16]** la persona que va a entrar a el sistema primero,
+- **[04:20]** luego de licenciación, vamos aquí,
+- **[04:23]** iniciar rápidamente con nuestro, OK.
+- **[04:29]** En esa mucheción, y acá está el dashboard de gestión,
+- **[04:32]** que tiene varios IP, IPA, es como, por ejemplo,
+- **[04:35]** otros tantos credores, los depredores activos,
+- **[04:38]** las historias técnicas, y los empedores con el emprendimiento.
+- **[04:42]** También está el licenciación de general,
+- **[04:45]** empedores por sector, distribución por edad,
+- **[04:48]** y emprendimiento de pedores por parroque.
+- **[04:52]** Ya en las, en las asoción de depredores,
+- **[04:55]** tenemos acá algunos de depredores de prueba
+- **[04:58]** para probar el sistema.
+- **[05:01]** Y aquí, vamos a ir a lo más importante
+- **[05:04]** que sería ya el registro del emprendedor.
+- **[05:07]** Aquí, hemos preparado un emprendedor.
+- **[05:12]** Vamos a colocar cualquier, por ejemplo,
+- **[05:14]** que dice que vamos a colocar aquí,
+- **[05:16]** se obtienen 1, 0, 0, 2, por ejemplo.
+- **[05:19]** Y vamos a comenzar.
+- **[05:20]** Aquí, como se puede ver, están los otros personales
+- **[05:22]** del emprendedor.
+- **[05:24]** No, el nombre ha pedido, se edula, etcétera.
+- **[05:26]** El estado civil, número de carazos miliaras,
+- **[05:29]** generales, en el nivel de estudios,
+- **[05:31]** y pito el profesor de todo.
+- **[05:32]** Cada vez está caro, que un emprendedor
+- **[05:35]** no está atado a su, vamos a irle a su típulo para hacer un emprendimiento.
+- **[05:41]** Por ejemplo, si un médico quiere hacer un emprendimiento de máscotas,
+- **[05:46]** lo puede hacer tranquilamente, eso es algo.
+- **[05:50]** Que quería destacar, aquí en el sistema de emergencia.
+- **[05:54]** Bueno, aquí estoy, como se pueda proceder,
+- **[05:57]** estoy colocando ya datos que teníamos preparado acá,
+- **[06:02]** para agilizar el proceso.
+- **[06:04]** Aquí, en los que no se inviento,
+- **[06:06]** hay que tener un pequeño calendario donde se puede,
+- **[06:09]** se puede, pues, traicionar la fecha muy fácilmente.
+- **[06:16]** Se puede dar un evento.
+- **[06:18]** Tienes un poco de misería en tres, se que en marzo y el 15.
+- **[06:26]** La reinguada era aproximadamente unos 20, 40 años,
+- **[06:30]** vamos a decir la ciudad y barro para crear roquías o Francisco.
+- **[06:37]** En esta presentación, voy a hacer el flujo completo.
+- **[06:40]** Es decir, desde que se crean el emprendimiento y el emprendedor hasta,
+- **[06:45]** que hace el modelo negocio, para que ya se vea,
+- **[06:50]** y también voy a mostrar los reportes y se trajan.
+- **[06:54]** Dejuan y vamos a eso.
+- **[06:56]** Les comento.
+- **[06:58]** Acá vamos a decir que esta casada,
+- **[07:00]** número de carrer familiares, vamos a decir que vení,
+- **[07:03]** no vamos a decir que tiene una carrer familiares, una línea mestizo,
+- **[07:08]** y el nivel de estudios sería superior.
+- **[07:13]** Bueno, la detrása nivel, este caso.
+- **[07:15]** Y sería una licenciada en nutricio.
+- **[07:18]** Y el deto.
+- **[07:19]** Vamos a la siguiente, se guarda acá y vamos a decir.
+- **[07:24]** La ocupación, vamos a decir que es...
+- **[07:28]** Vamos a decir, vamos a decirle otro, y acabamos de colocarle nutricionista.
+- **[07:38]** Luego, no es el que dice el condo que vamos a colocar,
+- **[07:40]** que tiene más de mi limita, tiene el emprendimiento, sí,
+- **[07:43]** y no es parte de ese, una associación.
+- **[07:47]** Decean prender, no, porque ya pueden todo.
+- **[07:52]** No, no, no, no, no, no, no, no.
+- **[07:59]** En este caso, vamos a decir que esta en el sector de gastronomía,
+- **[08:06]** en el sector de salud, que por acá, y esto es lo que va a ir.
+- **[08:13]** Ya, aquí sería para crear el emprendimiento como tal.
+- **[08:16]** Vamos a decir, es que esta sería el emprendimiento,
+- **[08:19]** esa es el año de creación, y la descripción sería esto.
+- **[08:28]** Y el sector nuevamente hay que colocar gastronomía.
+- **[08:31]** El tipo, más, sí, que ofrece productos.
+- **[08:36]** Luego, qué recursos tide disponibles.
+- **[08:39]** Esta fue lo que mi compañera dijo que aquí se puede marcar,
+- **[08:43]** con un cheque, se tiene el rogo rinpe, marca, promoción de los medios, etcétera.
+- **[08:48]** En este caso, vamos a decir que tiene solamente rup, rinpe, y marca.
+- **[08:53]** Les hemos ganado el emprendimiento.
+- **[08:55]** Vamos a decirle que sí, y para motivos de creación,
+- **[08:58]** vamos a colocar el emprendedor,
+- **[09:01]** y ver un modelo de eneguación.
+- **[09:06]** En esa reciente.
+- **[09:08]** Ya, en este caso, en las instituciones técnicas,
+- **[09:11]** como usted pueda perciar todos estas activados,
+- **[09:15]** ese es el pleno de lo negocio, y ya que este software
+- **[09:18]** sería hasta el modelo de eneguación.
+- **[09:19]** Este sería la cáncer.
+- **[09:20]** Esta cáncerada, esta es el que sí.
+- **[09:22]** Ya que este es el crecello anteriormente, y vamos a decir,
+- **[09:25]** nuestra versión es ningún, por ejemplo.
+- **[09:28]** No, de hecho, vamos a colocar aquí.
+- **[09:31]** Esta es el crecello.
+- **[09:33]** Ya se envió las instituciones.
+- **[09:36]** Y, bueno, bueno, que arrado.
+- **[09:41]** Bueno, vamos a decir.
+- **[09:43]** Una vez que ya se envió a la suencia, ¿no?
+- **[09:47]** Este es el que me, aquí esto.
+- **[09:49]** Vamos a decir, se va a aprender el control,
+- **[09:51]** y se va a los emprendidos.
+- **[09:54]** Para que para probarlo, o no a probarlo.
+- **[09:56]** Vamos a por ejemplo, vamos a probar uno que se por acá.
+- **[10:02]** Bueno, así que está probado.
+- **[10:04]** Entonces, vamos a, bueno, sí, esto.
+- **[10:10]** Ahora, vamos a hacer un modelo de eneguación.
+- **[10:13]** En este caso.
+- **[10:15]** Entonces, vamos a probarlo.
+- **[10:17]** Vamos a creer un modelo.
+- **[10:19]** Y vamos a decirle para, por ejemplo,
+- **[10:25]** este que, que sería uno bastante ya probado.
+- **[10:31]** Entonces, vamos a colocar.
+- **[10:35]** Esa sería el trámite.
+- **[10:38]** Este sería la, ¿ok?
+- **[10:43]** ¿Qué es el trámite?
+- **[10:44]** Esa es el trámite.
+- **[10:47]** ¿Qué es el trámite?
+- **[10:48]** Es el trámite.
+- **[10:51]** ¿Qué es?
+- **[10:53]** Y esto es el trámite.
+- **[10:54]** ¿Cómo se presenta?
+- **[10:56]** ¿Aca, voy a iniciar esa situación muy bastante?
+- **[11:01]** Eso es el interesante.
+- **[11:03]** ¿Y el consente?
+- **[11:05]** Yo, todo el que va a hacer es un...
+- **[11:10]** siempre
+- **[11:17]** bastante ahora, ver können
+- **[11:19]** aunque rebe un nuevo
+- **[11:26]** me dieron las misas
+- **[11:30]** tengo que hacer o sea bueno
+- **[11:33]** por ejemplo
+- **[11:37]** esto es la ringa de pandánea
+- **[11:39]** En este caso, es a todo ver, no vamos a seguir por la presentación.
+- **[11:52]** Ahora vamos a importarse el documento, lo siguiente.
+- **[11:56]** Vamos a ir a la presentación.
+- **[12:03]** Luego, vamos a ir a las notificaciones.
+- **[12:10]** Lo activo general y lo es específicos.
+- **[12:15]** ¿Qué es? Se puede agregar uno a uno acá.
+- **[12:17]** Vamos a colocar, por ejemplo, otras sometidos.
+- **[12:27]** Este me sabe que está acá, no hay problema que es capa de acá.
+- **[12:30]** Solo es para elegir.
+- **[12:32]** Así que hay problema.
+- **[12:34]** Vamos a ir a la propuesta de valor y los productos.
+- **[12:37]** Vamos a decir por ejemplo, colcantes de aquí en la quinoa.
+- **[12:42]** Lo que es aquí no va a ir a marando el monotinho, mi sondino.
+- **[12:49]** Vamos a ver si no es porque me quiera.
+- **[12:55]** La ejecución de los segmentos,
+- **[12:58]** sería este que sacó.
+- **[13:00]** Canales de la distribución.
+- **[13:10]** Esto, este ejemplo que estamos haciendo,
+- **[13:13]** está tomado de el modelo de dedos
+- **[13:17]** que nos ha escrito el personal de monotinho.
+- **[13:20]** Fante fin grasa y los recursos.
+- **[13:25]** Y aquí vamos a colocar justamente el mismo acá.
+- **[13:29]** Por lo que antes de quino solamente para el tiempo
+- **[13:33]** y cuáles se da 50.
+- **[13:36]** Vamos a la siguiente.
+- **[13:38]** Vamos a ir a los recursos financieros.
+- **[13:41]** Y ahorita voy a pasar a una de las partes más importantes
+- **[13:46]** que sería la proyección de costos.
+- **[13:53]** Ahí es el del día de clave.
+- **[14:04]** Lo es oye de clave.
+- **[14:12]** Y acá vamos a cocír con lo que acá.
+- **[14:15]** A categoría, me atiré a primo.
+- **[14:17]** La descripción sería la quinoa.
+- **[14:19]** A la antigüedad dos, unidad quilos.
+- **[14:23]** Luego, logramos coge una historia de los 50.
+- **[14:26]** Es decir, que a un sumo que sería por ejemplo lo que la prima
+- **[14:30]** vamos a colocar acá armarán todo un kilo, tres dólares y vamos a dejar hasta
+- **[14:41]** acá por ahorita luego el costo fíjate, se va a ir sin agua por ejemplo, se va a ir
+- **[14:51]** a ir sin el uso, nos va a colocar que es un veinte, gasto méstico unos 7
+- **[15:02]** de los equipos, son mil dólares, va a ir limitar unos 30, y acá como se puede
+- **[15:19]** apreciar está el total, bueno vamos a ir a la inversión inicial, que sería la
+- **[15:24]** imaginaria y uno colocar la imaginaria y vamos a colocar que son 13 a 50, por ejemplo
+- **[15:34]** luego los equipos, vamos a ir a una balanza y de costo no nos va a colocar por
+- **[15:43]** el segundo, acá lo que existe más recomiendo, si el bargeo en el objetivo está en
+- **[15:51]** cero, el sistema ya recomienda un precio, que hace caso no es 250, ahora vamos a
+- **[16:02]** colocar que se quiere vender 30 mil dólares de primer trimestre, aunque se me da
+- **[16:08]** el 10% y aumento de los costos anuales, vamos a decir un 10% también,
+- **[16:17]** que se puede haber el margen que este caso está en peridas, que vamos a dar
+- **[16:26]** lo siguiente, ahí la prohibición también está ahí, también se puede navegar entre
+- **[16:33]** los entre los 10 diferentes pasos, por si se equivocan o al acá, esta, y la prohibición
+- **[16:40]** en primer año 3.886, en el año 26, en el año 37.4100, etcétera, si, acá, y hasta el
+- **[16:54]** año 26.4100, ahora si, ahora es viento, y aquí sería el análisis Ford, en este caso ya
+- **[17:04]** se toca un pequeño resumen del modelo canvas y vamos a colocar las fortalezas,
+- **[17:14]** luego las oportunidades, lo he hablado de habilidades y las amenazas,
+- **[17:29]** modelo Ford, y vamos a ir a descarar un modelo, ya he hecho este caso vamos a descarar
+- **[17:38]** este, en este caso se puede descargar en tanto documento Ford, como exportar a PDF, por qué en
+- **[17:45]** documento Ford, porque siempre hay unos pequeños pasos que se puede descargar, que se puede
+- **[17:53]** descargar en la parte muy importante, acá, y sería una negocia, en el modelo de negocio
+- **[18:04]** fue desarrollado y siendo prácticamente al pie de la letra, el modelo de negocio que nos
+- **[18:16]** deciditaron, en el que está la fichera de procedimiento, la introducción,
+- **[18:20]** de la switch-andering, a la que슴ipa, el modelo de los hechos,
+- **[18:27]** con un modelo de valor, etcétera, la màcin área, como?
+- **[18:35]** o sea, no sé puede escucharlos y los decumen el micrófono a dierto, compañero estación de
+- **[18:44]** modos posibles para explicar y los demás tienen el microphone a dierto,
+- **[18:51]** Ahora continuamos. En este caso, este sería el modelo de negocio y ya
+- **[18:57]** creado de la model automática. Es decir, en la fici de rendimiento, la
+- **[19:02]** interfunción, la importancia del documento, la antecedente y la
+- **[19:06]** fictificación, la fictimos general y ya el desarrollo de modela de
+- **[19:11]** negocio como el territorio. Es que estaría el portafores de los
+- **[19:13]** productos, la actividad de clave, los ose clave, el sector de costos,
+- **[19:19]** la inversión inicial, la reproducción, todo esto, es lo mismo que
+- **[19:23]** se tiene en el sistema. Yo, por ejemplo, el que utilice fue esto, todo lo
+- **[19:30]** que está aquí, está ahí en modela de negocio, ok, luego vamos a ir
+- **[19:37]** acá y también voy a mostrar el la conclusiones y finalmente acá está la
+- **[19:46]** escifoda. Se hizo una tabla, ya que se ejecutaba, incertaba un imagen acá y
+- **[19:53]** que dará bien, entonces decidimos que es lo mejor que se tenga una tabla.
+- **[19:58]** También se puede exportar a P de F, acá está, vamos a exportarlo,
+- **[20:05]** vamos a guardarlo y bueno, ahí está, bueno, acá sería exactamente lo mismo,
+- **[20:22]** ok, que en el guard exactamente lo mismo, cómo se puede apreciar, exactamente lo
+- **[20:30]** mismo. Ahora vamos a ir a los reportes, eso es el reportes,
+- **[20:38]** ¿qué reporte, hay? Reportes, por ejemplo, de prenedores, de
+- **[20:43]** dependimientos, de reporte, por ejemplo, de prenedores, de prenedores, de
+- **[20:47]** dependimientos, de reporte, por ejemplo, de prenedores, de prenedores, de
+- **[20:51]** prenedores, por ejemplo, porque como estoy ahí modo de desarrollo pues se
+- **[21:01]** bueno, un poquito dentro, bueno, vamos a decir que queremos solo dos
+- **[21:08]** días desde el domingo, desde el domingo, hasta luego, vamos a generar el
+- **[21:13]** P de F, ya está generando eso lo que está un poquito de tiempo, de que
+- **[21:21]** es algo pesado y se mueve a desarrollo como ya comenté, sería reporte
+- **[21:27]** de prenedores, que en este caso solo uno se creo que es de
+- **[21:31]** freedia para probar el... síchambro, reporte de
+- **[21:38]** prenedimientos, vamos a decir desde, vamos a poner de agosto, desde
+- **[21:45]** el primer agosto, hasta hoy mismo, un mes, un mes de
+- **[21:50]** prenedores, se genera el P de F, es igual al P de F, ya que
+- **[21:58]** está, de que se puede que esté oria, la, por sectores, todas
+- **[22:03]** de prenedores, de prenedores, y de este prenedores de tiempo,
+- **[22:05]** ser en seis, ya que hasta los prenedores generados.
+- **[22:09]** Seguir para los reportes, por en prenedores, que en este caso, un
+- **[22:15]** prenedores, por supuesto, puede tener varios
+- **[22:18]** prenedores, vamos a colocar, vamos a colocar acá,
+- **[22:24]** dos días solamente, para que no salga ese prenedores,
+- **[22:27]** este que es debería tener un solo prenedimiento, en este caso,
+- **[22:32]** acá está, vamos a ir, a finalmente reporte a prenedimiento,
+- **[22:39]** que sería el contexto, estado, fecha, me colocaré este que es
+- **[22:45]** un nuevo, es la cuándo desde el domingo hasta hoy,
+- **[22:58]** y aquí está el reporte por en prenedores.
+- **[23:00]** Lo hicimos, no más sencillo posible, para que, bueno,
+- **[23:05]** sentía de la gente de la, en realidad, los prenedimientos,
+- **[23:09]** esto es toda la prenedimiento, se puede observar el
+- **[23:15]** prenedimiento, okey, vamos a colocar algo que sería
+- **[23:19]** este, okey, vamos a, se puede heritar el
+- **[23:24]** prenedimiento y además se puede borrar, en las
+- **[23:28]** prenedores generales lo mismo, acá, serían
+- **[23:32]** los cuatro fumeros de prenedores de prenedores generas
+- **[23:35]** se tienen, okey, y acá, por ejemplo, estamos en el
+- **[23:37]** ya creado, y ya está aprobado, cómo se aprobó,
+- **[23:41]** dándole aquí los prenedores, como se creó un
+- **[23:44]** prenedor, se le da a este cheque, que está car,
+- **[23:47]** se le aprobó y está aprobado, luego, vamos a ir
+- **[23:54]** nuevamente, a ver dónde ahora espero, vamos a
+- **[23:58]** colocar acá, que este prenedor quiere otro
+- **[24:01]** prenedimiento, ya que tiene la, la potesta,
+- **[24:04]** de tener pota en prenedimiento, okey,
+- **[24:06]** pero ya con el prenedor, el prenedor cargado,
+- **[24:10]** también hay una particularidad, a bueno,
+- **[24:14]** eso sería el, el pasante, pues hay
+- **[24:18]** entonces, un aglo caracar, y a lo bastante
+- **[24:21]** importante, que nosotros, no,
+- **[24:25]** no hay casi ningún copy, es que si se equivoca
+- **[24:28]** muchas veces en el contrato señal, son
+- **[24:32]** cincidentos, acá está cincidentos,
+- **[24:36]** cuentas lo que nada por subir, ahora
+- **[24:38]** lo que tiene que ser el amministrator,
+- **[24:40]** sería, y para acá, y los usuarios,
+- **[24:44]** y hay que hacerle un candado en ver que sería para desloquear el usuario y la para desloquear.
+- **[24:52]** Se desloquea y ya puede volver a entrar a su cuento en este caso dentro.
+- **[25:05]** Simple, bueno, es algo de seguridad.
+- **[25:09]** Cada destacar que este sistema como algo interno del municipio no está subido,
+- **[25:16]** no está intrexado en Google, que quiere decir esto, que no le va a aparecer a nadie.
+- **[25:22]** Tienen que, si buscan por ejemplo el sistema de gestión en Google, no va a aparecer
+- **[25:28]** por seguridad y porque es un sistema interno.
+- **[25:31]** Entonces, tiene que utilizar el URL para empezar, siempre, básicamente por seguridad.
+- **[25:39]** Y siempre tiene que tener una sesión iniciada para poder hacer las diferentes cosas
+- **[25:45]** que ya acabo de demostrar.
+- **[25:47]** Bueno, esta es que dice esa esoria, es muy hora de marketing.
+- **[25:51]** Esto está próximamente.
+- **[25:53]** Esta parte obviamente nos está desarrollado porque en el alcance del proyecto está de mover a amigos.
+- **[26:00]** Y eso sería todo, muchísimas gracias.
+- **[26:04]** Y esto, muchas gracias, Marco.
+- **[26:22]** Bueno, chicos, primero, disculparme por el atraso a la reunión,
+- **[26:27]** va a salir de otra reunión.
+- **[26:30]** Sin embargo, lo que quiero decirles es que el trabajo me parece un trabajo bueno.
+- **[26:36]** Si hay que corregir un poco el tema de la exposición, no por parte de su compañero,
+- **[26:41]** sino por quienes interrumpen, porque se supone que le está representando todos.
+- **[26:45]** Y eso también es tema de respeto, ¿no?
+- **[26:49]** Entonces, yo creo que ya tienen un edad en la cual uno no tiene que estar atras y ustedes
+- **[26:54]** diciendo en lo que tienen que hacer.
+- **[26:56]** Entonces, solamente esa observación, tarde se la agradecimiento del caso
+- **[27:01]** por el trabajo que se había hecho, también pede que por favor anéis o al trabajo
+- **[27:08]** se puede presentar un catalogo.
+- **[27:10]** Entonces, perdón, no es que a tal o una...
+- **[27:14]** ¿Cómo es el usuario y el valor técnico?
+- **[27:18]** Sí, lo tenemos.
+- **[27:21]** Para que se acompaña el tema del proyecto, ¿no?
+- **[27:27]** Y agradecerles por la colaboración vindada tanto por la universidad,
+- **[27:32]** por ustedes que son la imagen de su universidad,
+- **[27:36]** que dice mucho de el trabajo que ustedes desempeñan,
+- **[27:40]** también la guía de su... de su instro,
+- **[27:46]** dos muchísimas gracias por todo eso.
+- **[27:48]** No hay ningún tema para necesitar los paper,
+- **[27:52]** poder hacer las firmas correspondientes,
+- **[27:54]** de este caso que recibe el proyecto soy yo,
+- **[27:59]** y cualquier cosa seguimos coordinando.
+- **[28:02]** Sí, sí, sí.
+- **[28:03]** Pero en este caso, también por no poder agradecerme en este
+- **[28:07]** como debería haberse hecho el recibimiento de este proyecto,
+- **[28:10]** espero que ya nos enros ver y poder agradecerle a la manera que
+- **[28:15]** se merecen con un pequeño acto igual con los certificados
+- **[28:19]** de haber culminado ustedes las prácticas,
+- **[28:22]** entonces ahí todavía tenemos algunos...
+- **[28:25]** algunas cosas pendientes.
+- **[28:28]** Sí, en este sentido, igualmente agradecerles a este
+- **[28:31]** proyecto, o en el principio, a los jóvenes que desarrollaron
+- **[28:35]** el sistema igualmente que la tendencia en la segunda parte,
+- **[28:41]** entonces, ahora sí, que a los otros proyectos,
+- **[28:44]** pero ya es otra parte más,
+- **[28:46]** y de pronto, elizable era que os quería decir a todos,
+- **[28:50]** para este mundo.
+- **[28:57]** Entonces, en la parte de los mandales,
+- **[29:00]** ya a partir de continuación,
+- **[29:02]** yo estoy esperando de llegar que va juntamente con lo que está.
+- **[29:06]** Igualmente estaba pendiente si estrellas de ser,
+- **[29:08]** pendemos una profilita de que para subir estar un sitio,
+- **[29:12]** para que se lo dice lo deliquéis, para que no lo utilice ningún.
+- **[29:15]** ...
+- **[29:17]** También también yo.
+- **[29:18]** En lo que dice que estas, en lo que dice,
+- **[29:20]** en los que necesitan...
+- **[29:21]** Vejerse que no es directo al tutorial de que lo que dice eso,
+- **[29:25]** y compáñero en los sociópticos de la comunidad de nunca escentores.
+- **[29:30]** No le va a costar todo y después de esos especialidades.
+- **[29:33]** Y ya un ratito.
+- **[29:34]** Sí, un ratito por favor.
+- **[29:39]** Podrían encender tus cameras para hacer la captura de pantalla, por favor.
+- **[29:55]** Sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí.
+- **[30:02]** Y ya un ratito, sí, sí, sí, sí, sí, sí, sí, sí, sí, sí.
+- **[30:06]** Y próximamente, estaríamos conversando ya para realizar todo lo que tenemos pendiente.
+- **[30:12]** No, bueno, cómo, cómo se va a mitad y ya está un próximo apsoldo.
+- **[30:17]** Gracias a todos, una buena.
+- **[30:20]** Gracias.
+- **[30:21]** Alegas.
+- **[30:23]** Muchas gracias.
+- **[30:25]** Muchas gracias.
+- **[30:26]** Hola.
+- **[30:28]** Gracias.

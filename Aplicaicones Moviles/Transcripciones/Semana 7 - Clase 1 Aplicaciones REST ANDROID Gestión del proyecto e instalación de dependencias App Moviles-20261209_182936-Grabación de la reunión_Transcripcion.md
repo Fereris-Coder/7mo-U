@@ -1,0 +1,498 @@
+# Transcripción: Semana 7 - Clase 1 Aplicaciones REST ANDROID Gestión del proyecto e instalación de dependencias App Moviles-20261209_182936-Grabación de la reunión
+
+- **Duración:** 121.2 min
+
+---
+
+- **[00:13]** Enjueven las noches.
+- **[00:15]** Para macho es una noche con todos.
+- **[01:16]** Para las noches.
+- **[01:21]** Vamos les vamos en noches.
+- **[01:22]** Prenos un lotos minutitos y empezamos por favor.
+- **[01:25]** Esto chicos buenas noches.
+- **[04:47]** Bienvenidos a la clase de la semana 7.
+- **[04:50]** Vamos a dar inicio el tema de esta semana.
+- **[04:53]** El tema que está dentro del silavo es la aplicación.
+- **[04:56]** Es un red andrate.
+- **[04:58]** Fistion de pretos.
+- **[04:59]** Aprega la gestación de red y amig.
+- **[05:01]** Fistion de proyecto instalación de dependencias.
+- **[05:04]** Vamos a ver cómo conjurar un proyecto en Yonigang.
+- **[05:07]** Agurar fiestionando sus de.
+- **[05:09]** En el PMI habilitando.
+- **[05:11]** Los modulos necesarios para consumir servicios weblist.
+- **[05:15]** Para eso vamos a empezar con la pizarrita.
+- **[05:19]** Aquí entiendes sobre dependencias.
+- **[05:25]** En un proyecto de una aplicación móvil.
+- **[05:29]** Para lo cual les voy a copiar el enlace.
+- **[05:33]** Y les voy a mandar por el chat.
+- **[05:36]** Recordando que la enlace de igual forma.
+- **[05:39]** Se encuentra en el aula virtual.
+- **[05:41]** No.
+- **[05:42]** No te storytelling.
+- **[05:44]** Para que me iba de en por favor colocando sus aportes.
+- **[05:48]** Le esta chicos entonces.
+- **[12:17]** Veo que tenemos claro que las libros externas para contestar la pp.
+- **[12:22]** En herramientas, creas por terceros.
+- **[12:26]** Voy a dar el desco por su participación en la pizarrita digital.
+- **[12:35]** Entonces el día de hoy.
+- **[12:36]** vamos a visualizar sobre las aplicaciones redconionic y vamos a la parte del gestión del proyecto
+- **[12:44]** instalación de dependencias como tal. Recordemos que hemos venido trabajando conionic
+- **[12:51]** en aplicaciones básicas y poría decir de apocón hasta llegar a gestionar la parte de
+- **[12:59]** ruptas, la parte de la armacinamiento local, la parte de sesión, esta bien, y ahí sí
+- **[13:06]** hemos algunos servicios para poder utilizar y consumirlos. Entonces vamos de apocito
+- **[13:12]** acercándonos a la gestión del proyecto como tal. Vamos a trabajar conionic como lo
+- **[13:17]** debemos haciendo. Aquí ya vamos a utilizar aquí la mppm que ya lo deben tener configurado
+- **[13:26]** de lo que vinianos trabajando con Android. Entonces aquí igual manera vamos a trabajar con
+- **[13:31]** PHP y MySQL. Entonces vamos a empezar. Vamos a ver qué es la arquitectura res
+- **[13:47]** aplicación servicios y másciatos, creación y estructura del proyecto enionic, instalación de las dependencias
+- **[13:54]** con npm. Vamos a habilitar a HTML client y crear el servicio de acceso, que es el que me va
+- **[14:02]** a permitir a mí, llamarlo desde cualquier página o utilizarlo y reutilizar esa línea de código
+- **[14:11]** para no estar generando cada rato. Obviamente vamos a ver primero la parte teórica y posteriormente
+- **[14:18]** pasaremos a la parte práctica como tal, donde lo objetivo ya lo hemos dicho. Entonces vamos a
+- **[14:25]** empezar primero con la gestión del proyecto. No hay que arquitectura herramientas y la estructura del
+- **[14:30]** proyecto que vamos a desarrollar. Entonces, un tema que estamos. Tenemos la aplicación ioni, que es lo
+- **[14:40]** que nosotros vamos a gestionar o lo que vamos a crear como producto final. Esta aplicación ioni
+- **[14:47]** que va a utilizar a cetepeclient. Esta libera a cetepeclient me va a permitir a mi gestionar
+- **[15:02]** todas las peticiones para enviarlas con información al patch pen. Este patch pen va a ser el que se va a conectar
+- **[15:15]** con la base a cetepeclient. Y, mas igual de volver a la información de patch pen, patch epper,
+- **[15:20]** mas armará un JSON y ese JSON me devolverá a la aplicación de ioni. Esencia, así sería el flujo
+- **[15:29]** del trabajo de la aplicación. Entonces, la parte te derbaría a escapar. Vamos a tener la capa del cliente
+- **[15:37]** de la cual vamos a utilizar ioni, obviamente con la angular. Ahora, tener la cara del servicio
+- **[15:43]** que vamos a utilizar patch epper. Ahora, tener la base de datos que, en este caso, vamos a utilizar
+- **[15:50]** maíz igual. Y todo eso vamos a trabajar en un formato específico que va a ser el formato jotas
+- **[15:57]** JSON, que eran denominar. Para poder intercambiar la información entre las capas y que ellos
+- **[16:05]** se puedan entender, ¿no? Para eso, las herramientas que vamos a utilizar. Son las que nos venido
+- **[16:15]** trabajando a este momento, ¿no? No es jotas eso que ya lo tenemos instalado en un prexito
+- **[16:21]** para poder instalar ioni, y en pm. Y a utilizarmos en pm, si mando recuerdo la clase anterior.
+- **[16:31]** Vamos a utilizar ioni clip, que es el que crea ejecuta y los proyectos, o sea, la línea
+- **[16:39]** de comandos y todas sus intensias. Vamos a utilizar en el viso en el estudio code como editor
+- **[16:44]** de código y el Sam para la gestión del website. Ahí me recuerda en que utilizamos ya en
+- **[16:51]** pm, alguien tal vez se acuerda en que utilizamos en pm.
+- **[17:14]** En este video, y hasta si tenemos todo el video, no sé, no en pm, no en pm, no en pm, no en
+- **[17:19]** este video, no nos salamos en pm. Bueno, en este también ya utilizamos en pm, utilizamos
+- **[17:36]** para instalar el capasitor preferencia, cuenan la clase anterior. Entonces, como vamos
+- **[17:48]** a crear el proyecto, va a hacer un proyecto parecido al que hicimos, y en Android
+- **[17:54]** estudio, igual lo vamos a llamar agenda. Vamos a ejecutarlo en un proyecto en blanco
+- **[18:03]** para hacer todo desde cero y vamos a trabajar con Angular como ya se había mencionado.
+- **[18:12]** ¿Cómo va a estar estructurado a mi proyecto? Como ya lo habíamos indicado al comienzo
+- **[18:16]** de la introducción a Yonik.
+- **[18:21]** Vamos a tener un SMA en punto TSM que va a hacer el que va a hacer el que arranque la aplicación
+- **[18:27]** y el que me vea gestión a los proveedores.
+- **[18:29]** El HP Roach, que va a hacer el que va a manejar la mapa de rutas, las rutas que se van
+- **[18:36]** generando automáticamente. Vamos a utilizar el HP Home, que es la página de Inicio
+- **[18:44]** HTML que tiene ahí y dentro de esa se podría decir que se va a incrustándose, se va
+- **[18:49]** montando las otras páginas. También la variable punto CSS para darle colores y estilos
+- **[18:56]** a la aplicación, el paque y el punto JSON para las dependencias y el escrito el proyecto
+- **[19:01]** como tal y el capacitador punto confí con tu TSM para configurar las plataformas. En la parte
+- **[19:10]** final ya cuando nosotros vayamos a agregar las plataformas ya para generarlos los proyectos.
+- **[19:27]** Ya entonces vamos ahí. ¿Qué vamos a crear? Vamos a crear en la estructura del proyecto
+- **[19:34]** menu, el reclave que va a hacer una página para recuperar la clave, una cuenta para
+- **[19:42]** crear una cuenta nueva, contacto para crear un contacto contacto para listar los contactos
+- **[19:49]** y he contacto para actualizarme eliminar un contacto como tal. Ya el menu me va a dar las
+- **[20:00]** opciones, el reclave como ya les dije para recuperar la clave cuenta para crear una cuenta
+- **[20:05]** nueva, la idea es que cuando la aplicación esté terminada se sube la atienda y la persona
+- **[20:11]** se descargue y se autocreve la cuenta. Y como es una aplicación normal. Entonces,
+- **[20:18]** esa va a ser la estructura que vamos a manejar en el proyecto, la estructura de las páginas,
+- **[20:26]** ¿no? Ahora, ¿qué dependencias vamos a instalar nosotros?
+- **[20:36]** Bueno, vamos a empezar indicando el paquechase, el paquechase es donde yo voy a listar las dependencias
+- **[20:49]** y escripts que voy a utilizar, hagamos de cuenta que el paquechase es como una lista de compras.
+- **[20:55]** ¿Dónde yo digo que no más voy a comprar, ¿no? Entonces aquí en el paquechase en igual manera,
+- **[21:00]** es donde yo voy a decir qué es lo que yo necesito para que el proyecto. Ahora tengo el
+- **[21:07]** notebook, aquí en un notebook se van a alojar todos los paquetes que se vayan descargando,
+- **[21:18]** entonces en el notebook, podríamos decir que es como nuestra bodeguit,
+- **[21:24]** en el penmeinstal descarga todas las dependencias de la lista que está bien el paquechase,
+- **[21:31]** o instalar a las que yo le voy a indicar, en el penstal paquet, va a instalar y agregar un paquet
+- **[21:41]** nuevo que llevamos a generar y en el penmeinstal, el paquet que vindique, quita el paquet se es aquí a lo que es,
+- **[21:50]** por ejemplo en el penmeinstal que apacitor preferens o en el penmeinstal que apacitor preferens de quito la instalación.
+- **[22:05]** No me deduce, aquí hay una cosa que que voy a hacer notar. No me deduce como le digo,
+- **[22:12]** ahí van a estar a lojados, todos los paquetes que se vayan descargando según la lista del paquetchase,
+- **[22:17]** siempre, pero este notebook no puedo, yo como quien dice copiar del proyecto que que o generar y pasale
+- **[22:24]** en un notebook a mi amigo a mi compañero y con eso ya tendría lo mismo que yo, no, porque no no,
+- **[22:29]** los no se puede copiar, lo que va a hacer es generarse y ese notebook se va generando con el
+- **[22:35]** penmeinstal y en base a lo que yo le digo o en base a lo que yo especifica en el paquetchase,
+- **[22:40]** sí, ojo con eso, aquí hace una parte, para entregar un proyecto para copiar un proyecto,
+- **[22:52]** para pasar un proyecto de una máquina otra o pasayan compañero que va a mejorar o que va a completar,
+- **[22:59]** yo lo copio, pero sin el, no os mous, ya le quito esa carpeta de no os mous, o la dejo
+- **[23:05]** vacío esa carpeta, ya cuando le devi compañero, mi compañero lo primero que va a hacer es abrir el
+- **[23:13]** proyecto, entrar a la ruta del proyecto y ejecutar Npminstal, cuando ejecuta Npminstal,
+- **[23:21]** va a ir al paquetchase y va a ver la lista de las dependencias que estaban ahí y en base a salir
+- **[23:27]** esto va a generar el notebook y de ahí si ya esta día completo, mi proyecto como tal,
+- **[23:35]** porque no se copio, no, no, es porque como les dije, que ese se genera,
+- **[23:41]** entonces en mano yo copiaría con el notebook de la carpeta, porque no le va a servir nada,
+- **[23:46]** porque me toca generar a mi, entonces que vamos a utilizar, vamos a utilizar uno que acabamos
+- **[23:54]** utilizar la clase pasada, que era el preference, como le vamos a utilizar un instalar perdón
+- **[24:02]** con Npminstal, la roba capacito, eso ya lo hicimos la clase anterior, entonces Npminstal,
+- **[24:15]** capacito, preference, si ustedes en algún momento se topan con un proyecto un poco anterior
+- **[24:23]** puede que no tenga preference, si no que utilice estorash, estorash era la versión antiguo,
+- **[24:33]** pero ya que el absoluto, pero si les repente, ustedes se topan con estorash, es estorash,
+- **[24:39]** la buena sida, la misma funcionalidad que el preference, hoy en día se utiliza netamente
+- **[24:45]** preface, para synchronizar las plataformas NpxCapSync, ¿qué quería decir este synchronizar
+- **[24:57]** plataformas? Ya les explique la clase anterior, alguien se acuerda tal vez, alguien por ahí,
+- **[25:12]** alguien convida tal vez por ahí, creo que se enfoca en actualizar más que todo,
+- **[25:29]** gracias tanto ni por tu respuesta, el NpxCap lo que hace es synchronizar
+- **[25:36]** con las plataformas, perdón, se acuerda aquí le dije que ya para poder generar la pica y en el caso de
+- **[25:44]** Landrhyt, yo necesito agregar la plataforma, y eso le hacía con el Npmin, a Platform Android
+- **[25:50]** project, porque ahorita lo que creamos del proyecto, estamos trabajando netamente en Angular,
+- **[25:57]** y es como que fue una aplicación web, cuando yo ya cada día se reproyecto, bueno, no necesariamente
+- **[26:03]** con el cable, pero cuando ya requiera yo, por ejemplo, probar la pica y a la instalador,
+- **[26:08]** como tal en un dispositivo, y yo necesito agregar la plataforma, en este caso Android, o ellos,
+- **[26:13]** según las necesidades, y este es NpxCapSync, lo que va a ser es synchronizar, para que
+- **[26:20]** se genera de forma correcta en el caso de que yo he aumentado nuevas cosas, hay agregado nuevas instalaciones
+- **[26:27]** nuevas dependencias, entonces con el CapSync, se synchronice y como que se actualice en la pica
+- **[26:33]** de agregar, ya, cuando yo haga la instalcapasito de preferencia, la clase anterior de igual manera,
+- **[26:43]** yo les dije que yo, como puedo verificar si es que se instaló, no se instaló, era llendame a
+- **[26:51]** el package Jason y ahí buscaba si es que estaba de la roba capasito de preferencia, si es que
+- **[26:56]** estaba en esa lista, quiere decir que se instaló, que ya está formando parte de mi proyecto,
+- **[27:05]** vamos ahí, ok, continuamos, gracias por los puyitos arriba, que más vamos a habilitar,
+- **[27:30]** vamos a habilitar el HTTP client, el HTTP client es la libre ya que me va a permitir gestionar las
+- **[27:46]** peticiones en vio y recepción de los datos, si es que hemos la analogía cuál era la libertía en
+- **[27:55]** Android estudio que así es trabajo, recuerdan, cuál era la libertía que nosotros utilizamos en
+- **[28:08]** clases para hacer el trabajo porque hay varias diversas, alguien, alguien, no, sí, no, sí, en ese caso
+- **[28:31]** nosotros trabajamos en Android estudio con la bola y se acuerdan, bola y era la que gestionaba todas
+- **[28:36]** las peticiones, acá eso lo va a hacer a HTTP client, cuando nosotros trabajamos con ng modules,
+- **[28:51]** el proyecto importa a HTTP client, a HTTP client, en el HP Model TS, en el archivo,
+- **[29:07]** HP Model. TS, y yo simplemente en cada página que voy a utilizar importo el HTTP client,
+- **[29:20]** aquí por ejemplo, este importante del modulo, en el modo el punto TS,
+- **[29:27]** si se fijan aquí, entonces me perdió, en los imports,
+- **[29:34]** está importante el HTTP client modo, cuando yo trabaja en esta en Alonso,
+- **[29:41]** lo hago directamente en el main punto TS,
+- **[29:45]** aquí solamente importo el HTTP client, y lo declaro dentro de los providers de la HTTP client,
+- **[29:53]** como ng modules, tengo que importarlo en el modulo y declararlo dentro de los imports,
+- **[30:01]** para yo poder utilizar, y idea y si en cada página únicamente lo voy llamando y lo voy a utilizar,
+- **[30:09]** de me en un minuto que me olvidó de conectar la batería y se me quiere pagar ahí estamos,
+- **[30:22]** y entonces, igual forma nosotros vamos a crear el servicio,
+- **[30:28]** cómo generamos un servicio guioni generate service, y en la clase anterior de igual forma,
+- **[30:37]** creamos un directorio que lo llamamos servicios igual como está aquí, ahí no está
+- **[30:42]** viendo creo, tengo un ratito, se dejo de compartir, ahí estamos,
+- **[31:02]** entonces estaba diciendo no, guioni generate service,
+- **[31:05]** servicios desde el directorio, la carpetita que está creando y dentro de ese está creando el archivo access,
+- **[31:11]** eso ya hicimos la clase pasado, entonces en el acceso a servir. TS, yo voy a generar el proceso
+- **[31:21]** para enviar y recibir información, pues voy a generar un HTTP, un objeto que van a ser de HTTP client,
+- **[31:30]** sí, voy a generar un variable que se vaya a ir a el más server, y ahí voy a poner la dirección
+- **[31:39]** hacia donde voy a extraer la información por medio de la archivo HTTP en este caso,
+- **[31:47]** y voy a generar el método para conectar, entonces aquí va a generar un método que se vaya a marpo de alta,
+- **[31:57]** el cual me va a recibir un cuerpo que era lo que iba a enviar, voy a definir las los jadas que
+- **[32:06]** voy a enviar, si te fijas aquí estoy cerrando, aquí estoy abriendo, y le digo que voy a enviar
+- **[32:11]** información en formato JSON, y llamo a la HTTP que es la variable que utilice para la HTTP client,
+- **[32:24]** le digo en vía este server que era a server, aquí está la dirección del server,
+- **[32:29]** en formato JSON lo que me envió al body, aquí en el body van a venir las variables,
+- **[32:36]** clave malor, usuario y lo que manda en usuario, clave y lo que manda en clave,
+- **[32:43]** y digo que envía las jadas, y ahí me va a gestionar,
+- **[32:49]** entonces para nuestra repitiendo esto a cada ratón lo de pongo dentro de un servicio, y con eso solo
+- **[32:55]** llamo y envío la información, ahora este pós como bien está haciendo un retur, este me va a
+- **[32:59]** retornar la información, entonces yo tenría que, si empente cojela la información en la
+- **[33:08]** chova y yo suscribe y leer, y vamos a hacer eso, de igual manera aquí, y habíamos dicho,
+- **[33:19]** es que yo voy a correr la aplicación dentro del navegador de la computadora, y uno pongo lo que
+- **[33:24]** ajuste al web series, si es que voy a correr la aplicación en un molador de Android, y igual manera
+- **[33:34]** punto al 10.0.2.2, entonces mi web server sería así, 10.0.2.2, es las doble de ese agenda a datos persona
+- **[33:44]** es así, y si voy a jugar a, perdón, a ejecutar desde un celular real, desde mi dispositivo real,
+- **[33:52]** que esté conectada en la misma red wifi que mi tele, que mi computadora, hay otro día que poner
+- **[33:58]** la IP de la PC, digamos que la IP de la computadora siento en medio de 168.1 a punto 15, y de esa manera
+- **[34:07]** me conectaría, o sea, son los errores que frecuentemente se comete al ir construyendo la aplicación,
+- **[34:19]** primero, que no se agrega la HTTP client, si estoy en esta en Alon, no lo generé en el main,
+- **[34:35]** si estoy en jimodools no lo importé en el app de modo, y o a mí no se reconoce, escriblo
+- **[34:45]** quedo, y es cuando no tengo habilidad en el PowerShell, las políticas de que me permitan
+- **[34:54]** ejecutar, error en course, este es muy común, esta podría decir que es el más común,
+- **[35:03]** ahí es cuando el servidor no envía las cabezeras cores, sí, y hay meto que revisar los jeders de PHP,
+- **[35:11]** en los archivos PHP, porque yo defino los cores, los permisos como tan, partner, también es cuando
+- **[35:20]** esta es tu seros o un labor, ¿qué es cuando el servidor o la URL está correcta o el servidor está pagado?
+- **[35:27]** No hay conexión, y otra es cuando aparece una petición con options, en navegador,
+- **[35:42]** eso quiere decir que la persona punta PHP o sea el archivo punta PHP ya me responde con course,
+- **[35:50]** y no me está respondiendo con la información que yo solicito, eso quiere decir que PHP está mal
+- **[35:57]** estructurado, que no esté ejecutando lo que yo estoy viviéndole que haga, entonces ahora si
+- **[36:09]** vamos a la práctica, esta parte igual queda documentada para que ustedes tengan el paso a paso,
+- **[36:15]** pero nosotros vamos a ahorita a la parte de la práctica, ya, a generar el proyecto, entonces,
+- **[36:28]** me permiten voy a abrir Visual Studio, ahí programas todavía esto Python, no queremos Python,
+- **[36:49]** ahora la carpeta de la tengo mis proyectos, pues que estamos haciendo, y voy a abrir una
+- **[37:04]** términa, pues para el comando para crear un proyecto,
+- **[37:28]** gracias Antonio, entonces vamos a empezar a venir a estar agenda, dijimos que lo vamos a llamar,
+- **[37:37]** si es que si veritarme el el asistente podría mandar y a direttamente blan, blan,
+- **[37:51]** guión, guión, guión, type, igual, igual, digo, angular, ya entonces hay ese salto a la parte si es
+- **[38:06]** proyecto de blanco con que la igual quiero trabajar, si no ya directamente mis siteres están al
+- **[38:10]** long, o quieren gmodes, vamos a trabajar con gmodes y ahí esperamos un ratito, ya ya no está
+- **[38:59]** generando el proyecto, estrenos un ratito nada más, ya cabe de generar todo, no está acabado de
+- **[41:01]** generar el proyecto, entonces voy a ingresar el proyecto, si diga agenda, estoy dentro del proyecto en la
+- **[41:08]** consola, ¿no? acá en el proyecto, estoy bien, ahora como estoy dentro de la proyecto agenda,
+- **[41:14]** voy a generar las paginas que voy a necesitar, entonces diga, jepeish, primero voy a generar
+- **[41:23]** menú, voy a hacer la pagina menú, ah, ah, si diga, ah, y me corris, yo ni jepeish, menú,
+- **[41:35]** óquiremos eso, yo ni jepeish, he reclar, yo ni jepeish cuenta, yo ni jepeish contacto, yo ni jepeish contactos,
+- **[42:16]** yo ni jepeish, he contacto, con eso tengo criado a todas las paginas, ya, ahí les espero un minotito
+- **[42:36]** pues están generando, bueno, se preguen, bueno, creo que generando, porque los deberes de estas semanas,
+- **[42:40]** ya es en base al proyecto, o si algo van haciendo, ya tienen avanzado y simplemente completan lo que falta,
+- **[42:46]** entonces generé una pagina contacto, otra que llama contactos, cuenta, he contacto menú y a reclar,
+- **[42:59]** bueno, y la hon que se genera por defecto, ahí les espero un ratito,
+- **[43:04]** en que discute, después ingresarse de agenda, creo, las paginas, no, contacto contactos, cuenta de contacto,
+- **[44:01]** si me he estimado, Mateo, list, contacto contactos, cuenta de contacto menú y a reclable,
+- **[44:10]** list, a dejó, no se generaba, no?
+- **[47:52]** Mateo, hoy se generan, a los ratos que nos vamos a proyecto, eso es el genero, listo,
+- **[48:08]** entonces tenemos generado las paginas, ahora vamos a instalar lo que vamos a necesitar,
+- **[48:16]** en el PMM, instal, a roba, capacito, es dash, preferences, en el PMM instal, a roba, capacito, preferences,
+- **[48:38]** y le doy enter, como verificos, es que se instala, aquí en el package, yo y son tengo que ver que
+- **[48:55]** esté en el listado, ya el capacito, preferences, hasta ahí vamos a, ah, y cuando hago eso,
+- **[49:13]** de preferences, si es que ya te viera instalado o sincronizado con alguna de las plataformas,
+- **[49:21]** yo decía, yo digo, yo decía, yo decía, yo decía, yo decía, yo decía, yo decía, y yo,
+- **[49:25]** debería mandar un menepepecap, sinc, para que se sincroniza, en este caso nada es el mayor cosa,
+- **[49:34]** y ahora sí voy a mandar el diónic ser, para ver que hasta ahí esté funcionando, y no me de ningún tipo de
+- **[49:44]** antes de hasta ahí, está todo, ok, perdemos a la primera vez, hasta ahí está todo, ok, dice y,
+- **[50:38]** entonces ahora, realmente que es una compañía de suelmoza, vamos a utilizar el achetepeclins, ya,
+- **[50:54]** entonces, a monos, a pepemodo, de eso, en el appemodo, de ese, nosotros vamos a
+- **[51:07]** agregar la importación de el achetepeclint, entonces aquí yo le voy a poner,
+- **[51:14]** a pedir aunque otra vez no va a funcionar esta cosa, importo, va a achetepeclint, importo,
+- **[51:46]** va a achetepeclint, fron, también un ratito con la compañía de la suelta que me escriben,
+- **[52:13]** al teams en este momento, perdón, ahí está, estamos ahí importando el provide achetepeclint,
+- **[53:03]** que este viene del angular, es la, bueno, ya con la ayuda de las redes de haber importado, sino que
+- **[53:12]** ahorita se puso a media, lo cami mi computador common, es da ya cheteetepe, provide a chetepeclint,
+- **[53:31]** del angular, como un punto a chetepe, entonces ahora yo voy a agregar eso dentro del provide,
+- **[53:42]** aquí tengo los provides, aquí tengo el provide, y aquí, al final yo le pongo una comida y le pongo
+- **[53:48]** provide, provide a chetepeclint, entonces como les decía, y con ayuda les va a salir el
+- **[53:59]** automático, perdón, que me dijeron, ya no se afuera, y je una, una consultitaria, disculpe, mi
+- **[54:24]** game, a mí no me aparece la petemodel, te dese, ahí que puede ser, porque no le creamos,
+- **[54:35]** no, porque capaz que le creó el proyecto como está andalón y no como en chimónis,
+- **[54:39]** así estaba la alecrea, en chimódol, pero en este caso, en este caso lo importa aquí en el main,
+- **[54:47]** en el main.tese aquí le pone el importe y le pone lo que estoy poniendo, en la chetepe, el
+- **[54:52]** provide a chetepeclint, y aquí en, y ahí, entonces aquí, aprovechetepeclint, ahora sí lo,
+- **[55:08]** ya estamos, y ahí sí, no lo diron, estaba colocando más, porque me van donde no le ayuda,
+- **[55:18]** ya, estamos ahí, entonces tengo que ir importado el provide a chetepeclint, que es con el que
+- **[55:34]** voy a trabajar, como estamos con en chimódos lo pusen en la petemodel, si estuvieramos sin en
+- **[55:41]** chimódos, como está el compañero, le tendría que poner en el main.tese directamente,
+- **[55:45]** porque ahí no me genera el en chimódos, como tal, entonces ahora vamos a generar el servicio,
+- **[55:56]** en el servicio vamos a utilizar el chetepeclint, entonces voy a parar y en la agenda, voy a generar
+- **[56:03]** un yónico, el servicio, el servicio es la exceso, así le vamos a poner, yónico, el servicio,
+- **[56:16]** vamos a crear un directorio que se llama el servicio y ahí le pongo el acceso, el acceso sería el nombre
+- **[56:24]** del servicio, estamos ahí, entonces le damos el enter y me va a generar el acceso,
+- **[56:50]** vamos a hacer la exceso, el servicio es acceso.tese, ya tal lo que hay en la quina, se habría pilde,
+- **[57:27]** entonces aquí en el acceso.tese, vamos nosotros a generar el método post para enviar y recibir
+- **[57:39]** información, entonces, todo lo que tenga que ser su punto a tese, nosotros lo vamos a dejar el servicio,
+- **[57:57]** vamos a borrar todo esto, lo borró todo, y ahora sí voy a ver, de culpa,
+- **[58:03]** hoy perdón, y van diciendo por favor que está medial lo que a mi maquilita, ahí sí se ve,
+- **[58:13]** ahí estamos aquí, gracias Juan Pablo, entonces aquí voy a hacer el injectable,
+- **[58:25]** y en por, de una en un minuto voy a hacer rave el, el comés de el, el visor le estoy
+- **[58:32]** a otra vez de abrir el nuevo, a ver si es que es el problema, porque no me está ayudando esta cosa,
+- **[58:52]** otra vez de importe, ahí sí está, injecta y voy a importar el archete de pecclint,
+- **[59:10]** y yo necesito enviar también las cadesteras, entonces aquí al lado del archete de pecclint, voy a importar el archete de pecclint,
+- **[59:25]** entonces importe el archete de pecclint y el archete de pejeras,
+- **[59:33]** ahora es que importo eso, ahora sí voy a sobre escribir, injecta y voy a generar aquí,
+- **[59:46]** y vamos a generar la clase, entonces importe, plaz, ponga un oleacceso servicio, así que
+- **[60:13]** lo pusimos otra vez, acceso, acceso servicio, acceso servicio, si no, no, acceso servicio,
+- **[60:26]** y aquí va a declarar esta clase, lo voy a generar un archivo que va a ser el server,
+- **[60:32]** que va a ser igual a la dirección donde yo voy a ingresar a chéter de pecclint,
+- **[60:36]** las puntos, las puntos, las puntos, puntos, puntos, puntos, las y las y lo que el costo va a estar en la
+- **[60:45]** misma máquina, es la, y voy a ponerle a agenda, no me acuerdo con lo que nos llama a la carpeta,
+- **[60:53]** a generar en 16 que lo que era, es la asipersona, un tope a chéter, y ahí estoy declarando un
+- **[61:05]** archivo, ahora voy a generar el constructor, donde yo voy a crear el objeto que va a
+- **[61:14]** nacerse a chéter de pecclint, que sería el objeto como el cual yo voy a trabajar, a chéter de pecclint,
+- **[61:20]** voy a llamar el objeto, y igual a lo porque ya lo voy a utilizar aquí, a chéter de pecclint,
+- **[61:29]** puntos, va a ser del tipo a chéter de pecclint, entonces de hora en adelante, yo trabajo
+- **[61:35]** con este de aquí, con la chéter de pecclint, ya en el constructor no voy a hacer nada más,
+- **[61:41]** por el momento, así que lo voy a dejar el plan de sola línea, ahora sí voy a hacer el método
+- **[61:49]** que voy a llamar o data, así le voy a llamar al método, este pues de adaptación pre, voy a
+- **[62:00]** pedir que me envien, que me me envien, la información que él quiere que se envien a los
+- **[62:06]** webshars, entonces, voy a decir que va a ser un cuerpo y no va a ser que va a recibir cualquier valor que venga,
+- **[62:13]** ya voy a ir una variable con que va a ser jeders, jeders y igual a nio a chéter de pecclint, a
+- **[62:33]** recierro a abrocierlo, aquí de fin, yo que lo que voy a enviar, entonces yo le voy a enviar un content type,
+- **[62:40]** un content type, un content type, dos puntos, ya que le digo que voy a enviar en JSON,
+- **[62:54]** la立aca, yo puedo son, ahí estoy, pregunta, este jeders podría utilizarlo a cada
+- **[63:10]** cosa y creo que te me todo, pola por ejemplo, en el heredero, no sería porque jeders está dentro de
+- **[63:30]** alguna de ya este método, tendría que estar globalizado en toda la creación.
+- **[63:39]** Ya, sí, y no, les voy a poner que verí buen. Ahora, y ti, se traes cambios, le
+- **[63:50]** puse como con, que le puse a comienzo, le podría ponerle como bar, o podría
+- **[63:58]** ponerle como le, hayles de jola pica a ver cuál es la diferencia. Pero hay que
+- **[64:07]** si así lo que dijo, no sé, ¿quién hará? ¿Materro? ¿Qué era? Con const, al
+- **[64:14]** compañero, al estar con const, y estar dentro del método, sólo se lictizaría dentro
+- **[64:22]** de este método, pero con const, hayles de jola, la duda con los ox. Entonces, aquí
+- **[64:33]** lo sirve el que me torne, retú 10.87p. punto, punto, punto, punto, po, lo digo que voy
+- **[64:46]** a ver por po, y ahí sí, que voy a enviar. Enví en este servidor, en formato jayson, pero
+- **[64:58]** lo que digo que envíen formato jayson, en po, y ya, y que más necesito en vía, necesito
+- **[65:09]** envidiarle, y yo también las cada vez seras. Entonces, con esto, yo en todas las paginas,
+- **[65:30]** solamente importo acceso, y a través de acceso, y a tengo el postata, y con el postata
+- **[65:36]** sobre el mío, los datos que quiero enviar, y este postata se va a encargar de enviar a la
+- **[65:43]** y a y a y a y a algo. Dembiar al web service, por supuesto, en formato jayson, con la cadecera,
+- **[65:50]** y me va a retornar lo que me debe respuesta, él, y el, como es el, él, el pechpe, vamos
+- **[66:03]** ahí, hayles espero por si están copiando. Entonces, vamos a continuar. Ahora, vamos a irnos
+- **[70:08]** al web service, no me acuerdo cómo estaba, no le ve ese 26 está, no le ve ese 26, y ahí tengo
+- **[70:28]** personas.hp, que es el archivo de aquí, entonces el doble de ese 26, persona, que es el que
+- **[70:38]** tengo general. Aquí tenemos generas algunas cosas, pero vamos a comentar le toí. Entonces,
+- **[70:56]** voy a hacer simplemente quiero comprobar si es que la conexión con el web service está
+- **[71:02]** ok, o no está ok. Entonces, voy a hacer un ip, que todavía no me voy a conectar con
+- **[71:11]** a base apps, y voy a decir que el post va a enviar y pese, donde vamos a aplicar una
+- **[71:21]** sedula, digamos, ya, o perdón, acción, bien aquí, la acción va a ser igual a vc,
+- **[71:32]** ya, de que la pregunta, si es que lo que viene en post, en la variable sedula, es igual
+- **[71:44]** igual a 1, 2, 3, 4, 5, 6, es igual a 1, 2, 3, 4, 5, 6, 7, 8, 9, que me respondo,
+- **[71:59]** algo, y cada otro contrario, que me respondo otra cosa. Sí, sólo vamos a verificar, no
+- **[72:06]** voy a conectar mi con a base apps, por eso estoy poniendo inclusiva hasta código que
+- **[72:09]** me ha dado aquí, ya, entonces voy aquí a generar una variable que se va a llamar, es pues
+- **[72:15]** Tom, y voy a hacer, y bueno, ajo, te asomienco, de, voy a enviar un agarrar ahí, y decir,
+- **[72:25]** está ahí, va a tener el estado, vamos a ser un mensaje, mensaje, y el mensaje
+- **[72:43]** va a ser sedula correcta, caso a comprar y la respuesta va a ser, vamos a existir la
+- **[72:59]** sedula, y al final mandamos, y ya os respuestas, haramos de eso en el web series
+- **[73:11]** persona, si no tiene un creada que hay una carpeta, un crea un archivo que lleva
+- **[73:17]** persona, punto HP, y no le vas a poner únicamente este código de aquí, ojo, no estoy
+- **[73:23]** haciendo nada con base apps, sólo voy a probar que, y a mi que se esté conectando con el web
+- **[73:29]** series, ahí les espera un ratito, y escudo ingenio, y me he anterior, y después de subir un
+- **[76:35]** poco más, porque, y ya te paso en la derriba, y a por qué eso es HP, a te paso
+- **[76:44]** ya, ya, bueno, el del sale de esa persona, no, no hace falta, no todavía no
+- **[76:54]** estamos ejecutando, me da un minuto por favor, y entonces avancemos, no os
+- **[82:07]** regresamos a hompech.tsm, y aquí el hompech.tsm, voy primero y
+- **[82:16]** esto, hay importar el accesso servicio, que es el que generamos de acá, accesso
+- **[82:25]** servicio, y en este, y el accesso servicio, me va a permitir tener accesso a este
+- **[82:37]** método post data, que es el que me envía la información, a lo que al juegos doblebés
+- **[82:43]** 26, persona que es el archivo HP que pusimos acá, ya, entonces aquí el hompech
+- **[82:50]** yo voy a generar el servicio para poder utilizar, entonces el constructor, primero y
+- **[82:57]** esto, yo necesito inquietar, servicia, pongamos en dos puntos, accesso servicio, ahora
+- **[83:11]** yo puedo generar el método, o puedo implementar el hompech, implementar el hompech, implementar
+- **[83:23]** el hompech, el hompech, el hompech, pero no importa, no si estoy importado, y aquí
+- **[83:37]** el llamo LNG, el hompech, para que este es el método que se ejecuten y viense, lanza
+- **[83:54]** el app, te he contado, entonces aquí voy a generar los datos, te voy a enviar, quedado
+- **[84:02]** tu es bien bien, como dije, necesito a generar el en clave valor, entonces voy
+- **[84:10]** la acción era, acción dos puntos, P.C. durante, si es que mi memoria no me siento bien, P.C.
+- **[84:19]** ir también dije aquí bien, mira, no vi la otra, C.D. y también dije que era en
+- **[84:31]** Vierra, C.D. y vamos a enviarle 1, 2, 3, no más, ya, no de esos son los datos que ya voy
+- **[84:44]** en Vierra, si quieren le ponemos así que se vea más, más entendible, puede ser,
+- **[84:50]** entonces en acción voy a enviarme ese adora y encedora voy a enviar 1, 2, 3, entonces
+- **[84:58]** aquí en datos, vendría a hacer lo que va a recibir el acceso en Body, ya, entonces que
+- **[85:07]** va a hacer, y es punto de servicio, y es punto de servicio, hay que arroz cometir, que me dice
+- **[85:17]** que arroz cometique, porque ya me estoy cometiendo ese raro que de rato, y el me lo dice, por
+- **[85:33]** está todo bien, alguien alguien, adí por ahí, me he dejado solo con el mundo, aquí
+- **[86:27]** está muy bien, el cual es el error que está ahí, o no hay error que me ayudan a detectar,
+- **[86:37]** si es que hay o no hay error, alguien alguien alguien, el error que tengo aquí es que yo
+- **[88:08]** declaré, servicio de acceso a servicio para no le puse nivel de acceso, publico, por eso
+- **[88:20]** no podía y optimizar, ¿ok? Disponto, servicio, ahí sí, a la zona servicio, ya, es punto
+- **[88:26]** de servicio, postata, disponto, servicio, postata, que voy a enviar datos, ¿ok? Ahora esto,
+- **[88:39]** este postata me devolvía, teníamos retur, entonces yo voy a suscribirme para recibir
+- **[88:50]** en respuestas, lo voy a recibir en res, y eso yo lo puedo mostrar, vamos a mostrar
+- **[89:00]** en la consola, por el momento, lo show de punto a lo, y muestro lo que me recibe a res,
+- **[89:08]** si quieren verlo de otra forma sería algo así, así se varía mejor, creo, me la decía
+- **[89:24]** depende de gustos, vamos aたい, entonces, yo cojo yo mio datos, a través de servicio,
+- **[89:39]** a través del método postata, me he suscribido y lo que me devuelve, el postata, lo recibe
+- **[89:45]** en res, y ahora esto voy a mandar simplemente a la consola, ahora veamos si funciona, no funciono,
+- **[89:54]** me saliera del directoriano, lo que lo te me saliera creo, pero tenía estado acuerda
+- **[90:28]** del directorio, y en general mias膝 por así, al final, y ahora vamos a ver como Amanda
+- **[91:27]** y directamente en G in It, ese ni bien se ejecuta la plagina, se ejecuta, entonces
+- **[91:37]** Entonces, ahorita, también dice solicitoris que he cruzada bloqueada la política
+- **[91:43]** del mismo origen. Aprendiste la lectura de recursos remotores de lo que alcoza,
+- **[91:47]** solicitores de co-signés y tocapiadas de Null, a la la la la la la la la la la la.
+- **[91:51]** Entonces aquí ha medado el object que manda en primer en res. Me da con null, porque me
+- **[91:57]** dice que no se está reciniendo. Respesta. Ahora, si me voy a reir, yo te voy a haber enviado la
+- **[92:10]** información, enviado si perna me da respuesta, tú tú tú, entonces vamos en que está falla
+- **[92:24]** tanto o qué falta, a ver, está o qué es aparte, aquí en este chipe, puede ser algún problema,
+- **[92:38]** me confirma que si ustedes también les salió en los decoros o no, vamos, ¿cóles el
+- **[93:56]** chipe? ¿Cuál es el chipe? ¿Cuánto es el chipe? ¿Cuánto es el chipe? ¿Cuánto es el chipe? ¿Cuánto es el chipe?
+- **[94:02]** ¿Ya? ¡Ay, ya sé que es! Me olvidé un pequeño detalle y me di cuenta y ahorita me
+- **[94:12]** acordé es por el estatus que vía aquí, está tu ser un nuevo raro, falso, eso quiere decir que no está
+- **[94:27]** al sal del servicio del samp, efectivamente está bajado a los servicios, pero no me hice cuando
+- **[94:41]** necesito, no solo el apache, porque no estoy conectando el mesico, se voy a grabar todo, voy
+- **[94:54]** a recargar la página y ahí está, objet, mensaje, no existe sedula, ya, si yo me voy aquí
+- **[95:12]** a ret, y filtroso solamente por el XH, aquí puedo ver las solicitos, que es lo que estoy
+- **[95:23]** emiando, acción ves sedula y la sedula, uno dos tres y acabas, arriba me esto, y aquí ver
+- **[95:35]** mensaje que me devuelve en formato chay, son como una misión aquí, ¿de qué no existe?
+- **[95:41]** La sedula, ahora veamos que es verdad, ahora mandemos en la sedula correcta, que se está
+- **[95:48]** aquí, le voy a mandar en el jompeistés, perdón, se ejecuta y ahí sí me salió,
+- **[96:04]** sedula correcta, ya, pero ahí estamos ok, con la parte de la conectividad del
+- **[96:16]** jompeistés, ahí por favor me, si me ayudan en mi ando una capturita de pantalla
+- **[96:23]** para saber que no estoy solo, que ustedes están haciendo también con el ok, sería
+- **[96:27]** chevere, a él es despero unos minutitos, a ver si me envial, yo me he vuelido, ingabando
+- **[98:24]** el noche de mis cucho, sí, diga, ¿no?
+- **[98:27]** Para hacer una molestia y una consulta, lo que pasa es que os esfiel de los videos de
+- **[98:34]** que el cosa de deberés, por favor después de que acabo en la clase y al se lo se
+- **[98:39]** ha dicho por varias ocasiones, ahí, ahí, entonces, espero que estén hasta ahí, que
+- **[102:27]** nadie ha tenido un tipo de problema, ahora, yo como accedo, como accedo, yo a cada uno de los
+- **[102:40]** elementos en el que en el caso de que envie, bueno, aquí pues se arrae, no, no
+- **[102:47]** hacia falta mandar el arrae, pero era con la intención de mandar otro valor, digamos,
+- **[102:58]** andemos primero, bueno, mandamos acá también, uno que diga estado, al fin, ya que
+- **[103:12]** mandemos uno de, estáado, pues ya, 100 millones de estos, me andamos en saje y estoy
+- **[103:27]** me ando estado, me ando en saje y estoy me ando en saje y estoy me ando en
+- **[103:30]** saje y estoy me ando en saje, entonces acá el jong, yo ahorita, como estén dando
+- **[103:37]** en consela, me va a recibir los dos, no, sí, no, en coveniente, por que se
+- **[103:45]** están dando a la imprimir el objeto, entonces aquí me está llegando, he estado,
+- **[103:49]** chum y mensajes de una correcta, ahora acá, como accedo, cada uno de ellos, que
+- **[103:59]** pasas y tomó el reds punto de estado, el error, por qué me da el error, ahora ya
+- **[104:11]** alguien, ves lo que hicimos en el en Android, como accedería, aquí, en el
+- **[104:16]** riesgo a todo el objeto que viene de PHP, pero a covaría para recibir solamente
+- **[104:22]** esta, ahora en esta conciencia que va a hacer de la un init, alguien, alguien conmido,
+- **[105:37]** alguien conmido por ahí, alguien, alguien tal vez, nadie, todos los nuevos, nada, ya
+- **[106:38]** creo que están de navidados, ustedes, aquí estamos probos, como haría para acceder al
+- **[106:51]** estado, aquí está personal en saje y tengo estado, aquí estoy me ando en la
+- **[106:58]** toda del objeto, pero como haría para acceder a solamente a mensaje o a estado,
+- **[107:06]** ahí no serviría enje, quizá hacer el console.log, respondo estado, y o sea, hay
+- **[108:22]** me de error, porque no me detecta el estado, porque el reds está recibiendo el objeto
+- **[108:28]** con tal, entonces ya está cerca, vamos para ahí, en esta punto, yo tendría que poder
+- **[108:42]** una cosita, que me ayuda, no en ton en este paso, que es la más rápida, hay otras
+- **[108:48]** formas, pero la más rápida, eso poner al res, decirle que acente cualquier cosa, y
+- **[108:55]** el ponerle solo a eso, y a fíjate que se ve el error, y ya me va a permitir acceder al
+- **[109:00]** elemento, entonces aquí a mensaje a true, del estado, y si no, yo pongo aquí en mensaje,
+- **[109:14]** respondo en saje, y igual manera me va a dar el valor que tenga mensaje en ese momento,
+- **[109:21]** entonces me da cedo la correcta, ya, entonces a forma yo puedo hacerla de la manera
+- **[109:34]** facilita, y es la que se ocupa nuevamente, lo simplemente peyendo res, los puntos de
+- **[109:43]** él ni ya logró esto, que me permita acceder así directamente, que pasa así pongo res
+- **[109:50]** de la posición 0, me va a dar el undefine, por qué, alguien tal vez, porque para hacer
+- **[110:30]** esto res de la posición 0, me dice que hay un error porque no está definido, no, dos cosas,
+- **[110:48]** primero, si yo pongo res de la posición 0, acá persona debería haberme de vuelto un
+- **[110:53]** array, una colección de raíz, para que la primera sea luna, pero la primera es el 0,
+- **[111:02]** la segunda sea luna, y yo puedo acceder de esta forma, como en este caso, solamente me está
+- **[111:08]** dando un cheizo, una fila, entonces yo accedo directamente la única fila que empieza a
+- **[111:14]** proveer de responto mensaje, hay mochas, si yo declaro la actividad a todos, estoy por
+- **[111:23]** raíz, y aquí dijera que esto se va a ir naciendo en datos, y yo devolviera aquí de datos,
+- **[111:42]** pero esto lo hiciera dentro de un for para que se voce en días datos, ahí yo podría acceder
+- **[111:49]** acá a achos de res de la posición 1, por ejemplo, para primera fila, o sea, para la segunda o así
+- **[111:56]** sucesivamente, eso ya lo veremos también cuando ya leamos los archivos o que va a venir
+- **[112:06]** de la base a datos, cuando armemos el listado, hay veces que está, perdón, perfecto,
+- **[112:51]** preguntas, tal vez, por favor hasta aquí, bueno, entonces regresamos a la idea de
+- **[113:06]** postivar, y ahí si no de esta parte del como es del de probar en la aplicación, y con eso
+- **[113:16]** llegaremos a la finalización de esta clase por el día de hoy, entonces, ¿qué hemos visto
+- **[113:21]** hoy?
+- **[113:22]** Y hemos visto como la PP con Zoom, un web service y consulta y responde a través del Jason,
+- **[113:29]** todavía no hemos visto la parte de maíz, sí, pues eso queda para la gigiente, ahora
+- **[113:35]** digitalicimos de la consumo con datos quemados, para simplemente comprobar que esté funcionando
+- **[113:41]** la conectividad entre la aplicación, y olig, y el web service, hemos visto también la instalación
+- **[113:50]** de las dependencias con NPM install, utilizamos el probario de GT Peclient, en maíz de
+- **[113:59]** ese en el caso de que se haya generado un proyecto de tangalón, o en el module de la aplicación
+- **[114:04]** en el caso de que se haya trabajado con NGM, a GT Peclient, como pudimos de nos cuentan,
+- **[114:14]** nos ha dilita para poder utilizar a GT Peclient y enviar peticiones, peticiones, al web service
+- **[114:23]** con OTAN, y vimos que al crear un servicio como el que acabamos de hacer de hacer
+- **[114:30]** esos datos, centralizamos toda la gestión de envió y la recopilación de la información
+- **[114:39]** que me devoré el web service a través de un solamente, y de esta forma me ahorras tener
+- **[114:45]** que estaré escribiendo la línea de el código PP de GT Peclient, eso como manera de resumen,
+- **[114:57]** si no, no, no hicimos nada, no, ahí está, vamos el preface también, ahorita que me
+- **[115:01]** es tener un utilizar después, entonces vamos cerrando la clase por favor, vamos con las
+- **[115:11]** preguntitos, a ver si ahí sí me pueden ayudar, y en los últimos cinco minutitos,
+- **[115:16]** los que fue el servicio cumplen el web service entre la PP y la base apps, era el primer
+- **[115:24]** diaramita que puse la presentación, actuando con intermediario para recibir las
+- **[115:33]** solicitudes de la aplicación, perfecto, gracias, no vi quién era, pero creo que lo
+- **[115:44]** contamos, tema, gracias, es contado por tu, por la gracia, si perfecto, exactamente eso,
+- **[115:54]** no, recibe la petición en GT Peclient, obviamente va a consultar con las bases de datos
+- **[116:02]** y invadamos una respuesta en formato cotasón, es la función principal, la otra pregunta,
+- **[116:12]** quiero equivolista las dependencias del proyecto, de todos los archivos que conforman el proyecto
+- **[116:30]** de Gionic, hablamos de un archivo que es como el listado que se hace de las compras, el
+- **[116:37]** correto, mi estimado, en este caso, es el paquet Jason, el que me permite listar, y en
+- **[116:46]** ese, yo puedo verificar si es que se instaló, o si es que no se instaló una dependencia,
+- **[116:52]** cuando ya volve en el PP, en el PP me instal, se ejecuta, yo voy al paquet Jason, y puedo
+- **[117:00]** buscar en el listado si es que esta la dependencia que yo mandé, esta la, si es que
+- **[117:04]** está ahí, es que les dices que se instaló correctamente y que ya puedo utilizar, nada
+- **[117:12]** es que más está ahí, qué pasa si yo le puedo mandar el mente, en el paquet Jason, ah,
+- **[117:21]** ya eso hablamos, acuerdan que yo dije que cuando yo copi un proyecto, no mandé con la carpeta
+- **[117:28]** del modus, donde está instalada las dependencias, porque parte de que peces innecesario,
+- **[117:34]** con el, si yo le pongo manualmente en el paquet Jason, la dependencia, yo tenía que hacer
+- **[117:40]** una sincronización del proyecto y el proyecto vale las dependencias, y la decir, a esta
+- **[117:45]** dependencia dice que tiene, pero en esta instalada, entonces me instala, me da instalando todas
+- **[117:49]** las dependencias, por eso decimos que el paquet Jason es como listado, el reto quedó la sincronización,
+- **[117:55]** ese me va a haber listado y si es que no hay, lo va a ir prácticamente, no sé si hay te
+- **[118:02]** ir respuesta, dice gracias Jason, vamos con la siguiente, cómo se instala y se improniza un
+- **[118:12]** plujen de capacitor a cabrera de decir ahorita, es con el NPM, no, NPM y si corrales, a roba, capacitor,
+- **[118:29]** es las preferencias, el reto Juan Pablo, entonces ahí estaría instalada a preferencia,
+- **[118:35]** no, pero básicamente es con el NPM instal, el nombre del paquet Jason y posteriormente de preferencia
+- **[118:43]** ejecutar el NPM y es capsync para que se sincroniza, la otra, donde se avilite el A7T
+- **[118:53]** Peclin en un proyecto estándalón, había diferencia, no, entre el estángalón y el NPM,
+- **[119:06]** una pequeña diferencia, bueno, yo habilitó el A7T Peclin, en el estángalón, donde se
+- **[119:14]** venitaba, es más un compañero me preguntó porque el aviecho está malón y le dice la
+- **[119:21]** respuesta, ahí está con fundido, no estoy en el lápetecófico, en el maintese, en el maintese
+- **[119:36]** en este mapo, donde es un proyecto estángalón, yo lo habilitó en el maintese, la última,
+- **[119:46]** que José usa el emulador de André para llegar a la PC? ¿Cuál es la dirección José
+- **[119:52]** que utilizaría el emulador de André para llegar a la PC? Cuando ponemos la URL, donde
+- **[120:01]** está mi web service, a estar a la 10, 0, 2, 2, 2, 2, 2, 1, 2, 1, 4, 4, está,
+- **[120:10]** Fíjito, como bien lo dice, Juan Pablo, al 10.0, 0.2.2, desde el navegador se conecta al local,
+- **[120:27]** listo, perfecto, entonces les agradezco por su presencia del DTI, por su participación,
+- **[120:36]** van a haber especialo con Pablo, que estaba muy activo el día de hoy, y si los mediante
+- **[120:40]** nos estaríamos viendo el día viernes, todo tengo una buena noche, y nos vemos de
+- **[120:47]** día viernes, voy de ser por ser bien, acabo de grabar Wikipedia y así podemos hablar, si es
+- **[120:54]** de ver es como un Pablo en mis, cuando nos notí sin genial, chao, chao, buenas niches.

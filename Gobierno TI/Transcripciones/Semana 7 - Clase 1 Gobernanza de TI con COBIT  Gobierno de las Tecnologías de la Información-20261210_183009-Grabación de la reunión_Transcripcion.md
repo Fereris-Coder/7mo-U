@@ -1,0 +1,1694 @@
+# Transcripción: Semana 7 - Clase 1 Gobernanza de TI con COBIT  Gobierno de las Tecnologías de la Información-20261210_183009-Grabación de la reunión
+
+- **Duración:** 121.7 min
+
+---
+
+- **[00:24]** con la noche de que no lo te le ha des?
+- **[00:28]** Bueno, no quieres ingenieros.
+- **[00:30]** ¿Polves planes?
+- **[00:31]** No te penses a lo que ha habido.
+- **[00:33]** Y bien, hoy,
+- **[00:35]** le aspanos
+- **[00:37]** prácticamente de ellos.
+- **[00:39]** En caminados
+- **[00:41]** a peprir la netra en often
+- **[00:44]** para semana 7
+- **[00:46]** básicamente en mediante
+- **[00:48]** pero solo se tempe el centro de los
+- **[00:51]** asistencies
+- **[00:55]** y eso también no es a mi factor, ¿no?
+- **[00:59]** Y para ustedes, en mi vero, pues, mucho más que él, ¿no?
+- **[01:08]** Y vamos a continuar con la clase y recordarles que...
+- **[01:17]** La próxima semana, pues, en estas alturas,
+- **[01:20]** se unían despejadas de sesiones y, por ejemplo,
+- **[01:24]** a las frases vivía jueves y viernes,
+- **[01:27]** más que a los balas, en las asimaturas.
+- **[01:30]** En fin, esto, una es promivio, ¿verdad?
+- **[01:33]** Con ustedes, y conforme viviendo igual,
+- **[01:37]** por favor, ¿qué traje el universo de la interna?
+- **[01:40]** Es franetirlo conocimiento, donde van a que se sentan únicos,
+- **[01:44]** de la semana 8.
+- **[01:46]** Entonces, como hoy yo no tengo plases,
+- **[01:49]** la voy a ser hoy mismo,
+- **[01:52]** de la primera y la primera y la primera clase,
+- **[01:55]** sin caso de ser conectarse en cantado de la vida,
+- **[01:58]** y si no me pasa nada, más bien,
+- **[01:59]** es para explicar la diaprecipiva,
+- **[02:02]** la tarea,
+- **[02:04]** es un ahorita,
+- **[02:06]** de la semana 8,
+- **[02:08]** pero se me hace mal, no se se me le prender.
+- **[02:10]** Hoy llevo el efecto normal de la simpina 7,
+- **[02:13]** esperando que se tiene que normal,
+- **[02:15]** para que fue la asistencia,
+- **[02:18]** sí, es un futuro físico,
+- **[02:20]** o que con la asistencia,
+- **[02:22]** de lo mismo,
+- **[02:23]** de traje políticas,
+- **[02:24]** que estaban malísos,
+- **[02:26]** los que cada vez nos está dando pavotas
+- **[02:29]** para mi federal y mi servicio de calidad.
+- **[02:32]** Y en esta temática,
+- **[02:35]** hay una pregunta de la clase anterior,
+- **[02:37]** y conemos que la sea anterior,
+- **[02:39]** si ya teníamos los que,
+- **[02:41]** por el COVID,
+- **[02:45]** que nos dijo ciertas participaciones,
+- **[02:48]** que se daba,
+- **[02:49]** se la llevaba en el fecore,
+- **[02:51]** en las organizaciones,
+- **[02:53]** que es la manera que hay alguien,
+- **[02:55]** en la risa,
+- **[02:56]** porque tal forma,
+- **[02:57]** y pregunta es,
+- **[02:58]** alguna pregunta,
+- **[02:59]** si no tratan que va a tomar la serie de,
+- **[03:01]** se me pierdo,
+- **[03:12]** ahí apareció,
+- **[03:14]** se me pierdo en el estudio,
+- **[03:18]** ahí apareció.
+- **[03:19]** Cuando el ininizio tiene que operar,
+- **[03:21]** es una obra,
+- **[03:22]** entonces,
+- **[03:23]** vamos a continuar en el día de hoy,
+- **[03:26]** con la clase globalada
+- **[03:28]** en la semana 7,
+- **[03:29]** la célula,
+- **[03:30]** y unita,
+- **[03:31]** tráptitamente,
+- **[03:32]** que no últimas gracias,
+- **[03:34]** le he contenedido.
+- **[03:35]** Gobernanza,
+- **[03:37]** de tecnología,
+- **[03:38]** información,
+- **[03:39]** un poco,
+- **[03:40]** que no unita,
+- **[03:42]** no unita a que en otros,
+- **[03:44]** que namos la posibilidad,
+- **[03:46]** sí,
+- **[03:47]** de gobernar,
+- **[03:50]** con gobernar,
+- **[03:53]** con gobernar,
+- **[03:54]** con gobernar,
+- **[03:57]** con gobernar,
+- **[03:58]** con gobernar,
+- **[04:00]** con gobernar,
+- **[04:01]** con las organizaciones,
+- **[04:02]** que estamos hablando de centros,
+- **[04:04]** de hospitalización,
+- **[04:06]** que estamos hablando de
+- **[04:08]** centro de que es que un aparentica,
+- **[04:11]** estamos hablando de inteticiones educativas
+- **[04:15]** que no te contó,
+- **[04:16]** que no te contó,
+- **[04:20]** me entendiendo más,
+- **[04:22]** sí,
+- **[04:25]** al empresario,
+- **[04:26]** de las empresas publicas
+- **[04:28]** al privantes
+- **[04:31]** que les dieron,
+- **[04:33]** sobre como enjen en cruise
+- **[04:36]** y carbohyd relacionaciones nunca
+- **[04:38]** lideraz merchant,
+- **[04:40]** a voulez un mundo,
+- **[04:41]** seırdó a pro Sares,
+- **[04:47]** aguardanza de tecnología de la imponación, mediante el estudio de el marco COVID y sus
+- **[04:54]** componentes fundamentales para la contraención de sus principios básicos, y su aplicación
+- **[05:01]** de la gestión efectiva de Osteín en las organizaciones.
+- **[05:06]** ¿Cuál es el objetivo pues? Vamos a fremder, ¿síf? ¿Qué harías que hoy era un tipo
+- **[05:13]** de la
+- **[05:46]** que tenemos que esto,
+- **[05:48]** ¿ví les pregunta a ustedes qué cliente significa a Fogit?
+- **[05:52]** ¿Quién es por la lluvia?
+- **[05:53]** ¿Vamos a ver por tu terlof, ¿no?
+- **[05:55]** Vasico, ¿qué creen que es Fogit?
+- **[06:06]** Fogit.
+- **[06:07]** Y con junta de normas para
+- **[06:10]** hacer que la producción se llama CPEC.
+- **[06:13]** CPEC.
+- **[06:15]** ¿Tienen normalmente?
+- **[06:16]** A ver cómo son los que viera un poco me simple que la hizo
+- **[06:20]** que es 1,4,5,5 no recordó el nombre.
+- **[06:24]** ¿Qué nos mandó en entero?
+- **[06:26]** Pero sí es una norma.
+- **[06:28]** Recordemos que mucho a las veces les hicimos.
+- **[06:32]** No puedo yo compararlas porque que conoce la rima Fogit, ¿no?
+- **[06:37]** Es como decir.
+- **[06:39]** Bueno, entre la Universidad Católica y la Universidad Uniandes
+- **[06:43]** tienen la terreno y en día de sobo.
+- **[06:45]** ¿Cuál es el mejor?
+- **[06:46]** Pues quizá hay qué decir, sí, tenidory es algo algo,
+- **[06:52]** y ya le hace que la incrementación FullC Gedanela
+- **[06:55]** ha sido aún Waitrata,
+- **[06:58]** que seoweró, todaivity,
+- **[07:01]** cortisol yhyung es a veces una dreama själva.
+- **[07:05]** Sin descojocos,
+- **[07:09]** Bueno, el mismo movimiento es elалистio,
+- **[07:11]** en la ferrega de la manera de mencionar, son las línguas, lo que siempre, los profesionales
+- **[07:15]** que en parte hay una de las diferencias, pero la diferencia más es que en el escurian,
+- **[07:22]** vamos a poner que es una organización muy genera en un software, no en el que no es
+- **[07:26]** un sistema, no en que no tiene comunicación, no ni que ni era un sal de seguridad, aplica la
+- **[07:32]** norma COVID, que va a aplica bien, que es en que la estudio, que es en que la importo
+- **[07:40]** y se violen de crisis, porque por más mínima que sea, yo acepto lo que tú veis es,
+- **[07:46]** con yo tu idea es cierto, no, pero si me enseñó la cosa bien que la forma de utilización
+- **[07:56]** de la norma, y por más que no, por eso que te dicen la hizo, y no la sentí, no la
+- **[08:05]** explica, no se sale en la ferrega de la sociedad de la norma, la empresa que va a ver
+- **[08:09]** un poco, aunque sea pequeña, si, pero si me van a que es valida a un pequeño que
+- **[08:16]** es casando, si me van a lo que vamos a entender el día de hoy es comprender el impacto
+- **[08:22]** de la gobernanza de la norma, cuál es mi impacto que da, es que COVID, no, ya le digo,
+- **[08:29]** el nexitó ese continimiento normal, como alguna vez, yo les comenté yo en estudiante
+- **[08:35]** de instituto, bueno, cuando ya, aquí es a COVID, la laña 97, de la de 18, ya había
+- **[08:43]** instituto los Andes, instituto Federico Salezoares, y si tu tothema jolegia, cuando
+- **[08:50]** los Andes tenía mediado a algunos, instituto Salezoares, ahora era de cuentos, tu
+- **[08:56]** interpretulíanis, preinesios, pero mejor viviente, quises tu diante normal, de eso
+- **[09:05]** pequeño a análisis, donde permitían cumplir sobre todo, no los eran muy complicados,
+- **[09:14]** porque por un gran álbumo es un diante, que no que pasa con la corgana especial.
+- **[09:19]** No voy a dar un hombre, pero por lo general, no hay clases de verdad.
+- **[09:26]** Sí, sí, sí, una vida está a una actividad, o camos en línea de pretensas
+- **[09:33]** hasta como el tipo profesor, en la presencial, es prácticamente compartirlo a todo
+- **[09:39]** que está bien, en el vuelto a donde yo me estoy a la difícil situación, no te
+- **[09:46]** estaba un poco lejos, la assistencia, y esto me le estaba, pero le comentó,
+- **[09:51]** que se nos haguido por el motor personal, es la impresión de un caldo,
+- **[09:56]** todo malo que está en ese mes que llegue a la plaza, porque no hay un chito, como dice
+- **[10:09]** era el cremán colerio, y es tan malo que es un mes tan siempre me ha ocupado la
+- **[10:44]** Juan, tenía el día que era que escribo a la universidad, sobre ese día no lo
+- **[10:48]** acabó en el Espíritu, sobre ese día no había clases, en la institut.
+- **[10:52]** Cuando yo estuviste en el sense de mentir, yo llegué a líder en mi
+- **[10:55]** signicupo en mi equipo, yo de las clases a lo que estudiante, en el
+- **[11:00]** de hericos mensales, y le hacían los trabajadores, estudiante de
+- **[11:04]** unos años. Y barra en casa, pertene. Me gustaba mucho. Empecé a hacer
+- **[11:11]** mi imprimerzo a jugar, creo que si les pomejaron a la
+- **[11:13]** 確udidad, dice un software de calificación de la nota en
+- **[11:17]** un poco para Windows. Y bueno, me gustaba, yo enfoque la ayuda con
+- **[11:23]** y tengo un mil de gustaba de herla, prendía que estaba, lo que
+- **[11:26]** viene el tiempo y bueno. Y no se tía lo que le abredes, es
+- **[11:29]** fascinado, igual, veía a los modes, con el recién seguir
+- **[11:33]** internet, y todas estas ductiones, creo que una disciplina de
+- **[11:38]** internet, pero la introsorción y secina, por si.
+- **[11:42]** Yo le digo mucho, aunque es algo para que rega esta
+- **[11:44]** rádio. Taga, yo tengo como creente de la tecnología de
+- **[11:51]** imprimación y comunicación, se va a recuente de las gama
+- **[11:54]** son miles, de las mísindadicos. No, no, no, no, no, no.
+- **[11:59]** No me llevo la atención, no, con nosotros yo, mis
+- **[12:02]** el grador, un corel grado, o sea, por la intervenía, pero como que no se le vía con
+- **[12:09]** algo sencillo y algo curiosidad, ¿no? ¿Qué digo que no lo sí, me gusty no tiene
+- **[12:14]** en publicidad, en el diseñador? ¿Y el diseñor ni sabe qué vea le va a hacer
+- **[12:17]** un rola de esos que se alza, ¿no sí? Y se va a les sintoncicinco y en 20
+- **[12:23]** de diseños y es complejo o 10 o 15. O sea, hace una alarma, le va a le que si le
+- **[12:30]** lo ha hecho el metro, si le cuando nos palito de 2, 3 metros, si hace más
+- **[12:34]** el 3 metros, no va a le costanar el diseño y los palicos paz. Y, pues yo a esto,
+- **[12:44]** que las normas sí que lo va a haber, que no sé los temas, que digo, el
+- **[12:50]** trabajador del empresa, el estudiante de la universidad, con la meje del
+- **[12:55]** personal, no digo lo más importante de los universidades de los
+- **[12:59]** 5, porque los universidades de la universidad se genera que se la ha era su
+- **[13:03]** inmóvense, porque se les estudiante quira aprender y llegan a hay
+- **[13:07]** plases, no hay otros los solos, falto, o líbico, no hay los
+- **[13:11]** seres de un diseñador de los universidades, se los los son muy bien,
+- **[13:15]** hoy bien, pre-hían hoy bien, contentí y sí no lo ha estudiante
+- **[13:18]** grado, hacen un impita es, hacen incitidades, manías, si ustedes creen
+- **[13:27]** de las teín, claro, cada canción en su negocio, lo que les ocorte
+- **[13:33]** teín, por lo que lo de red, en lo que os son de toda la
+- **[13:35]** almacción, no yo gusté, no pasa nada de empresa, si el
+- **[13:38]** caminable, lo que, cuando usted tiene eso en la crisis, en la
+- **[13:42]** entrada, cuando usted dice que esta institución tienes que
+- **[13:45]** verar por esto, tenemos que seguir innovando y tenemos que
+- **[13:48]** seguir también, las normas, las normas, el
+- **[13:52]** reglamento y termos, si unción, hacen casa en mi, aquí se
+- **[13:58]** en el índade 6, así que la noche, correcto, en un
+- **[14:03]** normal infirita, en lugar, aquí, usted es un
+- **[14:10]** normal, me daño toda las mañanas para salir a trabajar,
+- **[14:14]** que es un normal, yo lo tenen sigo, correcto, entonces, las normas
+- **[14:21]** de las aplicas, pues más mínimas que sea, si funciona, de
+- **[14:26]** también a sus organizaciones cuando usted esté, sea, no hay
+- **[14:30]** que se le logro, el alzado, hay que saber llegar con los
+- **[14:34]** primentes, y decir, gente de la noche, con el ejemplo, mi
+- **[14:38]** la hora, también, no sé qué es lo que no me ance,
+- **[14:41]** grave, la clase era la semana oche, la norma de
+- **[14:45]** universidad, yo soy colaborado de la universidad, a lo
+- **[14:49]** mismo, no me gusta, si solamente le digo, no me gusta, pero
+- **[14:53]** de las normas, va a ser, ¿por qué?, porque la
+- **[14:57]** cunian descomo tal, persigue una circulación, y en
+- **[15:02]** acerca de eficaciones dice, deben de cumplir con
+- **[15:05]** impartirlos conocimientos en el 100%. En Tm, los
+- **[15:10]** retíbulos contenidos, líquido, y en base a eso, se hace
+- **[15:17]** su, ¿pira? ¿Qué pasaría, si no me cacto, la norma de
+- **[15:22]** la isa, que me tiene que dormir hace un momento, si
+- **[15:24]** un hora, la isa es una norma muy intensa, si no, simplemente
+- **[15:32]** no significa la universidad, así es decir, y porque yo
+- **[15:37]** me reveli, no me la clase, la una hora, que es
+- **[15:43]** más, entonces, la idea es que me fliga, y hacer
+- **[15:48]** que me fliga, pero es colaboradora, hay que si los
+- **[15:50]** sensios, hay veces cuando hay un problema, vamos a
+- **[15:53]** apreciando con la norma, que estamos desarrollando
+- **[15:56]** una aplicación, o estamos viviendo un problema de
+- **[15:58]** internet, y me ha pasado, estamos viviendo un problema
+- **[16:01]** de que le conguía, y a veces yo ya no doy con el
+- **[16:04]** problema, la solución al problema, ya se me
+- **[16:08]** sátiló, y sería que yo ya revice, que si yo siempre
+- **[16:11]** me lo revice, la vina, la renta, la otra, la renta
+- **[16:14]** lo vieja, y lo tiro, revice de cableado, revice que no
+- **[16:17]** haya, lo certificé que los puntos, si no me lo
+- **[16:20]** hizo, sabe qué haces, que hay gente principal de
+- **[16:22]** gente, seguimos con el problema, y dice, vamos a
+- **[16:28]** recordar una idea externa, que con eso cuando estaba
+- **[16:33]** de ese momento, pero yo, de de enque sin
+- **[16:36]** con, pero, como esta nada, no te
+- **[16:38]** cheves, no, puede, no, no, estoy en
+- **[16:41]** competente, ¿qué vamos a liaros a, que
+- **[16:45]** ni asmechaba de Nendononon? Yo, yo dice que
+- **[16:48]** son dos cita constos, así ya que me lo
+- **[16:50]** se da cuál, ¿de doscita? Yo, es un.
+- **[16:54]** ¿Décor, que no podemos volver? Y yo, sí
+- **[16:56]** me healkó, yo ando clase de que te hace lo
+- **[16:58]** y yo, yo hago como si fuate. Y ahora me
+- **[17:01]** a lo que buscara a persona es verde y en comería, si un fánculo de mala de redes,
+- **[17:08]** obviamente yo voy a buscar un profesional en teletino de pacientes.
+- **[17:12]** Sí, por lo punto como hacer fibra, perfecto, yo no tengo los equipos de fibra.
+- **[17:18]** Lo que dice en coba un visto, vea, lo que lo se cuesta a fibra,
+- **[17:21]** este fiso, lo que lo piso, lo que lo piso, para ser el colegio y calen fibra,
+- **[17:26]** para que el mal de los switch no se, entonces, eso les invito a usted.
+- **[17:32]** Lo que, es invito a que prácticamente, sean ellos.
+- **[17:38]** Es decir, porque no puedo los dueños de hacer, pero debemos ayudar y aplicemos a normal.
+- **[17:43]** Y el su normal debe arreglar, cuando hay una solución interno,
+- **[17:48]** cuando hay una solución interno,
+- **[17:50]** debemos que buscar una ayuda a alterar, una diva presializada,
+- **[17:54]** para poder identificar el trole en el comienzo. Sí, bien.
+- **[18:00]** Entonces, cueste, esta iniciativa de transmisiones, pues no vamos cuenta que
+- **[18:07]** quiere que lo que usted, porque creen que es importante gobernar
+- **[18:12]** las tecnologías de información en una empresa moderna
+- **[18:17]** y cómo ayuda a COVID en este proceso.
+- **[18:21]** Porque cree que es importante, porque creo que usted es importante gobernar la
+- **[18:25]** tecnología de información en una empresa moderna.
+- **[18:28]** ¿Cuándes somos a la empresa moderna?
+- **[18:31]** ¿Qué creemos, ¿cuál es una empresa moderna?
+- **[18:39]** ¿Qué opinan?
+- **[18:42]** Aquí llamamos a empresa moderna.
+- **[18:47]** Básicamente, una empresa moderna tiene una empresa moderna.
+- **[18:51]** ¿Qué te voy a llegar? Y ahora está grabado.
+- **[18:55]** ¿Qué va a llegar a los sensores?
+- **[18:58]** Yo he dicho un movimiento para la vida puerta.
+- **[19:03]** Y más favor la atención.
+- **[19:05]** ¿Y si tal?
+- **[19:06]** A tu miglas es.
+- **[19:09]** Yo lo que pienso respecto a una empresa moderna es que no soy
+- **[19:12]** innovada en el infraestructur, así no también en proceso de administración.
+- **[19:18]** Fue más de trabajo, más eficiente,
+- **[19:20]** aplicando nuevos métodos y incentivos.
+- **[19:24]** Había una creación respecto,
+- **[19:28]** creo que era el semestre pasado que nos explicaban sobre las empresas
+- **[19:33]** que seguían modelos tradicionales
+- **[19:36]** y modelos actuales que los tradicionales me empleaban más
+- **[19:40]** sevestró y todos con los procesos que establecían plazo
+- **[19:46]** y ya en cambio de los modernos,
+- **[19:48]** esta vez ya ni incentivos, incluso en la infraestructura
+- **[19:53]** lo volvían más agradable para la persona que está trabajando.
+- **[19:57]** Entonces, bueno, innoval es de aparte clave de las empresas modernas.
+- **[20:06]** Perfecto, muchísimas gracias.
+- **[20:09]** Todos componentes en la empresa moderna,
+- **[20:12]** son importantes que muy disposos,
+- **[20:16]** como es la infraestructura, la forma de entender las opciones.
+- **[20:23]** Por ejemplo, en la empresa moderna se cubría considerar
+- **[20:27]** aquella que está innovando,
+- **[20:29]** podría decir, yo ya le ento en línea.
+- **[20:34]** El Salvador que hizo claro por elıyorum de 14,
+- **[20:37]** ya le entendí que.
+- **[20:39]** Pero en proceso le falta un poco un línea de lo que dice.
+- **[20:42]** ¿Pén en línea?
+- **[20:45]** Can senar en línea?
+- **[20:48]** Con las buenas referencia, pero cuando es contra gente de creedo
+- **[20:53]** hay you'll a license.
+- **[20:56]** No ha sido el país, pero se la cobra,
+- **[20:57]** de todas las que creían todo el mínimo.
+- **[21:00]** le digo porque yo también comoaí, ¿no?
+- **[21:04]** Y la gran deficiencia es que no me da una seguridad en el que es por dice,
+- **[21:09]** puede pasar a retirarme.
+- **[21:12]** Yo le digo, es...
+- **[21:15]** Había la posibilidad de que me enguí, por favor, a mi no vici mío,
+- **[21:19]** dicen, no, dis, eso no, eso no,
+- **[21:21]** es un cliente que tiene que responsabilizarse.
+- **[21:23]** Es política, ¿verdad? ¿Qué va a tratar, Lano?
+- **[21:25]** Pero entonces, eso evolución, que me parece muy bien,
+- **[21:28]** porque se dice que vear, yo ve de un microondas
+- **[21:32]** y le pronto hace el proceso ni.
+- **[21:34]** Este es unísimo, sí.
+- **[21:37]** En muy tinto,
+- **[21:39]** voy a estar cuando compras por decir que un productor en una empresa,
+- **[21:43]** ¿vienvo de temi?
+- **[21:46]** ¿De quién comprado en temi?
+- **[21:48]** ¿Sienvo comprado en temi?
+- **[21:50]** Sí, ¿no?
+- **[21:55]** Sí, sí, sí, sí, sí, sí, sí, sí.
+- **[21:56]** Sí, sí, sí, sí, sí, sí, sí.
+- **[21:57]** Ya, correcto.
+- **[21:58]** ¿Tú vas en el líano?
+- **[21:59]** Para un frecleto y cuando puedo piecar a la casa,
+- **[22:01]** no sé, fue alotado, no sé qué límique.
+- **[22:05]** Eso es un proceso, ¿no?
+- **[22:09]** Una tensión modelo, ¿verdad?
+- **[22:10]** Sí, sí, sí, sí, sí, sí, sí, sí,
+- **[22:12]** ¿verganesas?
+- **[22:13]** ¿Por qué?
+- **[22:14]** Son muchos, muchas cosas que para que esa sea de verdad,
+- **[22:19]** desde que va a ir a un empresa,
+- **[22:21]** con el mundo situadas y de vez todas las paredes de globes,
+- **[22:25]** mal pintadas, el que tensa la gente en la metal,
+- **[22:31]** y yo aplaudos, están en piezas,
+- **[22:33]** con el hecho de actir y es a un domino,
+- **[22:34]** si por lo he estado al deame,
+- **[22:37]** siempre, pues, y su domino,
+- **[22:39]** siempre, tan ellos,
+- **[22:42]** imolando, cambiando las feras,
+- **[22:44]** si, ¿no?
+- **[22:45]** ¿Cómo me va a dejar la ambulación?
+- **[22:47]** Cada actir, cada en el caso,
+- **[22:49]** el sistema civil es sí un domino,
+- **[22:51]** pero la en un maque,
+- **[22:54]** el que dice,
+- **[22:55]** éxitos,
+- **[22:56]** hace unos cuatro meses,
+- **[22:58]** yo ya no voy a supermar si,
+- **[23:00]** bueno, yo, en mi, con lo que es un periódico,
+- **[23:02]** yo, panca, contrárselo, supermar si,
+- **[23:04]** eh, teniendo mi vídeo,
+- **[23:06]** uno, veintidol, no le pude a supermar si ya no,
+- **[23:08]** o sea, no le pude, no le pude,
+- **[23:10]** por ya no, no le pude, no le pude.
+- **[23:13]** Y ahora, un tiempo yo fui,
+- **[23:14]** afesan todo mi mundo,
+- **[23:15]** que yo tendo infacto,
+- **[23:17]** que ya tenés más lo volidio,
+- **[23:20]** eh,
+- **[23:21]** no tuve la posibilidad,
+- **[23:22]** solo y llegué,
+- **[23:23]** contiva con braalvo,
+- **[23:24]** y de pronto me llama un botelé con mi salir,
+- **[23:26]** pero mi impacto,
+- **[23:28]** pero que llevo unos cinco,
+- **[23:29]** seis meses,
+- **[23:30]** hace que te remogaba excelente,
+- **[23:34]** de tal manera,
+- **[23:36]** me gusta la atención en mucho y cáncer,
+- **[23:37]** vos aparatos,
+- **[23:38]** que uso para que tuve la contenido,
+- **[23:41]** a veces, no me notí la siga,
+- **[23:43]** que es eso.
+- **[23:45]** Yo veo ahí,
+- **[23:45]** para contar que es algo que busca,
+- **[23:49]** te hagan,
+- **[23:49]** nunca hay que ser lo que no sé,
+- **[23:51]** la gente fanilce,
+- **[23:53]** seguro,
+- **[23:54]** no.
+- **[23:55]** Entonces,
+- **[23:56]** son poledios,
+- **[23:58]** pero son lo que están ahí,
+- **[24:00]** yo le digo que yo le coca,
+- **[24:01]** pata, pata, pata,
+- **[24:02]** pero es que no,
+- **[24:03]** no, no, no, no,
+- **[24:05]** pero,
+- **[24:06]** las normas,
+- **[24:08]** las normas internas de ellos,
+- **[24:10]** perlite en esa flexibilidad,
+- **[24:15]** porque no podemos cerrar,
+- **[24:16]** no,
+- **[24:17]** aquí no hay que ir a tiendas,
+- **[24:18]** solo tengo una persona en una caceta,
+- **[24:20]** y inspirado que le páis,
+- **[24:22]** o a lo mejor,
+- **[24:22]** para integrarte el producto,
+- **[24:25]** pero a la sensibilidad,
+- **[24:29]** sí,
+- **[24:30]** es en el continente,
+- **[24:31]** porque,
+- **[24:33]** si usted va a dormir,
+- **[24:34]** te puedo creer,
+- **[24:35]** no sé en tu piel,
+- **[24:36]** en tu chado,
+- **[24:36]** constituye a un nivel nacional,
+- **[24:38]** que se cuesta,
+- **[24:40]** esta empresa,
+- **[24:41]** es lo que no ha sido.
+- **[24:44]** El día no se encuentra,
+- **[24:44]** que va a ir a ir a ir a ir a ir,
+- **[24:47]** para mí es una divilidad,
+- **[24:49]** pero bueno,
+- **[24:50]** es una característica de ellos,
+- **[24:52]** porque su puestamente,
+- **[24:56]** digamos así,
+- **[24:56]** los administradores son optimismo de luego,
+- **[24:58]** dice a no,
+- **[24:59]** en eso,
+- **[25:00]** no sé si con,
+- **[25:02]** acá viene solo en tu piel,
+- **[25:05]** o removello,
+- **[25:06]** no hay que sobreviver en el sitio de falso,
+- **[25:08]** claro que,
+- **[25:09]** tiene que tener esa política de seguridad,
+- **[25:11]** pero los divietos son,
+- **[25:12]** son buenos,
+- **[25:13]** para poder garantizar,
+- **[25:15]** refalmentar al creer,
+- **[25:17]** nosotros como empresario de sojo,
+- **[25:22]** sí,
+- **[25:22]** y tenemos que hacer.
+- **[25:25]** Servicio,
+- **[25:27]** de servicio al cliente,
+- **[25:29]** con un cerebe,
+- **[25:31]** el servicio a lo administración,
+- **[25:35]** tenemos que tener dos cosas fundamentales en mostró yo,
+- **[25:39]** para a la administración de las organizaciones,
+- **[25:43]** sí,
+- **[25:45]** sea un ácido,
+- **[25:46]** y una de las primeras cosas muy aparte de los valores
+- **[25:48]** de la gente de controlidad de la unidad parte de su age,
+- **[25:52]** primero,
+- **[25:53]** sí,
+- **[25:53]** tiene el sentido de traté de él,
+- **[25:57]** para mi que tiene un consumo de recuerdo de valores,
+- **[25:59]** y ya,
+- **[26:00]** te comiendo un muchente,
+- **[26:01]** haría todo lo riesgo,
+- **[26:03]** pero el sentido de traté de él sea,
+- **[26:05]** sí,
+- **[26:06]** cincució,
+- **[26:08]** todo lo te fiesta que se empreza el suya,
+- **[26:12]** que si me pido con un sentado,
+- **[26:13]** con un millón de dólares,
+- **[26:14]** es su compromiso,
+- **[26:16]** de primera vez,
+- **[26:17]** los valores,
+- **[26:19]** sí,
+- **[26:20]** los de él se sentió de traté de por qué es en resumen,
+- **[26:22]** y la segunda es tener enfatía con cada uno,
+- **[26:26]** con la secretaria,
+- **[26:28]** con la carreira,
+- **[26:29]** con la minestradora,
+- **[26:31]** con ingrenten,
+- **[26:32]** con los entendores,
+- **[26:35]** porque ya avanzamos,
+- **[26:36]** otros son los profesionales en software,
+- **[26:38]** y podemos hacer pilotos,
+- **[26:41]** pilotos son el sentido de manera de una ubicación
+- **[26:44]** en hacer un repalgo y imprimir en conectar,
+- **[26:48]** perfecto,
+- **[26:49]** pero la otra persona no es la en esa descripción,
+- **[26:52]** no es de esa capacidad,
+- **[26:54]** y la persona no es un adulto aquí,
+- **[26:56]** yo creo que,
+- **[26:57]** si ya trabajaron,
+- **[26:59]** se dan cuenta fácilmente,
+- **[27:01]** ah, y se vio,
+- **[27:02]** se escolon,
+- **[27:03]** ah, y yo no sé cómo hacer eso,
+- **[27:04]** que está de pronto,
+- **[27:06]** que tienen que morar a la tecnología,
+- **[27:08]** y para eso está en un software,
+- **[27:10]** se deben conocer la tecnología,
+- **[27:12]** muy adelante,
+- **[27:13]** porque viene a sesión de un año,
+- **[27:15]** la carreira no es de ti,
+- **[27:17]** la carreira que cura y tiene no superlacados,
+- **[27:19]** no es de ti,
+- **[27:19]** perfecto,
+- **[27:21]** pero se merece un petito y se merece un trap,
+- **[27:24]** y se merece que tengo frempatía,
+- **[27:26]** como ella faras cílicas,
+- **[27:27]** los procesos o los repotes de la administradora,
+- **[27:31]** a lo mejor nos haces de los reportes,
+- **[27:33]** pero te guía a los programadores,
+- **[27:35]** para que hagan el reporte en la un formanera,
+- **[27:37]** para curir las necesidades.
+- **[27:40]** Imagínense que si orre de caja,
+- **[27:43]** no tenga cuánto le dio en cheques,
+- **[27:46]** no tenga cuánto le dio en cheques,
+- **[27:47]** cuánto le dio en cheques,
+- **[27:48]** cuánto le dio en el total,
+- **[27:51]** en el objetivo,
+- **[27:53]** que no tenga cuánto le dio en cheques,
+- **[27:55]** no tenga cuánto le dio contra las getas de crédito,
+- **[27:58]** cuánto le dio contra las getas de crédito,
+- **[28:01]** y a lo completo y esto se va en clave,
+- **[28:04]** se inflándono,
+- **[28:06]** pero el reporte dice sí,
+- **[28:09]** de la carreira,
+- **[28:11]** de la carreira le dice,
+- **[28:12]** de una cosa que me dean ni tan ni,
+- **[28:15]** de una vez,
+- **[28:17]** para poner cuánto le dite de cada once,
+- **[28:19]** para que para que encierro de caja ni hario,
+- **[28:25]** se recibió 100 billetes a 10,
+- **[28:27]** perfecto que iba a decir,
+- **[28:28]** pero se dio 1.000 por el objetivo,
+- **[28:30]** recibió 5 billetes a 20,
+- **[28:32]** a que iba a 1.000 y así se hicieron que iba a su misión.
+- **[28:38]** Porque maníense que tiene un montón de dinero,
+- **[28:42]** y pronto van a contar,
+- **[28:43]** y se equivocó una vez y me le acuerdo
+- **[28:45]** con el cierre de cada con el que le metió el sistema efectivo,
+- **[28:49]** no me falta, no le obente,
+- **[28:51]** no lo siento, no le dije, no le dije, no,
+- **[28:52]** no le pasó, no se don,
+- **[28:53]** otra verdad que para él.
+- **[28:57]** Entonces, para eso es importante,
+- **[28:59]** a ese por una sala a fumador,
+- **[29:00]** afuera en la llave,
+- **[29:02]** cuenta de 100 y 50,
+- **[29:03]** y le he optado de ellos,
+- **[29:04]** pero bueno, ya no es eso,
+- **[29:05]** claro.
+- **[29:06]** Vamos por la noche.
+- **[29:10]** El contenido de hoy es Loganza de Teikon,
+- **[29:12]** o el momento de llegar hacia el Teik,
+- **[29:15]** a día de enfoque,
+- **[29:16]** el gobierno hasta el至mento del trabajo,
+- **[29:18]** para el Gobierno y el que del
+- **[29:19]** entendió del participio de un de un
+- **[29:21]** Entonces, le da una idea que puedes tener unos lágrimas opos y la curiosidad de que
+- **[29:27]** no la había positiva el video con porque la verdad fue la vida.
+- **[29:30]** Esta vez, vamos a ver primero un video por co, para explorar SARS, la intención
+- **[29:37]** que es el final, va a ver una bolas incrompiva, una prueba objetiva en el
+- **[29:45]** doctor Play, que la vamos a profundamente, que en una sopa de data, nos vamos a presentar
+- **[29:51]** para ver las palabras claves que venden, tenemos el damage, tenemos el contenido y aquí
+- **[29:59]** tenemos el video, vamos a cambiar el clave de data marketing, voy por el primer recluso
+- **[30:04]** y la verdad que cuesta vez que es el video me avisan, si tienen este sonido, porque esta
+- **[30:09]** parte infe aquí, con dos pantallas, con palquitos y dos sonidos, tantalya, la música que
+- **[30:20]** está en el chave, es escuchado, es escuchado, es escuchado, es escuchado, es escuchado, es
+- **[30:31]** el que exploracias, la anciente.
+- **[30:33]** La opción ha COVID como marco de referencia para el gobierno con de las tecnologías de
+- **[30:36]** información, o la a todos. En el video de hoy exploraremos COVID, un marco de referencia crucial
+- **[30:48]** para el gobierno y la gestión de las tecnologías de información, veremos que es COVID,
+- **[30:54]** lo que es importante y como puede Ayuanizaciones, alinear sus teí con sus objetivos
+- **[31:00]** estratégicos, que es COVID, que significa control objectives for information and related
+- **[31:10]** technologies, es un marco de referencia desarrollado por Isaca, su objetivo principal a acionar
+- **[31:16]** directrices claras para la gestión y el gobierno de las tecnologías de información
+- **[31:21]** en las organizaciones. La versión más reciente, COVID 2019, es una actualización significativa
+- **[31:29]** que aborda los desafíos y cambios tecnológicos contemporáneos, ofreciendo una estructura
+- **[31:35]** integral para alinear las teí con los objetivos estratégicos de la organización.
+- **[31:41]** Analogía explicativa, para entender mejor cómo funciona COVID o se en un auto de alta
+- **[31:48]** tecnología. Así como el manual de la auto proporciona instrucciones detalladas para su operación
+- **[31:55]** y mantenimiento, asegurando un rendimiento optimo y seguro, COVID 2019 ofrece directrices
+- **[32:03]** para gestionar y gobernar las teí, garantizando que todos los componentes funcionen
+- **[32:08]** ficiente y alineada con los objetivos de la organización.
+- **[32:13]** Veamos los uno por uno, proporcionar valor a los stakeholders, satisfacer las necesidades
+- **[32:22]** de las partes interesadas y generar valor a través del uso de la información y la tecnología.
+- **[32:28]** Enfoque o Lístico, asegura que todos los componentes y relaciones dentro del sistema de TI
+- **[32:35]** se han considerado de forma integral.
+- **[32:38]** Sistema de gobierno dinámico debe adaptarse a los cambios en el entorno empresarial y tecnológico.
+- **[32:46]** Se parara el gobierno de la gestión, claramente distingue entre actividades y estructuras de gobierno y de gestión.
+- **[32:54]** Adaptar a las necesidades de la empresa, personaliza el sistema de gobierno según los requisitos específicos de la empresa.
+- **[33:04]** Gobierno integral.
+- **[33:06]** Integrar el gobierno de las TI con el gobierno corporativo general de la organización.
+- **[33:12]** Veamos un ejemplo práctico.
+- **[33:15]** Una organización de servicios financieros llamada Jaguar Financiero decide implementar COVID 2019
+- **[33:21]** para mejorar su gestión de TI y asegurar el cumplimiento normativo.
+- **[33:28]** Evaluación inicial.
+- **[33:30]** Comprende en la alineación actual de la organización con COVID.
+- **[33:34]** Plan de implementación.
+- **[33:36]** Incluye la asignación de roles, formación del personal y definición de métricas clave.
+- **[33:42]** Monitoré o continúa.
+- **[33:45]** Evaluan la efectividad de sus prácticas de gestión de TI y realizan ajustes necesarios.
+- **[33:51]** Conclusión.
+- **[33:53]** COVID 2019 es una herramienta poderosa para cualquier organización que busca alinear sus TI con sus objetivos estratégicos y mejorar su gestión
+- **[34:02]** y control de recursos tecnológicos.
+- **[34:06]** Esperamos que este video haya proporcionado una visión clara de que es COVID y cómo puede beneficiar a su organización.
+- **[34:44]** Ya va a la gobernanza de las organizaciones, pero a ti hay un poquito algo bastante nervioso que fue bien.
+- **[34:53]** Ya nos facilita a nosotros de trabajar bien o la IEM.
+- **[34:59]** De tal manera, la directora que nos va a gobernar es estionar como decir video gestionar y
+- **[35:09]** gobernar las TI, y eso nos ayuda facilitar si lo que podemos hacer.
+- **[35:16]** Todos los desafíos tecnológicos que se vienden, si ya sea que lo vivimos actualmente,
+- **[35:26]** o ya sean corporadas, nos ayudan a convapir con una institución bien esconderizada.
+- **[35:33]** Por ejemplo, el video nos dice en la estructura solida donde yo estoy preparado
+- **[35:42]** que todos computadoras recién y cinco milocientas computadoras de todos milizuarios como
+- **[35:47]** grande TI, prácticamente llega una barrancha de un virus y las ropequí.
+- **[35:58]** Para eso, una de las cosas fundamentales en el decir no quiero que ingrese una planémo
+- **[36:05]** y en las computadoras, porque es una clase de una semana leñidica en ese acuerdo de que
+- **[36:12]** es que puede bloquear la para que no lea las plas y miembros y las computadoras.
+- **[36:17]** Si no le hacen una práctica luego, que no lo dices por hoy, pero si un apartado, un determinado
+- **[36:23]** proceso, no dicen las computadoras en los usuarios, no pueden estar expuestas para que
+- **[36:33]** utiliza la manipulera, que es exige, casi también, por una plaza y usuario, que tiene
+- **[36:39]** equipo de trabajas. Si lo trabaja aquí, la muchora que tiene su plaza, tengo cosas
+- **[36:45]** de nitra abajo, más bien, es para que programas son en el mismo técnico de la gente de
+- **[36:52]** TI, o sea en Rey que de pronto por matéram, puede pronto, se lleva la información y va a
+- **[37:01]** ver copiar sin versiones, al realidad, o a su vez está aprobada para que un servido de archivos
+- **[37:08]** se puede configurar.
+- **[37:15]** Si, si entonces, en esa manera, pues, puede no nosotros considera que puedes aportar sobre ese
+- **[37:26]** dinero, al voluntario, un poco, el voluntario, digo que está en charla, que pueda aportar
+- **[37:43]** sobre el video, para les voy a evaluar mejor favor, aportando algo que haya
+- **[38:10]** captado del video. Otra cosa que no decía el video es que nosotros podemos aplicando
+- **[38:26]** en el COVID, mejoramos la espión de los recursos y encontró de los mismos dentro de
+- **[38:35]** una organización. Porque a la organización es porque se requiere de todos los ciertos
+- **[38:41]** y siempre no decía el video tan hímono de las clases de las gobernadas a gente y debemos
+- **[38:46]** ir siempre al línea con los objetivos de empresariales, o sí, con los objetivos de la agrencia
+- **[38:55]** de TV. Entonces, eso básicamente son estrategias que se manugran para el desarrollo de una
+- **[39:06]** gobernanza de TV. Y una vez que hemos realizado en todo el video, ahora voy a ocupar
+- **[39:15]** que lo llamar ahí, para lanzar o que las me aprecipires. A través de contenido, no me ha despergado
+- **[39:28]** y a la perspectiva. Entonces, vamos a desterra. Entonces, vamos bien, uno de los que
+- **[40:32]** te utilizaron. Si se observa. Sí, sí, sí, se ve. Gracias.
+- **[40:51]** Gobernanza de TV con COVID. Recondrido es definición, como COVID, evolución COVID y
+- **[41:04]** qué utilizan por definición por ayuda por favor de via de la exame con el incorporo del
+- **[41:25]** standar. Sí, doldra que está ahí más. El standar más ampliablemente difudido y utilizado
+- **[41:37]** para la auditoría de TV, COVID, creado por la isaca. Esta es la guía va mucho más allá
+- **[41:44]** de la auditoría y de hecho, es utilizada por muchas organizaciones como una guía de buenas prácticas
+- **[41:50]** de la gestión de los sistemas y las tecnologías de la información.
+- **[41:55]** Entonces, gracias. Se tal malerada, ¿qué quizá acá han terminado? ¿Qué decíamos
+- **[42:04]** feliz saco? ¿Piena quizá acá es como una organización? Esa organización. ¿Qué
+- **[42:18]** creó con? O sea, un raccad de una empresa es el bolido de software, a poner un hombre que
+- **[42:24]** siguió. ¿Qué insulté? Un ejemplo, ¿no? ¿Mulecó un hombre que siguió desasó? ¿De ese
+- **[42:33]** bolido de software? Sí. Y le pudo a las iniciales suya, no de su socios, eso
+- **[42:40]** dice. Pero saca que creo por si, para las tecnologías de información. Sí. Entonces,
+- **[42:48]** tal manera pues, las organizaciones considera a aplicar COVID para tener buenas prácticas
+- **[42:55]** en todo lo fea la coherganza de TI. Según lo que dice terrios de COVID-19 ¿no?
+- **[43:02]** ¿Dónde vamos por el puro COVID? No hay verdad que la lectura se llamo, ¿cuál? ¿Cuál
+- **[43:09]** es para lo que hagas? ¿Me nese en ellos a la que lo aprobó su nese?
+- **[43:23]** Pero, en general, COVID contempla un principio básico, el cual se resumen un cubo. Este
+- **[43:33]** explica que los recursos de TI son manejados por procesos de TI, para lograr metas de TI que
+- **[43:40]** responden a los requerimientos de negocio. De esta forma, además de cumplir los requerimientos
+- **[43:46]** también brindar condiciones de seguridad y calidad de información y saca dos mil y dos sí.
+- **[43:52]** ¿Cómo se observa el cubo está compuesto por el desparte? Los requerimientos de negocio,
+- **[43:59]** los recursos de TI y los procesos de TI. Requedimientos de negocio, efectividad, información
+- **[44:07]** de debate, perchinete para los procesos de negocio, poder posicionando o por tu nami, proporcionada
+- **[44:14]** o por tu nami correcta, consistente y utilizable. Eficiencia, provee de información con
+- **[44:21]** el empleo óptimo de los recursos, de la forma más productiva y económica. Con fielidad, provee
+- **[44:29]** de información apropiada para que la administración toma y las decisiones adecuadas para
+- **[44:36]** manejar la empresa y cumplir con sus responsabilidades, cumplimiento de las dejes regulaciones
+- **[44:44]** y compromisos culturales. Con los cuales está comprometida en presa, confidencia de edad
+- **[44:52]** protección de información contra la divulgación no autorizada. Intecuidad, lo exacto y completo
+- **[44:59]** de la información, así como a su validez de acuerdo con las expectativas de empresa, disponibilidad
+- **[45:08]** o oportunidad, hace exhibirada la información cuando ser requedida por los procesos de negocio
+- **[45:16]** y las salvagualta de los recursos y capacidades a asociadas a la misma.
+- **[45:22]** Así es, a los medios de identidad. Fécula, muchísimas gracias. Las partes de fuego,
+- **[45:28]** la primera y cremido de negocio, por eso hago mucho en un pasismo, en esto de apartados,
+- **[45:35]** siendo siete de definición en que está acabando de observar, que son necesarias para
+- **[45:45]** llegar a lo acuerdo y comprovizos con la organización. Sea usted externo, o sea usted
+- **[45:54]** interno, tenemos que tener este apartado de requedimiento de negocio. Y en eso el invento de negocio
+- **[46:02]** te dice a ver, aquí va a ver disponibilidad de quién, de los clientes, suya, de los trabajadores,
+- **[46:12]** vamos hablando de la información, estamos hablando de las tecnologías, que está normalidad
+- **[46:17]** pues que este proceso, si, teréis conelidad va a permitirme que a lo mejor todos los equipos
+- **[46:26]** tecnológicos tendrabajando 24, 7. Cuando la uneditelidad y conelidad con fidencialidad es que
+- **[46:39]** vamos nosotros a lo tejer la información, cero con las guardas, entre la empresa y la
+- **[46:49]** creció, o mi persona bien preso, y yo como haré en TT, tengo los adjuergos con el preso
+- **[46:57]** nandero, de esta manera estoy asegurando ser intero, porque si plantea un acuerdo, tengo
+- **[47:09]** interpretarlo y hacerlo, ¿vale? cumplir dal de confianza si, a mi gente, al rente de contador,
+- **[47:24]** que todo está sumando bien restando bien, que explicando bien, dividiendo bien, aportando
+- **[47:33]** al bien, imagínense que tenemos sistemita de notas, de notas de calificaciones, hablando de
+- **[47:43]** coffee, habilidad, mi cliente me dice, sabe quién es, tengo un problema y no puedo explicarle,
+- **[47:52]** no puedo hacer bien tender y salpar el familiar, si volvete de calificación en los sacamos
+- **[47:58]** de esta manera, con este triotitio, y yo te quiero sobre el problema, que es la unedidio de
+- **[48:05]** jamá, y si tienes razón, y se está mal, yo le digo, el cheque, el cheque, el cheque, el cheque, es
+- **[48:13]** el dejaleiolo, es más con el pared tan bien, no tengo una cosa, efectivamente esto se hizo
+- **[48:25]** con la socialización más bien, el lanzamiento, un documento, de cómo se le digo tener
+- **[48:31]** de fabricación. Entonces, ahora vamos a rescindar a entender que la forma activa tiene un
+- **[48:36]** porcentaje, el examen cliente porcentaje, el que la inversión es fácil. Simplemente,
+- **[48:44]** si yo pongo el la forma activa, es el 70%, preferente de 5, 5, 5 para fondo, el examen,
+- **[48:58]** sacó 10, pero mismo tiene 12, de fusión. Bueno, y este señor se acercan y ya me
+- **[49:10]** tenía 2 sacas y tu promedio y se aquí le falla, le falla, le falla, le falla, le falla,
+- **[49:14]** lo promedio, pero sí. Pero yo me lo hice por la confianza a los bus entes. En este caso,
+- **[49:23]** las personas que confiden en mí, que me llena la posibilidad de llegar a un promedio entre
+- **[49:29]** 70, 90, 100, para llegar al 100, 100, que el promedio tiene extraño y ese señor tenía su
+- **[49:37]** rallado y ya todo en ese que hago el efecto, es tipo valioso de cada persona. Yo le dije
+- **[49:45]** hace un momento que tengo que mantener en papí y el colección, un miedo con ello, muy
+- **[49:53]** aparte de esa tía, porque por eso todo, la persona que estaba que me dirigió, y se sabe
+- **[50:01]** que yo no fue lo más conocido. No son muchos, pero era uno de otra manera. Y uno le expliqué,
+- **[50:09]** remember, no se le expliqué. no se le pasa. Me parece bien,евой alincendido.
+- **[50:17]** Lo saben que nadieooh. Entonces hay que cambiar nada. What?
+- **[50:39]** ¿Cuál es el tema de la Amazon?
+- **[50:41]** Un Amazon, un Amazon, un un vídeo gratal y tiene razón,
+- **[50:44]** y si no, sé que he bocado el ideal.
+- **[50:47]** ¿Quién era el somo?
+- **[50:49]** Entonces, son cosas que ahora, a mí, por ejemplo,
+- **[50:53]** esta situación, el primer es que llevo antes,
+- **[50:55]** y el problema más grave, ¿no?
+- **[50:57]** Y al delivo, porque no le ponía la formativa 5,
+- **[51:01]** porque sacó 8, el primer y el 70% de sí,
+- **[51:06]** con la ponía del examen que era el 20%,
+- **[51:09]** le ponía el 2, se sacó 10, tiene 2.
+- **[51:12]** ¿Cómo dijo nos sacó a montar 2?
+- **[51:15]** Tiene pudo bajo el examen, 2 a 1, 50 a 1, 10,
+- **[51:20]** que sea la gente, no es por implicarnos.
+- **[51:25]** Sí, por ciertas.
+- **[51:27]** ¿Por qué o menos?
+- **[51:29]** Y ahora la empatía por este señor,
+- **[51:31]** tengo que ver si no me dicen un boletín donde me salga 100%,
+- **[51:35]** se vientra 200%, se vientra 200%, se vientra 600,
+- **[51:38]** se vientra 600, ¿veres?
+- **[51:40]** Para editarles, puedo 1, a sola persona.
+- **[51:43]** ¿Por qué?
+- **[51:44]** Ahora está es 1, ¿no?
+- **[51:46]** Y el periodo tiempo, la profesora,
+- **[51:48]** periodo tiempo, la visorritora y el periodo tiempo,
+- **[51:50]** yo, y el señor también,
+- **[51:52]** su mamá la evitación.
+- **[51:55]** Taba que la persona que vino a la mamá,
+- **[51:57]** y la total dictadulta,
+- **[51:58]** tenía 67 años,
+- **[52:00]** pero estaba pidiendo formado
+- **[52:02]** porque había sido recogiendo piles de gestión
+- **[52:04]** y hablaba clarinferencia y muros medida muy bien.
+- **[52:07]** Para ahora, por este señor 77,
+- **[52:08]** que ya veces vamos duro miedo.
+- **[52:11]** Bien.
+- **[52:13]** La effectividad,
+- **[52:14]** entonces, una de las cosas para crecuzre y treiniendo el negocio.
+- **[52:17]** No recursos de te ir, y los procesos de te ir no recursos que es.
+- **[52:21]** ¿Qué es, lo que tenemos,
+- **[52:23]** si quieres muy covo,
+- **[52:25]** ¿qué es lo que tener en una de recursos?
+- **[52:28]** aplicaciones de información, de infraestructura y de las personas, que impolute
+- **[52:36]** los recursos, el cubo, el cubo, el cubo, tiene tres cosas fundamentales, pero requerimientos
+- **[52:42]** el negocio que nos analizamos una o o, ya está a hacer el topo, los recursos ahora
+- **[52:52]** así, yo tengo aplicaciones para hacer esto, con licencia o sin licencia, a perfecto,
+- **[53:00]** hay recuse económico, el señor creencia, sabe algo del sistema informática, dice que
+- **[53:06]** no va a comprar un framework todo y no va a capacitar, imagínate, todo, un empresa
+- **[53:11]** de México, que hace sobre la medida, tiene un framework propio, que cobra 70 horas
+- **[53:19]** ahora, le trajo a citar 20 horas en el sistema y después camina solo, y te dice año
+- **[53:26]** año para pagar tal cosa, pues, mi superior me está diciendo que tengo un repuso, que
+- **[53:37]** quiere ser como, pero yo como grande me empaco de un quesán es que hace el software, a
+- **[53:44]** nosotros, que invertimos, a computador, luz, a interne, y que una otra licencia
+- **[53:55]** actual, dependiendo, al menos, el mismo software que lo hago en 50 horas puede andar
+- **[54:03]** 100 veces en 50 horas, imagínate que he trabajado, perfecto de este juego, de 70
+- **[54:13]** horas, y ya lo sé, te comproya que el sistema, y este sistema está en instalaciones
+- **[54:21]** de los servidores en el próximo año, señor creendes, asegúrese que no nos con más y que
+- **[54:35]** tiene el control del software, me empresa muy reconocida, y de pronto te dice que el próximo
+- **[54:48]** año te coro un toprato almohado por hacer uso el que, este es capacita para acusar,
+- **[54:55]** que si yo 20 horas, se tenta ahora es 24 o 100, eso vale, pero nos quedará haciendo este capacita
+- **[55:03]** que aprende a utilizar el reinguo, como hablando ahí como que vamos a hablar o qué
+- **[55:09]** entonces, claro, hacemos un análisis de base da con el preas de eso, estamos capacitados
+- **[55:14]** para decir que para un sistema no será un NF, hay cliente, hay producto, hay categorías,
+- **[55:21]** hay usuarios, hay refusumano, separadésimos, sí, número de cosas que estamos nosotros
+- **[55:30]** a la par, pero aquí en el que podemos ver lo que nos utiliza, la aplicación, la información,
+- **[55:42]** si es un negocio de venta de conto masivo, perfecto ya, tenemos toda la información,
+- **[55:48]** o si vende vehículo, tenemos toda la información de los vehículos,
+- **[55:53]** si, mi, que empresa natural no lo dije que por favor,
+- **[55:58]** lo voy a poner aquí, el CRP, mi servidor, mi red, mi FPS, mi protección de datos, mi exceso
+- **[56:05]** y si, pero no tengo eso, o la voy a tener todo en la nube o donde vas a poner tus cosas,
+- **[56:18]** usted consideré que la gente que va a colaborar, para mí tiene mucho que verlo, no por
+- **[56:27]** vamos a colocarnos el sistema hecho, aquí en San Tomino y en empresa que se llama tercero,
+- **[56:32]** viendo un sober muy bueno, solo venden en mil dólares y ya está todo,
+- **[56:40]** se hilado, sober muy bueno, lo venden en mil ciendores y de esta todo,
+- **[56:46]** a un círio, se otros sober se lleme, entonces, necesito gente para probar mar,
+- **[56:53]** más bien para que necesito eso,
+- **[56:57]** me necesito gente para las regentes de la empresa, ahí sí, o ligadamente de ellos,
+- **[57:03]** si se le cayente y te gualmente todas las empresas necesitan un tipo de comunicación en
+- **[57:08]** el intero, aunque no tengamos la vacía, aunque no tengamos los servidores 4, 5, 3, 2 servidores,
+- **[57:17]** pero si necesito, hay que manejar el reinterno,
+- **[57:21]** si no soy yo, se vea una persona que te capacitara, hoy unino meca a pasito para eso,
+- **[57:28]** porque el reinterno debe estar impacta, ya sea en Álámrica o Álámrica, ya sea conectada de 800, 2.3
+- **[57:35]** 11, que es en Álámrica, sí, por 800, 2.812, 133,
+- **[57:45]** 182.3 112, 122, 100, 133,
+- **[58:00]** la gente que me compan, y para llamado que a parte del puro son los procesos, ¿qué es lo que vamos a hacer?
+- **[58:08]** Ah, es una empresa que vende piñas, y le voy a poner que el señor nombre de la empresa
+- **[58:18]** distribuidorahvijalta.com, ¿tú vas a reconocer la empresa familiar?
+- **[58:29]** El dominio es fundamental los procesos, uno de las cosas principales en la empresa,
+- **[58:35]** tiene que tener su dominio, jóvenes es algo básico fundamental, si usted tiene una empresa,
+- **[58:44]** y no hay un dominio, no estamos contribuyendo que esta empresa sirve en el mundo como el
+- **[58:54]** nombre, por eso, cuando tú entras a te la Amazonas, te la Amazonas un poco, me cualisa un
+- **[59:02]** profundo, entran a la página web, licencia, licencia, un profundo, identificar en que es,
+- **[59:10]** identificación, te falta el proceso, y dentro de ese dominio, pues ahora sí sería ni,
+- **[59:18]** todos los procesos, el que la vez que que va a ser, va a tener zapatos, va a tener vehículos,
+- **[59:23]** va a tener la voz, a ser que tiene que ser supermercado, sí, y cada una de estas cosas tiene
+- **[59:28]** sus actividades, ese es como de COVID, pero una de las que tienen que el COVID evolución,
+- **[59:41]** hay una pregunta hasta ahí, en verdad, alguna pregunta hasta ahí, vamos a ver, la vida va aca,
+- **[59:59]** sin genera, no olvides, el dominio y analicen esa aplicación que los procesos sugerentes que no lo
+- **[60:10]** va, todo esto puede ser, no lo va a hacer, no sé, porque no lo penden a lo parlaba aquí,
+- **[60:15]** luego va a estar con el negocio, el almador...
+- **[60:20]** ¡Paidí! ¡Enuelan manera, 100!
+- **[60:26]** El celo dice el muy bien, se lo que enti, yo tengo sentido de
+- **[60:29]** remember están en en la aplicación que quiere comprar, yo no voy a bloquear y hacer
+- **[60:34]** todas las tantas platformodemos que mantenemos de dos veces ya pronto en muy
+- **[60:42]** aprecio, en marcha, dosamente que lo que me cree si perfecto vamos a dar
+- **[60:47]** un muy mal rápido para poder vender los productos, mi cuerpo me ha hecho
+- **[60:51]** ahora las tuvias se va a sacar en aire, todo así no hay que ser, pues voy a
+- **[60:55]** vender los recursos, tuvias de evolución, sí, 1, 2, 4, 5 y estamos hablando
+- **[61:06]** de vida y lo que me dicen no hay de evolución, y básicamente fue el vino de
+- **[61:16]** 596, voy a se preve con esto, vino version 2 con COVID-19 en el
+- **[61:25]** 18 y COVID-19 cuando 1.000 de administración, seguidamente vino COVID-4 que
+- **[61:32]** se le doce 597 ya viene para la coberganza, aquí recién empieza a ver, a
+- **[61:37]** interesante COVID-19, la coberganza para poder seguir beneficios y cober avanzar,
+- **[61:42]** si veniendo las versiones, vino COVID-19 en que pasaría con una
+- **[61:49]** adición más fundamental para cobergar COVID-19, que estas manera pues en
+- **[62:06]** 96, son los encargados de auditoría en el 98 COVID-19, si creaba solamente
+- **[62:11]** de control, COVID-3 solamente de investión en el 2005 que vino COVID-4 hasta 2007 y
+- **[62:19]** aquí no goberma, aquí recién COVID-4 en una norma que podía utilizarse en
+- **[62:29]** las empresas para dirigir controlar y no que podía ir la integración de todo
+- **[62:35]** COVID-5, no hizo prácticamente en el mundo, hasta la evolución del COVID-19
+- **[62:42]** que ya hace todo lo que goberganza controlin unitoreo y incorpora lo que es la
+- **[62:51]** integración de COVID-4. Vamos, tiene utilizar COVID-19, es empleado en todo el
+- **[63:01]** mundo porque quienes tiene que responsabilidad primaria los procesos de
+- **[63:07]** COVID-19 y la genología, aquellos de quien deten de la tecnología y transformación
+- **[63:13]** confiable y los que proveen calidad, confiabilidad y control de COVID-4, el control,
+- **[63:21]** lo alfíritos que nosotros hará con una vida, aunque tener control, que control como es
+- **[63:29]** manipular, exigir, además de una parte de las manos, porque siempre tienen el
+- **[63:37]** humano o unito, le pueden controlar, no le podrá existir, salgo el caso de esa
+- **[63:47]** manera, pero la confianza que nos piva van a tener chicos o a nuestros manos,
+- **[63:55]** si heganmente, de nuevo, a principio, si yo me invano el confío que me tenga una
+- **[64:03]** computadora, o en el que tenga migo a la vez, él va a cuidar aquel mundo, para tenés
+- **[64:14]** ese confío de triténs, y yo vi que tengo que tener controlar, que te hice un
+- **[64:19]** motivo, al menos la casa de mi amigo, o menos la casa, o menos se acostumbró y lo
+- **[64:25]** se iba así, y entonces cuando ustedes sean parelos que no son aún,
+- **[64:31]** podemos controlar en casa, sobre todo ahora en principio, para eso no me no le
+- **[64:37]** negará, para estar recigo en la idea de publicarse y que me estamos
+- **[64:40]** ampliando de 18 o 20 y si me lo hay, pongamos lo hacer algo, por qué relaciono
+- **[64:48]** aquí, porque nosotros acá a los cachanos, a la tecnología, la podemos
+- **[64:56]** controlar, pero como un ser humano, siempre cuando es la persona, es que él
+- **[65:00]** de esta gente, tenga principios y transmitamos el sentido de pretenencia, como que
+- **[65:09]** esta empresa es suya, para la cosa que me pagan que diga, por eso no que hace
+- **[65:16]** gracias, hasta que te sale algo mejor, tiene que tener ese sentido de
+- **[65:21]** pretenencia, porque lo cumplió si el empleado de colaborador no hace las cosas bien
+- **[65:29]** la empresa no le caer, si el empleado colaborador le mandas a formar
+- **[65:35]** a una computadora, con le mandas a ver un respaldo de la base rato, va a
+- **[65:40]** poner una prosa, y no tiene confianza, ni bien sacar la base rato, el discurduro
+- **[65:48]** porque se da no el servidor, pero en vez de tomar vida sobre su nombre, si hay técnico
+- **[65:55]** como lo mandé y así que no hay mucha gente, no sé qué le pasa, no, no es la
+- **[66:00]** cosa, podemos, débole confianza esta persona y no tí de mola, no tígola más que
+- **[66:06]** se ha dado, bueno, un crechón de mano, no precisamente económicamente esperamos que
+- **[66:13]** no vei, sin que no te le siten, es mucho recordo que cuando estamos en
+- **[66:20]** carreros, todos vamos a tener una desnotificación puede que el señor
+- **[66:26]** vaca tiene su trabajo y de pronto tuvo una mala noticia, y no es eso le
+- **[66:31]** incomoda, pues hay que salvagar, sí, porque eso también es ser responsable, si
+- **[66:39]** yo estoy aquí en mi trabajo, estoy pensando en mi hijo, mi esposa, mi mamá, mis amigos,
+- **[66:47]** ahora mismo es una responsabilidad que tengo que mis mis mis mis, entonces para que
+- **[66:57]** yo soy bueno que en las empresas hay personas que dean entender lo que usted, en
+- **[67:10]** nosotros lo es gente, lo que no es lo que yo soy, lo de eso porque tengo, para que
+- **[67:16]** no se gente que detendro esa secretaria, esa contadora, ese niente, para entender
+- **[67:23]** de quién, de la parte de tenido, y alguna pregunta está ahí, si tiene él, no
+- **[67:33]** entendí la hora, sí, no he pasado con si él, bueno, si él te inmediate alguna
+- **[67:38]** pregunta está ahí, ya sé porque me mano, lo que pasa es que ni si él acuad a
+- **[67:50]** eso no a mi gente se grababa la serie en el 16 milíes, el 16 milíes la vez, pues subi un
+- **[67:55]** many days en un conmucho, no hay pregunta bien, paguen todos con la pide de
+- **[68:00]** en clas, ya, que no dice la pide en clas, en ficciones casivas, una empresa de servicio
+- **[68:10]** digitales, está enfrentando problemas por falta de alimneción en que sus procesos
+- **[68:17]** tenimos los ricos y sus objetivos está que se que están disparados.
+- **[68:23]** El equipo directivo decide implementar prácticas de gobernanza de Teí usando pueden.
+- **[68:33]** A identificar los elementos de gobernanza de Teí que permita a flickarse.
+- **[68:42]** ¿Cuál es nano?
+- **[68:44]** Y derasbo, esto es cuidado, organiza a priori, procesos y cumpliendo.
+- **[68:51]** Si, en este caso, y tal vez, determinar dos áreas del copque clave para el gobierno de Teíí
+- **[69:00]** ni este caso, estirde riesgos a un asímeno que atenica y continiendo regularmente.
+- **[69:07]** Su trempos en fundamentales, vamos a usar COVID para alimnear esto, y se va a aplicar
+- **[69:16]** los cinco principios COVID en el caso simulado.
+- **[69:20]** ¿Cuáles son?
+- **[69:22]** ¿Sabes que pasé la necesidad en la pack de interesados?
+- **[69:27]** ¿Cuál es la empresa de estremo a estremo?
+- **[69:31]** Aplicar un marco integrado, a medizar con el coquet oístico, y secarar el gobierno de la gestión.
+- **[69:39]** Entonces, ¿de todo manera?
+- **[69:42]** Fíjlo que necesito que ya gusté, soluciones de problemas,
+- **[69:47]** con la implementación de COVID, y aquí está, en verdad, A, B, y C, podrán
+- **[69:59]** hay ver qué no quedan con marcos, eso es, ¿no necesito que no haga a parbarlo en
+- **[70:09]** mucho, ¿no?
+- **[70:10]** Solo tendré algunos inquietos, lo voy a toquear, y le voy a madar con lo chavo, para
+- **[70:20]** afirir que puedan decir, entonces, no estoy considerado, consideré que la institución,
+- **[70:43]** la empresa va a partir de un cinto que es, vamos a circular, redecía tres costos dos
+- **[70:51]** costos fundamentales, que debemos aplicar nosotros para tu reganza de TV.
+- **[70:57]** La primera, que es una port en base de la experiencia, es el sentido de pertenencia,
+- **[71:02]** que no te las fueran mío, le castan entro con mi, o las áreas con mi, o las control
+- **[71:10]** con mi, ese bidón fue a mío, pero la otra cosa es en fácil, recuerda que hay parte interesada,
+- **[71:21]** hoy nos habla de la empatía con clientes, con mis imperiores, con mis colaboradores en
+- **[71:33]** los marvedores, con que los que voy a decir, ah, no pueden hacer esto, que ruto,
+- **[71:38]** ¿veres?
+- **[71:42]** Tiene una norma, y la norma, cuando las seguimos, las juntadas, entonces, en la clase de
+- **[71:48]** anteriores, la curiosidad es que la norma de COVID, por isontales, verficales, los
+- **[71:57]** procesos, las actividades y las llenabos, ganenamente intero, con la vocación de todos, y ahora
+- **[72:06]** esta vez, puede pasarte en la misma ansiedecía, pero en esta ocasión te pido de manera
+- **[72:14]** especial, que identifique los elementos de la tecnología de información. ¿Cuáles eran los
+- **[72:22]** más importantes? ¿Afueles que el problema es que muestan alineados los procesos tecnológicos?
+- **[72:31]** Vamos a suponer, ah, ya tiene un sistema de procuración, y tengo los promores haciendo
+- **[72:37]** y se tenga la procuración, ah, o como hoy les va a comprar, como se fue colocado, y me dice,
+- **[72:44]** ¿y un poco qué más se los cuentas? Ah, y si que tenemos dos sistemas, no es que
+- **[72:53]** este mar, y yo entrando a su motivo para tener los sistemas, lo mejor están migrando,
+- **[73:00]** les ha con la procuración de 37 oreo, otra de $5, bueno, puede que está en mirando,
+- **[73:06]** digo, o a su vez, a veces, son estrategias de las empresas que bueno, para que no se les
+- **[73:11]** impre mucho las ventas, esta es cosa, es cosa, es cosa, es lo ejemplo, y para que
+- **[73:17]** la ludo con concomprungiva, la otra con que la procuración no hay para que tenga eso, pero
+- **[73:22]** si hay empresas, tiene un oiso corte y hacen eso, entonces, aquí la alineación entre los procesos
+- **[73:30]** tecnológicos, y los objetivos estratégicos no están de acuerdo. Entonces, ¿qué hacen
+- **[73:39]** esta empresa? No vende producto masivo, ¿qué hacen servicios digitales? Le ayudas
+- **[73:46]** por favor, cuál es un nombre de servicios digital, un voluntario, un nombre de servicios
+- **[73:53]** digital, quién ayuda? Vamos jóvenes, un nombre de servicios digital, y a
+- **[74:04]** persona, un nombre de servicios digital, cuál sería, tiene el somaldicio, no, si
+- **[74:20]** provee irlo en el sistema, si es un sistema, pero no, pero no, pero no, pero no, porque no,
+- **[74:27]** pero perfecto, gracias, por aquí nos sirve dos box, es un almacenamiento de la
+- **[74:33]** perfecto. Los box nos permitan más
+- **[74:38]** cenar información en el ano de con
+- **[74:40]** una capacidad de la cuita de
+- **[74:41]** hasta cuánto llegas 15, si no me
+- **[74:44]** equivoco. Simplemente en un
+- **[74:48]** servicio digital. Ahora nos va
+- **[74:50]** a la empresa en la empresa que
+- **[74:52]** está. Este caso va a ser que
+- **[74:55]** te de encontrarlo. Su arrienda
+- **[74:59]** sus tientes con tener. Este
+- **[75:01]** espacio. Puede ser. Otro
+- **[75:06]** servicio digital sin orbata.
+- **[75:10]** Teams. Perdón. El
+- **[75:14]** Teams. No, la institución
+- **[75:18]** va aquí. El otro servicio
+- **[75:22]** el de la cuar. Por ejemplo,
+- **[75:24]** ahí se explica un boar perfecto.
+- **[75:26]** Es un servicio digital. Bueno,
+- **[75:28]** los son educativos. Por
+- **[75:29]** reto. Señó. No. Diego
+- **[75:33]** Alejandro. Puedes ser el
+- **[75:37]** Spotify. ¿Cuál es Spotify?
+- **[75:41]** Perfecto. Spotify. Sí.
+- **[75:44]** Quiero la griego. Un
+- **[75:46]** servicio digital. Por ejemplo,
+- **[75:48]** ¿codían ser las redes
+- **[75:49]** sociales? Que dicen ustedes?
+- **[75:53]** Habemos de instra. Que dice
+- **[75:55]** señor Juan Pablo conales. Un
+- **[76:01]** servicio de facturación
+- **[76:02]** electrónica o de firma
+- **[76:04]** electrónica. Ya, correcto.
+- **[76:08]** Un el resocial, por ejemplo,
+- **[76:09]** instra. Es un servicio
+- **[76:11]** digital. Por qué?
+- **[76:13]** Por qué en realidad? Cuando
+- **[76:16]** usted quiere promocionar un
+- **[76:18]** producto. Esto es cancela,
+- **[76:22]** malo. Y usted es que
+- **[76:26]** esta empresa que te lo poniéndon
+- **[76:28]** de servicios digitales puede
+- **[76:32]** prestar servicios de
+- **[76:34]** impistar a prestar servicios
+- **[76:36]** de enfermo, que está
+- **[76:38]** servicio antico, prestar
+- **[76:40]** servicios de respaldo de
+- **[76:41]** base datos, prestar servicios de
+- **[76:45]** ejecutación electrónica,
+- **[76:49]** prestar servicios de
+- **[76:50]** fotografía digitales.
+- **[76:53]** Empresa, así es, son
+- **[76:55]** servicios de equipónio que
+- **[76:56]** hacen un presa. Entonces,
+- **[76:59]** lo que está enfrentando
+- **[77:00]** los empresas que lo mejor
+- **[77:01]** no está enfocada en qué lo que
+- **[77:02]** hace, y de tantas cosas que
+- **[77:04]** hablamos en el momento.
+- **[77:06]** Bueno, mejor.
+- **[77:08]** La empresa, como un servicio
+- **[77:10]** digital, crea página web y
+- **[77:16]** contratar a los domínios.
+- **[77:19]** Menaces ha contratado un domínio
+- **[77:22]** para algún trabajo de un
+- **[77:23]** proyecto integrador o en una
+- **[77:25]** empresa.
+- **[77:27]** No, ya no, ya no he contratado
+- **[77:29]** ningún efecto.
+- **[77:31]** Señor, David, al exander,
+- **[77:35]** ha contratado un domínio,
+- **[77:36]** usted y el trayeco que tiene
+- **[77:37]** hasta ahora.
+- **[77:42]** Web.
+- **[77:43]** Sí, sí, con catau.
+- **[77:46]** Sí, o no.
+- **[77:47]** Para publicación de Web, sí.
+- **[77:49]** Sí, correcto.
+- **[77:50]** Serpo.
+- **[77:52]** Muy bien.
+- **[77:53]** ¿Cuál es una empresa que nos
+- **[77:54]** pretan?
+- **[77:56]** Estos servicios de domínio?
+- **[78:08]** ¿Cuál es una empresa que se
+- **[78:09]** presta en cualquier
+- **[78:10]** servicio de domínio?
+- **[78:14]** Lo far es
+- **[78:17]** benen, es
+- **[78:18]** digital.
+- **[78:20]** Nein chip, no se
+- **[78:22]** cómoder.
+- **[78:23]** El costo infertamin.
+- **[78:26]** Perfecto.
+- **[78:27]** Chip.
+- **[78:29]** Un sol que os
+- **[78:31]** creas a una clase anterior.
+- **[78:33]** Y hablamos de pudo en la
+- **[78:34]** de acositiva, en el regreso
+- **[78:36]** nuevamente acá en un
+- **[78:36]** catito antes de tener
+- **[78:38]** aprendido tiempo.
+- **[78:42]** De decir que en un
+- **[78:43]** bueno, la cosa importante
+- **[78:45]** de cobe, el
+- **[78:46]** tres apartados de un
+- **[78:47]** tán aquí, es el domín.
+- **[78:50]** La identificación del
+- **[78:51]** empresa.
+- **[78:52]** Vamos a seconer.
+- **[78:54]** No te vamos a seconer.
+- **[78:55]** No existe.
+- **[78:57]** Si tengo no miedo cativa,
+- **[78:59]** que se llama
+- **[79:00]** vino a
+- **[79:02]** así se retomusica.
+- **[79:03]** No.
+- **[79:05]** Si tengo no de
+- **[79:06]** educativa,
+- **[79:06]** recién a un diárez,
+- **[79:08]** ese se el domín.
+- **[79:11]** Y es contratar a
+- **[79:12]** dónde?
+- **[79:12]** No, no sé.
+- **[79:14]** Pero las empresas
+- **[79:15]** que venden domínios
+- **[79:18]** como hecha, que
+- **[79:19]** algún postí
+- **[79:20]** podr.
+- **[79:21]** Equajostí.
+- **[79:24]** Y te puedes
+- **[79:25]** respirar.
+- **[79:27]** Sí.
+- **[79:29]** Vamos a seconer
+- **[79:30]** que tiene todo momento.
+- **[79:32]** Se va a comprar un domínio
+- **[79:33]** para identificar
+- **[79:34]** si empresas de desarrollo de
+- **[79:36]** software,
+- **[79:36]** o para identificar la empresa
+- **[79:39]** de servicio digitales.
+- **[79:41]** Y para esto, pues,
+- **[79:42]** ustedes acceden
+- **[79:46]** de secretos que aquí
+- **[79:46]** usted,
+- **[79:47]** los dice domínios en
+- **[79:48]** que la página más base
+- **[79:49]** que puede ver,
+- **[79:51]** y empresas de servicio
+- **[79:52]** digitales
+- **[79:55]** para crear un domínio
+- **[79:58]** puede ser
+- **[79:59]** como ustedes también lo
+- **[80:00]** aquí.
+- **[80:01]** Pero voy a buscar el
+- **[80:02]** nombre del domínio
+- **[80:03]** contacto para la empresa de
+- **[80:04]** servicios digitales.
+- **[80:05]** Voy a poner
+- **[80:06]** servicios
+- **[80:09]** digitales.
+- **[80:10]** Veamos si existen
+- **[80:11]** si está el domínio.
+- **[80:16]** No está el domínio.
+- **[80:18]** Toda esta ocupada.
+- **[80:20]** Y a, pero si le
+- **[80:21]** cómo el punto
+- **[80:22]** de ser
+- **[80:24]** aquí está
+- **[80:28]** paga,
+- **[80:28]** querido.
+- **[80:32]** Listo.
+- **[80:34]** La tenemos?
+- **[80:36]** Pero me vale
+- **[80:37]** 30 y 4
+- **[80:38]** en el ojo.
+- **[80:38]** No hay ningún espacio
+- **[80:40]** solo el nombre
+- **[80:41]** en cómo sacar
+- **[80:42]** su número de celos.
+- **[80:44]** Nada más.
+- **[80:45]** Y esto,
+- **[80:45]** pagagualmente
+- **[80:46]** y nadie se lo va a
+- **[80:48]** quitar.
+- **[80:48]** Estamos de acuerdo.
+- **[80:50]** ¿Pesen el domínio?
+- **[80:52]** ¿Usted coge
+- **[80:53]** se logre,
+- **[80:54]** se refiesta,
+- **[80:55]** se la tienda,
+- **[80:55]** se la compra,
+- **[80:56]** se pago
+- **[80:57]** y listo?
+- **[80:59]** Tiene la credenciales
+- **[81:01]** esto no tiene
+- **[81:03]** más.
+- **[81:04]** A esto
+- **[81:06]** tenemos que
+- **[81:06]** continuar
+- **[81:07]** con el proceso
+- **[81:11]** de COVID.
+- **[81:13]** Como afectando también
+- **[81:15]** de
+- **[81:16]** contratarme un espacio
+- **[81:18]** para todos los procesos
+- **[81:19]** para crear las actividades.
+- **[81:21]** Y ahí,
+- **[81:21]** es donde nosotros
+- **[81:25]** vamos
+- **[81:26]** justamente
+- **[81:28]** a determinar
+- **[81:30]** cuál es el costa y más
+- **[81:31]** al igual.
+- **[81:31]** Con proesto
+- **[81:32]** me cuesta 30 y 4.
+- **[81:35]** Con si compra un
+- **[81:35]** punto
+- **[81:36]** en el costa 20
+- **[81:37]** es más barato.
+- **[81:39]** Si,
+- **[81:39]** porque está disponible
+- **[81:41]** con la pizza,
+- **[81:41]** si le le ponemos
+- **[81:42]** con
+- **[81:49]** ya.
+- **[81:50]** Vente.
+- **[81:52]** Y hoy por el costa,
+- **[81:54]** ¿qué hablamos en el COVID?
+- **[81:56]** Vamos a determinar
+- **[81:57]** las herramientas
+- **[81:58]** para aplicaciones
+- **[81:59]** con la teva teva gan.
+- **[82:01]** Si.
+- **[82:03]** Entonces,
+- **[82:03]** en la partado
+- **[82:04]** primero,
+- **[82:05]** los requerimientos
+- **[82:06]** del de uno
+- **[82:06]** se que ya lo analizaron
+- **[82:07]** un agon.
+- **[82:08]** Estoy un poco en la parte
+- **[82:10]** fráctica.
+- **[82:12]** Y en esta partada,
+- **[82:15]** me digo,
+- **[82:17]** como yo soy un jugador
+- **[82:19]** en PHP
+- **[82:20]** este que yo les decía.
+- **[82:23]** O no, no, no, no, no.
+- **[82:24]** Yo soy
+- **[82:25]** expecte,
+- **[82:26]** tengo una certificación
+- **[82:27]** en WordPress.
+- **[82:28]** Perfecto.
+- **[82:28]** Musco.
+- **[82:29]** Este que me dice.
+- **[82:32]** O no,
+- **[82:32]** yo quiero en Google
+- **[82:33]** Google Space.
+- **[82:34]** Entonces,
+- **[82:35]** te analizan
+- **[82:38]** las cuestiones
+- **[82:39]** que ustedes
+- **[82:39]** se citan,
+- **[82:40]** pero yo en que
+- **[82:40]** caso voy a tener
+- **[82:42]** siempre un horror.
+- **[82:44]** Aquí,
+- **[82:44]** tu malmo en la�,
+- **[82:45]** tu malmo en gongula,
+- **[82:47]** tu malmo en
+- **[82:48]** en O. F. T,
+- **[82:49]** H. P.
+- **[82:50]** En Python.
+- **[82:52]** Y aquí me sale
+- **[82:53]** en las opciones.
+- **[82:54]** Ahora sí,
+- **[82:55]** compré el nombre
+- **[82:56]** que emaleó
+- **[82:56]** de $1.00, no le he encontrado solamente el Estado indicado, si aquí te cua, y te he
+- **[83:08]** votado y no su americano, su represión, y esto tenemos que analizar, ahora sí.
+- **[83:17]** Yo voy a hacergo adelante el app, la Pligma Fantargon, le mandó el profesor, si que nosotros
+- **[83:25]** debemos respetar este cubo que no presenta a favor, y en los procesos de tecnologías
+- **[83:35]** en información nos dice que nosotros en la empresa, son los 50 de correo, son los
+- **[83:44]** incompliar, lo defende lo que quiero, viene, capacidad, 2.000 megabytes, límite de
+- **[83:55]** archivos 70.000, y no que pienso hacer, y lo que voy a hacer, tengo que pensar en eso, listo,
+- **[84:12]** 40.000 por hora, eso está bueno, una sola base de edad, una sólica, y entre vez
+- **[84:22]** tenemos, sí, no lo he acabado, perfecto, cuánto vale, 75.000, cuántas cuentas FTP para
+- **[84:31]** transferir archivo una a su domínio limitado, perfecto, muy bien, me voy al otro, el
+- **[84:41]** plan Silvia, es que van el siglo XXI, esta capacidad, 4.000 megabytes, límite de archivos
+- **[84:50]** 70.000, no haría mucho, por aquí, a más sectas, 2.000, voy a recuento que han surido, esto
+- **[85:00]** como valía, están guardar a curar, es, han surido trevientamente, lo que están al doble,
+- **[85:08]** porque no están a este precio, son domínios y limitados, yo soy un domínio es como decirle,
+- **[85:18]** por ejemplo, o sea, abajo mismo no, por ejemplo, tengo un domínio de un sistema y tal, es
+- **[85:26]** ya les pulo, listo, cuando yo le pongo, es un domínio, lo trabajo, comendimos curlo, le pongo
+- **[85:37]** así, o, le voy a calar, simplemente pasimos en eso, ya la humanaria es de la, ya la,
+- **[86:07]** sigue siendo escuro, pero aquí hay un sueño, ¿no?
+- **[86:11]** ya, ya que es un goito, simplemente aca la incetinencia, vamos, bueno, continuemos, vamos
+- **[86:19]** de acá sin guiéndolo, entonces, en su empresa, lo primero, entienda algo con favor,
+- **[86:25]** domínio es el nombre y el costin, el costin, costin es a los pedaje, netas es una
+- **[86:36]** cabecita, y el costin es el espacio cuantené, ya, el costin tiene tres dormitorios, dos salas,
+- **[86:50]** comedores, cada vez para buscarlo, tengo una casa gran disino, imagínense que el costin
+- **[86:55]** prácticamente que les pasa, el plan plus ya tiene para 5 vasededacos, un domínio adicional para
+- **[87:08]** registrarlo, capacidad sin, el plan élite, igual, tiene capacidad ya más archivos,
+- **[87:18]** entonces, me voy a tener mi me gusta, los últimos tres años, me he hecho cliente de,
+- **[87:23]** yo, gracias, yo no siento a mí ni a acá, luego cambiar, porque verás, ¿con qué no
+- **[87:29]** ver un costin? tengo ahí como el sea al capo, en día, eso ya no, bueno, bueno, me salí creo,
+- **[87:40]** no, bueno, pero que eso sí, la única en la entrada de la empresa, para más he tenido
+- **[87:50]** contacto el proteléfono cartánico, todo lo colcorrego, este es un boltingo, es que estoy
+- **[88:01]** haciendo publicidad ni nada, también convita lo bonito, voy a entrar una de las
+- **[88:07]** cuentitas que tengo rodeada en esta máquina, ojalá no se vea la clave, que se vea que
+- **[88:12]** esto para cambiarlo, no vamos a saber, él no es gran ventaja a mí, a ti os sigo los
+- **[88:21]** abichivos que yo quiero, sabe cuánto me ha valido a mí, me salíció, no sigra con vez
+- **[88:28]** de aquí, para su mejor, suatro meses, sobre el costin, el costin no me ha redorido, se
+- **[88:34]** le es fácil, voy a ver las características, mira, aquí está, es fácil en disco que
+- **[88:45]** éterís, eso lo he cojado a mí, a 97, en el script, ya lo voy a mostrar el otro que
+- **[88:52]** debemos poco a más, tiene como 15 gigas, tráfico, mira, 2.000 entrevistas o solo 1,
+- **[89:02]** porque en el 1, es un 2.000 y que la cadena está y tiene 3 basedas, y también son
+- **[89:11]** limitadas, el que le diría la cuenta de la policía en junio, en junio 2016, lo redoró, ya, no
+- **[89:24]** trabajas con correnta gente que lo vamos a colocar, donde dice que lo vean los tresios, aquí
+- **[89:36]** cogean en el tío en la cuenta, pero en cual puede que los tresios, que esto vea de
+- **[89:39]** dominio, aquí solamente hay 1, el dominio lo compré en otro lado, y lo tengo aquí,
+- **[89:45]** a que esta empresa, aquí lo he visto el nuevo dominio, aquí se va a quitar el dominio, se
+- **[89:53]** compreva, en caso que lo redoró un dominio nuevo, como el digital, el servito posible,
+- **[90:01]** el servito, la voy a ver si que está ese, que si ya estoy en el panel, cada vez que
+- **[90:22]** usted tenga un post y tiene que tener acceso a los paneles, ya ahora tengo un panel de,
+- **[90:29]** ya tengo que ir a la clara en el teléfono, que de cogeos, que ir y prenden, que
+- **[90:45]** tengo la balo de esto, que voy a metrila la fagina, pero también se viene
+- **[91:19]** trabajo por país y si la pasa a priori, chicos, no recorga el balo en el servito, y
+- **[91:26]** lo dicen, ya, no hay otro, no hay otro, no hay una clara que no la tengo la
+- **[91:35]** vacina, es tropicio 3-2, se vünga con losos, entonces aquí tenemos, ahora
+- **[91:57]** vamos a ver por ejemplo la vacía de la coco, la vacía de la vacía de la vacía de la vacía de
+- **[92:11]** tres que dice que están. Me voy a, ahora creo que para los usuarios es poder
+- **[92:21]** chius. Ahí están. ¿Qué te es un gobierno? ¿Qué está creado si básico? Pero
+- **[92:37]** él tiene sustentra a adaptar con nuestra quince maquina. Uren es muy punto de
+- **[92:43]** ser. Es la memoria. Ponga el corpo de la legislatarda. Tiene que cargarlo y
+- **[92:49]** lo que no hay, me confirma. ¿Qué es un juego, ¿no? Sí, le abrió. Todavía estoy vindo de
+- **[93:28]** esa ingenio. No le digo. Sí, sí, obrió. Sí, sí, obrió. Sí, no es memoria, no es
+- **[93:35]** cierto. Y a quién entra a lo otro, a lo otro, a lo otro, a lo otro, al viso de
+- **[93:38]** cocos, y fortiguando la clola de aquí, un ma promenzo. Te figureé a lo que
+- **[93:44]** para cosa en lo mío, sí, a tengo una computadora, uneta, uneta, uneta, uneta, un
+- **[93:51]** teneta, uneta, uneta le que es una computadora. Sí, sí, sí, ¿e qué?
+- **[93:58]** Y el problema, el problema, que no sé qué es lo que es lo que es,
+- **[94:03]** que es lo que es lo que le abrió, le abrió, laEvery, la la la la la la la la la.
+- **[94:15]** ¿Cuándo? A ti tenemos esto. Yo tengo un pozo esto para que ha habido.
+- **[94:23]** llegar a ya cuando esté contra, ni un postil, otra de algo me suagar con que la
+- **[94:30]** seña iba al mirado como hace correr, entonces el tal manera pues yo el que tengo
+- **[94:36]** ya, yo tengo que tener una tilla que la va ahí, tu vienes con los sitios, en esta
+- **[94:40]** main, la recina por una tilla esta main, hay tan el suario, tan Hitler y el
+- **[94:45]** tan iservido, son afectos a que, la verdad es, se le fuso así esto y la lo que pasa
+- **[94:52]** para la derecha, a que puedo subir, puedo subir, bajar, eliminar, actualizar
+- **[94:58]** archivo, ahí se está conectando, yo he probado, ya, ahí está, pero hay el
+- **[95:07]** día, seguiendo, a la ni una información que fago, te vieno acá, por
+- **[95:12]** ejemplo, si me voy a informar archivos, aquí vamos a estudar la
+- **[95:20]** longina principal, aquí está en la llena, en la llena, en la llena, en la
+- **[95:24]** COVID-19, en un 피부 name
+- **[95:28]** y, en su
+- **[95:46]** tengo que ir a la conflicencia, y vamos a ver lo otro sitio que tengo, voy a agregar
+- **[95:53]** lo que me habéis, aquí, como nuevo sitio, aquí le voy a poner con tirosot, no,
+- **[96:03]** aquí el tirosot, aquí el tirosot, aquí el tirosot, aquí el tirosot, aquí el tirosot, aquí el tirosot,
+- **[96:16]** aquí el tirosot, aquí es el tirosot, aquí el tirosot, aquí получается tonelot, aquí hay su
+- **[96:46]** bermato, aquí el tirosot, aquí es la última área que nos頻道an
+- **[96:57]** la clave a la que más ocupa. Si tú le queda, mira, ahí es que tengo un
+- **[97:02]** grado. Este te cojos. Y bueno, mi panel local, aquí, por ejemplo, yo puedo
+- **[97:11]** subir archivos, me voy a hoy y no va a que está aquí. Por ejemplo,
+- **[97:17]** líco yo voy a fiel de CCG. Una perpeta, una perpeta que me logra
+- **[97:27]** con preste dominio con fiel chipe, porque yo trabajo que trabajo más
+- **[97:30]** probamos de suyo en este. Yo lo freengo, le lo digo que me han
+- **[97:33]** gustado de todos, de la verdad, yo lo digo acerca de sincero, he tenido
+- **[97:38]** con mi cliente, lo creemos, lo provee si como no tengo esa, yo soy
+- **[97:44]** todavía creado de la niña de ese año, 90 y 4, de tu me
+- **[97:47]** eculeguio, a un telínico y día, mi día, más que el bravo así.
+- **[97:52]** Yo sé, yo realmente no gusta más esto, lo vamos a entender lo que
+- **[97:55]** hoy, conmigo, sé que me demodo. Pero bueno, por ahí vamos.
+- **[98:00]** De hecho, lo que hagan es así como frelo en tu ángulo.
+- **[98:03]** Yo puedo mirar un superchegui, sé.
+- **[98:06]** De hecho, que a ejemplo, a mí, que me gusta mucho játero y
+- **[98:09]** el fruote para la acción de movines, método con la escena
+- **[98:15]** o guía ética, y eso nadie es todas esas cosas, y saco
+- **[98:20]** de la acción. Pero aquí, por ejemplo, en la acción de la
+- **[98:23]** acción de información, yo digo voy a subir aquí en
+- **[98:25]** forgularios, bueno, es en tu mirable, en un negocio donde
+- **[98:29]** dice acá voy a comparar, porque en la importificación que
+- **[98:33]** también le va aquí, lo he dicho por gularios, que
+- **[98:38]** dirige el saber, es un negocio donde dice, es que un
+- **[98:43]** diante conocí, un disequed HP, no es lo que está
+- **[98:47]** controlado, no me gusta, hay lo que hay que gustar, no
+- **[98:53]** en algo, no lo digo que férgara, no lo habéis, si no
+- **[98:56]** sopeco, no lo habéis de decirlo, pero hemos que
+- **[98:58]** enamorar, no lo que no hubo, que hay no, no sentí lo en el
+- **[99:03]** fecio, ni que, la vez es, yo siempre digo una cosa, yo
+- **[99:07]** sé la hora de entrar a mi trabajo, pero no sé la hora
+- **[99:10]** de salir, entonces, tal manera pues, son cosas
+- **[99:16]** experiencia, ¿no? Que a veces, así, te ha visto que HP,
+- **[99:21]** que voy a subir por chillos, ¿verdad? Si
+- **[99:24]** estaba, si soba, no va a ser nada, pues,
+- **[99:26]** lo es que sí que es lo cual hice mi vamos, para chillo,
+- **[99:28]** entonces, natuurlijk, estudiéndola nueva, ¿eh?
+- **[99:35]** puedo ver o continuarlo, te quedó aquí, por
+- **[99:37]** gente, lo que me le dice, no lo estoy diciendo, lo
+- **[99:39]** creo que hice entonces, y la misma forma yo puedo
+- **[99:43]** actualizarse en los reportes, todo lo que se
+- **[99:47]** se colesaron, por ejemplo, con aquí el 10, acá recortes, tales actualizados, con
+- **[99:54]** si puedo subir estos del 10, así, el derecho, subir todo bien. Y así, entonces
+- **[100:11]** ni, ahí estoy prácticamente sobrescrevo, son dos, yo puedo ponerle ese
+- **[100:21]** vistito que sale aquí sobre el primer, pero no le ve gusta con él, porque
+- **[100:25]** se fue ya, ni se si copía no copía, sólo le vas o por la fecha, no
+- **[100:28]** me dice, entonces esa manera también hay que, hay que ver, no, entonces
+- **[100:39]** aquí, un clic, su media es en un video, infegio el diemos, el
+- **[100:44]** acercar el 30 a la hora. Sobre que si le quito, esto que nunca
+- **[100:50]** he pregunted, no sé si copía no copía, tiene ha pasado, pero
+- **[100:53]** lo problema, tiene un solo con firmar que está copía, nada,
+- **[100:57]** y a, entonces, de esa manera pues maneja, en
+- **[101:09]** un costa, y maremos que lo ofrece, por ejemplo,
+- **[101:11]** coping, el precio que estaba ahí, con disculilidad, y todas
+- **[101:15]** las fronciones están en 48 dólares, compré a Policellos de
+- **[101:20]** este dominio que le viquen, pero un costa, no chocajara todo hoy,
+- **[101:24]** eso le iba a subir, porque en ecuamos pingas,
+- **[101:27]** aquí, inserías, la secredeno, pero ya ha cancelado
+- **[101:30]** en cliente, sin fortes, sin poder, entonces,
+- **[101:33]** iba a subir, porque se he encontrado bastos más, depende
+- **[101:38]** de la tripurrencia, la mente, ¿no? A veces, todo depende de,
+- **[101:45]** de la gente que, con ejemplo, que la quise servicios,
+- **[101:57]** aquí tengo lo servicio del cliente,
+- **[102:00]** que podré lo improvisado, porque esclado en un momento,
+- **[102:17]** ya, bien, entonces, está ahí, puede haber compartido,
+- **[102:21]** ahora sí, hemos terminado con la explicación, en breve,
+- **[102:26]** en algún par y en la, a saber, bien, bien,
+- **[102:28]** ni ya, en texto de la fileda en clase, para ir la terminando,
+- **[102:34]** la clase, también, de la inmunamera,
+- **[102:36]** ya, topavada las jugadas, bien, bien,
+- **[103:34]** bien, bien, ayuda a probar,
+- **[103:35]** o claro, pero, pues, un lado, que se utiliza,
+- **[103:38]** bien, ayuda a por favor, la clase que le di,
+- **[104:46]** que le dinla, que livas a vivir los Chile,
+- **[104:47]** ahora, ahora le dinla y a la bela y a la bela.
+- **[104:50]** Y la etapa, realizaron el poso.
+- **[104:51]** Llamanyak, letra almena, que se me cansó la verdad.
+- **[106:24]** Puedo ayudar y oi, en que de la consulta,
+- **[106:27]** te ha perfecto para que me compartara tanto,
+- **[106:30]** y lo pago de ya,
+- **[106:32]** Nisto, ahí ya, justo lo iba a decir ya, hoy no me permite compartir,
+- **[106:42]** contar todas las pantallas, ahí ya, ahí está, a ver,
+- **[106:55]** los elementos de cobernanza de la tecnología, de la información aplicable,
+- **[106:59]** es al caso, para corregir la falta de liación entre los teis y los objetivos
+- **[107:04]** del negocio, la empresa puede aplicar los siguientes elementos claves,
+- **[107:08]** liderazgo y compromiso directivo, involucrando activo, involucramiento
+- **[107:14]** activo de la alta dirección del directorio para para cocinar la iniciativa,
+- **[107:18]** definir la visión digital y priorizar proyectos según el valor de estrategico.
+- **[107:23]** La estructura organizativa y doles la definición clara de responsabilidades,
+- **[107:29]** por ejemplo, comité de teis y estrategias o gerentes de servicio,
+- **[107:35]** evitando tuplicidades de vacíos, de la toma de decisiones,
+- **[107:39]** procesos y flujos de trabajo, están de realización de los procesos tecnológicos
+- **[107:44]** de desarrollo, despliegue, soporte de gestión de servicios y portafolio
+- **[107:48]** para que la responsabilidad ha metas del negocio medibles y no sólo criterios
+- **[107:53]** técnicos, gestión de riesgos y cumplimiento y identificación de riesgos operativos,
+- **[107:58]** tecnológicos y regulatorios y los servicios digitales asegurando
+- **[108:03]** el apego a las políticas internas y normativas aplicables como la protección de datos o
+- **[108:08]** la seguridad, la medición del desempeño y la cultura estableciendo
+- **[108:13]** establecimiento de indicadores capéis y o careres que vinculen el rendimiento de
+- **[108:19]** las teis con la satisfacción del cliente y los resultados financieros,
+- **[108:23]** formentando la rendición de cuentas.
+- **[108:27]** Dos áreas de enfoque clave del gobierno de las teis, la lineación de esta
+- **[108:32]** técnica es el eje central del caso un busca que el portafolio de servicios digitales,
+- **[108:38]** las inversiones tecnológicas y las probabilidades de las teis,
+- **[108:41]** estén directamente conectadas con los objetivos comerciales y estrategicos
+- **[108:46]** del empresa.
+- **[108:47]** Dos, la entrega de valor y gestión de recursos asegura que las iniciativas
+- **[108:52]** servicios digitales entrega en los beneficios de esperados al menor costo
+- **[108:57]** razonable.
+- **[108:59]** La aplicación de los cinco principios del Covid, en el caso simulado,
+- **[109:05]** satisfacer las necesidades de las partes interesadas, aplicación y identificar
+- **[109:10]** que la espera de cada grupo clave de la empresa de servicios digitales,
+- **[109:15]** clientes disponibilidades de la pilar y calidad, directivos,
+- **[109:18]** rentabilidad y crecimiento.
+- **[109:20]** Las áreas de negocio, soluciones ágiles de equipos de teis,
+- **[109:24]** claridad de prioridades y traducir estos requerimientos
+- **[109:28]** de metas del gobierno y de las teis medibles.
+- **[109:31]** Cubrir la empresa de extema extremo, aplicación tratar
+- **[109:35]** la gobernanza de las teis, no como un proyecto isolated del área de
+- **[109:39]** sistema, sino como algo que abarca todas las funciones.
+- **[109:43]** Las áreas comerciales operativas y de soporte
+- **[109:47]** de los activos de información y terceros.
+- **[109:51]** Provedores involucrados de la cadena de los servicios digitales.
+- **[109:55]** La aplicación o marco integrado,
+- **[109:57]** la aplicación integral del Covid con otros marcos y estándales
+- **[110:00]** que le empresa y autilise o necesite, por ejemplo,
+- **[110:03]** y til, para la gestión de servicios del ISO del IAC,
+- **[110:07]** 27.0001, para seguridad de la información
+- **[110:10]** hizo 38.500 para principios del gobierno o marcos ágiles del PMEO,
+- **[110:15]** evitando los metodológicos y trabajos con la visión coherente.
+- **[110:20]** El cuarto, habilitaron un enfoque holístico aplicación
+- **[110:24]** reconocer que la alineación no se logra sólo cambiando
+- **[110:27]** herramientas o procesos, sino coordinando las capitalizadores
+- **[110:31]** o componentes habitadores de forma conjunta,
+- **[110:35]** procesos de estructuras organizativas,
+- **[110:38]** políticas y marcos cultura, ética, comportamiento y formación,
+- **[110:42]** servicios de infraestructura aplicaciones y personas,
+- **[110:46]** habilidades y competencias.
+- **[110:48]** Y la quinta,
+- **[110:50]** la separar del gobierno de la gestión,
+- **[110:53]** la aplicación diferencial claramente los roles,
+- **[110:56]** en el gobierno,
+- **[110:58]** el directorio o la alta dirección,
+- **[111:00]** evaluar las necesidades de las partes interesadas,
+- **[111:03]** define la dirección estratégica y los objetivos
+- **[111:07]** y monitorea el cumplimiento y desempeño general,
+- **[111:11]** mientras que en la gestión,
+- **[111:13]** la gerencia, los diversos operativos planifican,
+- **[111:16]** construyen y ejecutan y controlan el PPMM
+- **[111:21]** y en el COVID,
+- **[111:22]** las actividades y servicios digitales en línea
+- **[111:25]** con la dirección fijada por el gobierno.
+- **[111:28]** Perfecto.
+- **[111:30]** Muy bien.
+- **[111:31]** Muchísimas gracias,
+- **[111:32]** si no es torres por tu aporte,
+- **[111:34]** me gustaría que suba este trabajo
+- **[111:37]** y lo que tengo en las mensajes para tener
+- **[111:40]** disponibles,
+- **[111:41]** eso es lo que que usó un libro,
+- **[111:43]** que yo.
+- **[111:45]** Es cierto que mucho la vez en los líderes,
+- **[111:47]** los gerenes,
+- **[111:49]** los que está arriba,
+- **[111:53]** no es que no pueda
+- **[111:55]** y no es que no debe.
+- **[111:58]** Y, por ejemplo,
+- **[112:00]** hacer el sileniento a un colaborador,
+- **[112:03]** porque siempre ellos encarmonen planificadas
+- **[112:10]** como dice el visto del mundo,
+- **[112:12]** y los que ejecutan juntamente
+- **[112:16]** son los y un directorios,
+- **[112:18]** porque si usted es frente a ti,
+- **[112:21]** imagínese si usted planifica,
+- **[112:24]** va a controlar y va a monitorear
+- **[112:26]** sí para sus usuarios,
+- **[112:27]** pero va a lo del más abajo,
+- **[112:30]** eso no es mejor y que lo dice,
+- **[112:32]** porque si hacemos,
+- **[112:34]** que no separamos el gobierno
+- **[112:38]** de la gestión,
+- **[112:40]** yo no cuesta en todo,
+- **[112:42]** voy a estar haciendo mantenimiento,
+- **[112:44]** la consultadora,
+- **[112:45]** viendo el punto de lecto,
+- **[112:46]** que tengo que saber que tengo un sileniento
+- **[112:48]** como le dice yo,
+- **[112:49]** pero para que,
+- **[112:51]** para justamente poder validar,
+- **[112:53]** y bueno,
+- **[112:54]** la va.
+- **[112:55]** Por eso,
+- **[112:56]** para llegar a ese diferente,
+- **[112:57]** tengo que tener un experiencia
+- **[112:59]** un estado,
+- **[113:01]** para jugar con cero,
+- **[113:07]** ¿eh?
+- **[113:08]** Bien,
+- **[113:09]** entonces,
+- **[113:10]** esto es marco integrado,
+- **[113:12]** esto es un coque no bíficos,
+- **[113:14]** que no recomiendo,
+- **[113:15]** es decir,
+- **[113:16]** hoy son reses,
+- **[113:17]** gracias a lo mismo,
+- **[113:18]** como para fíjense,
+- **[113:19]** muy gentil,
+- **[113:20]** del taller en clase
+- **[113:21]** que ha falado de ser,
+- **[113:22]** ¿no?
+- **[113:23]** Alguna pregunta hasta ahí,
+- **[113:24]** todo puede ser que le empresa
+- **[113:30]** de los servicios digitales,
+- **[113:32]** tuvo esa valencia,
+- **[113:34]** no quiere,
+- **[113:35]** gente,
+- **[113:36]** siempre va a hacer todo
+- **[113:37]** y no se determino,
+- **[113:38]** no,
+- **[113:39]** el líder,
+- **[113:40]** que es lo que debe ser,
+- **[113:42]** porque si yo vimos,
+- **[113:43]** hay creentes,
+- **[113:44]** que vimos,
+- **[113:45]** que es como,
+- **[113:46]** porque vimos,
+- **[113:48]** que,
+- **[113:50]** como,
+- **[113:51]** yo tengo un tío que es el bañil,
+- **[113:53]** en la provincia de Loro,
+- **[113:54]** tengo yo dos de parcamentos,
+- **[113:56]** en la provincia de Loro,
+- **[113:58]** eh,
+- **[113:59]** bueno,
+- **[114:00]** ya tienes su edad,
+- **[114:01]** no tienes 60 años,
+- **[114:02]** se hacen un cuarto de piel,
+- **[114:04]** y yo,
+- **[114:05]** de 2018,
+- **[114:06]** luego,
+- **[114:07]** contratando,
+- **[114:08]** no,
+- **[114:11]** porque me dice,
+- **[114:12]** yo soy de parcamentos,
+- **[114:13]** y le digo,
+- **[114:14]** dice,
+- **[114:16]** yo mismo tengo que tocarla,
+- **[114:18]** y no his tocarla,
+- **[114:19]** cantarla,
+- **[114:20]** y no hay nada.
+- **[114:21]** Entonces,
+- **[114:22]** a mí me posto,
+- **[114:23]** él mismo,
+- **[114:24]** con la arena,
+- **[114:25]** su bicentaje,
+- **[114:26]** su velágua,
+- **[114:27]** y es que a veces,
+- **[114:28]** alguien de uno,
+- **[114:29]** que el malvago,
+- **[114:30]** que otro,
+- **[114:31]** es,
+- **[114:32]** yo,
+- **[114:34]** yo,
+- **[114:35]** yo,
+- **[114:36]** yo,
+- **[114:37]** entonces,
+- **[114:39]** él dice,
+- **[114:40]** una correga esto,
+- **[114:41]** porque,
+- **[114:42]** a veces,
+- **[114:43]** bueno,
+- **[114:45]** es que no,
+- **[114:46]** que tocarla,
+- **[114:47]** cantarla,
+- **[114:48]** y bailarla.
+- **[114:49]** Entonces,
+- **[114:50]** yo,
+- **[114:51]** yo,
+- **[114:52]** entonces,
+- **[114:54]** yo,
+- **[114:55]** yo,
+- **[114:57]** yo,
+- **[114:58]** yo,
+- **[114:59]** yo,
+- **[115:00]** yo,
+- **[115:02]** yo,
+- **[115:03]** yo,
+- **[115:04]** yo,
+- **[115:05]** yo,
+- **[115:06]** yo,
+- **[115:07]** yo,
+- **[115:08]** yo,
+- **[115:10]** yo,
+- **[115:11]** yo,
+- **[115:12]** yo,
+- **[115:13]** yo,
+- **[115:14]** yo,
+- **[115:15]** yo,
+- **[115:16]** yo,
+- **[115:17]** yo,
+- **[115:18]** yo,
+- **[115:24]** yo,
+- **[115:25]** yo,
+- **[115:26]** yo,
+- **[115:27]** yo,
+- **[115:28]** yo,
+- **[115:29]** yo,
+- **[115:30]** yo,
+- **[115:31]** yo,
+- **[115:32]** yo,
+- **[115:33]** yo,
+- **[115:34]** yo,
+- **[115:35]** yo,
+- **[115:36]** yo,
+- **[115:37]** yo,
+- **[115:38]** yo,
+- **[115:39]** yo,
+- **[115:40]** yo,
+- **[115:41]** yo,
+- **[115:42]** yo,
+- **[115:43]** yo,
+- **[115:44]** yo,
+- **[115:45]** yo,
+- **[115:46]** yo,
+- **[115:47]** yo,
+- **[115:48]** Y de García, el desafío digital, informarse, pensar y decidir unemente en el área del ciberno.
+- **[115:57]** Vamos a trabajar ahora con no valer a la misión, en el área positiva, en la forma blambuoria y
+- **[116:08]** un vídeo, el problema que aquí tenemos contenido esencial también de todo lo que hemos
+- **[116:15]** detecto. Y, al comentado, un poquito más, las teorías de Cori, el como, el incluido de la organización,
+- **[116:28]** ¿no? En taller para esta clase, en el falso, más de Aldo, en fico taller de 1.8 en la clase
+- **[116:47]** pero alguna hora, hasta la dieta era igual, por si acaso, más.
+- **[116:52]** O sea, lo que puedo decir, yo me voy a ver con un poco en la hora.
+- **[116:56]** El día odiamos, le vamos a hablar.
+- **[116:59]** 1.8, no lo que yo siempre perdamos.
+- **[117:05]** Esta es el domino, la del 1.8 también vence el 1, en la nueva mañana,
+- **[117:10]** de 9 a 12 voy a calificar, le estoy haciendo un afuerto para que fue en consideración.
+- **[117:15]** Caterías muy larga, ¿no? Ni el 1.7, ni el 1.8.
+- **[117:21]** Gracias con la conensidad de ustedes, por él es.
+- **[117:24]** Aplicación de un marco de gobierno de Teigui y de desarrollo casos prácticos,
+- **[117:28]** vamos a ver, cuáles son las actividades.
+- **[117:32]** Y sé, elaborar una persona sexual que incluye,
+- **[117:35]** los elementos de Google NASA de Teigui,
+- **[117:38]** las áreas en coca de clave de gobierno de Teigui,
+- **[117:42]** uno debe de infricción de cómo COVID pasulita la interpretación de la Google NASA,
+- **[117:46]** en una organización, sólo son tres actividades.
+- **[117:51]** ¿Talgo una pregunta de lo que necesitan?
+- **[117:55]** ¿Só los matas conceptuales en cualquier aplicación?
+- **[118:01]** ¿Talgo una pregunta?
+- **[118:06]** No, ingenio.
+- **[118:08]** Nosotros vamos, entonces,
+- **[118:12]** y a lo que es, igual a ustedes.
+- **[118:17]** Por favor, lo mañana califico,
+- **[118:20]** ya que en prisoría de coa o los trabajos,
+- **[118:22]** escana tres anos,
+- **[118:24]** sólo que ya en el desfado Google que nos parían, ¿no?
+- **[118:27]** Se manacete, tras el 1 y 1 y que a la se manacete,
+- **[118:31]** es la sopa de letra que le haga el comienzo.
+- **[118:38]** Ablemos y vamos a seguir el paso para luego contra el tema,
+- **[118:41]** a hacerlo en la calcula y subimos el nivel.
+- **[118:44]** ¿Tien?
+- **[118:45]** Veamos que nos ditan sopa de letra son los conceptos claves
+- **[118:49]** de esta canción, ¿no?
+- **[118:51]** La tenen el nivel.
+- **[118:53]** ¿Pueden principios holístico o viernos?
+- **[118:55]** Está en mi porción.
+- **[118:57]** Por este que dice acá,
+- **[118:59]** es la organización en tres a qué?
+- **[119:01]** Creo coro.
+- **[119:02]** Y ahí sí.
+- **[119:03]** Poden quienes principios,
+- **[119:05]** el sistema holístico y el sobre todo trabaja como viernos y
+- **[119:10]** vamos a desinconómacia.
+- **[119:11]** Vamos.
+- **[119:12]** ¿Qué hagan esa mujer?
+- **[119:14]** La primera fila holístico.
+- **[119:16]** No y la primera fila.
+- **[119:18]** ¿Y esto?
+- **[119:26]** Además,
+- **[119:28]** ahí en la segunda columna
+- **[119:32]** está COVID, de más abagito.
+- **[119:34]** En una dos, entonces,
+- **[119:38]** sería fila,
+- **[119:41]** va a hacer una columna.
+- **[119:44]** En la, a ver, sería en la fila,
+- **[119:47]** en la fila dos, columna uno,
+- **[119:49]** el diagonal está principios.
+- **[119:53]** Ok, gracias.
+- **[119:57]** Nuestro momento,
+- **[119:59]** es un vapor.
+- **[120:00]** COVID, no está en el último fila.
+- **[120:04]** Diagonal, ha sido arriba.
+- **[120:06]** En la última fila.
+- **[120:07]** Y ahora consta información.
+- **[120:23]** Informacion que está en la una dos, tres,
+- **[120:29]** cuatro, cinco, dedicíete esa información hacia abajo.
+- **[120:34]** Perfecto, gracias.
+- **[120:37]** Y saca esta en la sétima fila en la segunda columna empieza.
+- **[120:44]** de diagonal, de correcto. Muy bien, ¿ví puedes? Eso ha sido todo el día de hoy, yo les
+- **[120:54]** elisito y le agradezco con la participación y los mesos morroséxicos, preactí si ya, con
+- **[121:03]** línguos, creo que vovemos el próximo año. Sí, es si tú puedes que formparta por
+- **[121:10]** su familia o una linta navidad y de tal manera, lo esteremos encontrando en un nuevo año,
+- **[121:18]** lleno de dendiciones, lleno de sanguos o de todo, lleno de inústia, sabimuría y fuerza
+- **[121:23]** para cidadera. Gracias a todos ustedes que tenemos alguna moche y que ha sido ahí que
+- **[121:28]** se va a ser el día de hoy, en que se va a ser el día de hoy.
