@@ -1,0 +1,556 @@
+# Transcripción: Tutor_a_de_acompa_amiento_acad_mico-20261208_203358-Grabaci_n_de_la_reuni_n
+
+- **Duración:** 65.9 min
+
+---
+
+- **[00:13]** Bien, mi buena noche es estimado estudiantos.
+- **[00:17]** Bueno, bueno, hoy vamos a trabajar sobre la arquitectura o la entrada de servicios,
+- **[00:27]** para que en gobierno de las tecnologías de información,
+- **[00:31]** usted pueda básicamente incorporar,
+- **[00:37]** que es un servicio que tendro con un software,
+- **[00:43]** como yo decía, vamos a hacer una demostración básica fundamental,
+- **[00:48]** pero funciona, ¿no?
+- **[00:51]** Determanera, yo recomendaba,
+- **[00:55]** a usted, para que vear un mando su proyecto,
+- **[00:58]** crear un proyecto, un proyecto,
+- **[01:07]** pero no un proyecto de estos un proyecto,
+- **[01:09]** donde vamos a trabajar,
+- **[01:13]** lo mismo,
+- **[01:14]** para ir copiéndose el Objectors,
+- **[01:20]** y le hace de levantamiento de la información localmente.
+- **[01:24]** Entonces, para que yo voy a trabajar,
+- **[01:31]** no, tuno, voy a copiar recto de mi mano,
+- **[01:33]** con mi mismo en siglo.
+- **[01:35]** Si tu no prepara, acabó un poquito,
+- **[02:53]** dentro de la opción, yo le voy a pasar un archivo, tiene que ser este
+- **[02:56]** estructura, y a dentro de este elemento de archipelos que hay servido de
+- **[03:00]** web. Vamos a... ¿Cómo está algunas noches? Como le vamos a
+- **[03:08]** hacerlo? Bien. Entonces, vamos dentro de servido de web,
+- **[03:16]** vamos a repetir que es fíjame ser el... y dentro de este
+- **[03:20]** elemento, creamos la conexión para poder lanzar.
+- **[03:24]** Ya, de alguna conexión, aquí les voy a pasar un archivo
+- **[03:29]** de que de la CIPP vamos a pasar el un archivo de que viene a
+- **[03:32]** tal.
+- **[03:34]** Woera, sea importante que no se lo le構o el
+- **[03:37]** servicio que han dado a la que te dura en el caso
+- **[03:40]** va con ellos, y vamos a hacer un archivo de web no,
+- **[03:44]** yo aquí ya no voy a abrir y sobre esto, y voy a ahor voir el
+- **[03:46]** carteta, el del tercer, voy a abrir o limpiocias
+- **[03:50]** para que voy a hacerlo, y mi que está en el trabajo,
+- **[03:56]** tengo que irlo en la estible,
+- **[04:02]** y es que tengamos un arquitecturio en Estados Unidos,
+- **[04:05]** para los programadores,
+- **[04:07]** y esto es una opción de gratis.
+- **[04:09]** Todos los modelos que sean importantes,
+- **[04:13]** que existen a una sola,
+- **[04:15]** de como,
+- **[04:17]** de lo que las textes pueda hacer el cambio.
+- **[04:20]** Yo no pongo
+- **[04:25]** Aquí, en esta retera,
+- **[04:27]** Serén,
+- **[04:28]** hoy hemos operado su duda en este lado.
+- **[04:29]** Entonces,
+- **[04:32]** estamos creando la carpeta,
+- **[04:33]** fíjito,
+- **[04:34]** de valor que tuve.
+- **[04:36]** Vamos a continuar,
+- **[04:37]** al al alo,
+- **[04:40]** y tengo aquí,
+- **[04:42]** seré mi,
+- **[04:43]** esta la conexión,
+- **[04:44]** no tengo un momento.
+- **[04:46]** Sí.
+- **[04:48]** Entonces,
+- **[04:49]** yo aquí voy a crear una carpeta que se llama serlísif.
+- **[04:53]** Una mas,
+- **[04:54]** ok.
+- **[06:49]** el script listo.
+- **[07:26]** Estoy en recta y le va a entrar en la base.
+- **[07:32]** La base de la tos se llama,
+- **[07:36]** se se en inventar.
+- **[07:46]** Así que vamos a estar.
+- **[07:47]** Tenemos que ver la base y levantar un script y ilusiona.
+- **[07:55]** O no, le voy a pasar ahora mismo.
+- **[08:00]** La conexión.
+- **[08:02]** Porque hay muy por parte tener una conexión
+- **[08:04]** con una base para pueden ver correos.
+- **[08:06]** Y no, no, no, no, no.
+- **[08:08]** Entonces,
+- **[08:10]** los dos archips.
+- **[08:26]** Y por la conexión,
+- **[08:28]** los dos archips.
+- **[08:43]** Entonces, todos archivos,
+- **[08:45]** los,
+- **[08:48]** podemos,
+- **[08:50]** o copiamos,
+- **[08:51]** los copiamos,
+- **[08:53]** dentro de la carpeta,
+- **[08:57]** de la plataforma.
+- **[09:01]** Y vamos a contar,
+- **[09:03]** sería,
+- **[09:04]** es,
+- **[09:07]** y estamos hablando,
+- **[09:12]** y es mayor,
+- **[09:13]** luego tenemos ese momento
+- **[09:14]** para el día.
+- **[09:15]** Podemos verlo en la pantalla,
+- **[09:17]** ¿no?
+- **[09:20]** Y la carpeta se llama
+- **[09:22]** es,
+- **[09:23]** sería,
+- **[09:24]** por,
+- **[09:25]** dentro de la conexión.
+- **[09:27]** Entonces,
+- **[10:24]** con el chino,
+- **[10:25]** no queda aquí.
+- **[10:26]** Con el chino.
+- **[10:27]** Tenemos aquí,
+- **[10:29]** básicamente,
+- **[10:30]** en el chivo que ya es la condensión
+- **[10:34]** pedeo
+- **[10:36]** pero eso debe que queda la base de edad, eso es aquí está lo calcosa, se es en inventa y lo lo
+- **[10:43]** y luego la probamos.
+- **[10:45]** Entonces está copiable
+- **[10:48]** pero lo importante aquí
+- **[10:50]** es que sin ayuda sin tiempo
+- **[10:53]** voy a invertirte
+- **[10:55]** la ofra ventana
+- **[10:58]** para todos los bien porque
+- **[11:03]** tengo una nota
+- **[11:04]** para todo el que le he indivigado
+- **[11:12]** un visto
+- **[11:15]** al navegador
+- **[11:18]** aquí en el navegador
+- **[11:20]** tengo un día de la base inventa y se le ve
+- **[11:23]** aquí está
+- **[11:27]** ahí le he extendido
+- **[11:30]** lo la gusta para que le daréis a nuevo
+- **[11:33]** Entonces, un lugar es que una vez que tengo esto,
+- **[11:39]** una vez que tengo esto,
+- **[11:42]** esto dice uno,
+- **[11:44]** entonces voy a probar de la siguiente forma
+- **[11:47]** de rojar el post,
+- **[11:49]** se me se llama la carpeta,
+- **[11:52]** con la ilusión y me voy a probar
+- **[11:56]** con la ilusión de otro pH.
+- **[11:59]** Para ver qué sabe,
+- **[12:01]** que hay sal en la conexión asieroxicos,
+- **[12:03]** donde es la quina,
+- **[12:06]** aquí es tan texto.
+- **[12:10]** Por eso aquí yo llamo la clase conexión
+- **[12:13]** o tengo y un conexión chicos.
+- **[12:16]** Si lo como aquí es ese,
+- **[12:19]** voy a mezclar el efecto,
+- **[12:21]** va a mirarse acá.
+- **[12:23]** Entonces,
+- **[12:26]** hasta ahí,
+- **[12:28]** vamos a probar una rebuja,
+- **[12:30]** solo la conexión, no he hecho, no le había lo desgriso mientras el viso, solo
+- **[12:34]** el acuperto en la plena, el estrípio, con que simplemente hay veras nada, esta
+- **[12:45]** la conexión, en su máquina que tiene que verlo, no sé qué es si ya me se
+- **[12:49]** se inirme en la conexión. Entonces, las tallos de vez, nombre del servidor,
+- **[15:23]** el nombre de la base da, con el usuario rock y cinclar, esto lo que hace es una
+- **[15:28]** conexión, una conexión, no, personas que lo mejor, tengo una clase conexión
+- **[15:33]** y simplemente recono la variaria llamada conexión privada, hay retonado, retornar
+- **[15:39]** la misma cuando el get connection se haya llamado de otro archivo, porque acá en
+- **[15:44]** probar conexión básicamente que lo que hago es incluir el archivo, en el mismo
+- **[15:53]** lenguaje de promoción PHP, con reptile 11, incluir el archivo, como usted era
+- **[15:58]** y verlo también hago problema, y instan su el objeto y llamó a get
+- **[16:06]** conexión, si ve, creo que un objeto de conexión y llamó a get
+- **[16:10]** conexión, porque es que hay que conexión, porque el generalmente es el
+- **[16:13]** get, los devuelves se conectó, lo se conectó, entonces están maneras pues ya
+- **[16:19]** tengo aquí la conexión en la variaria, pero yo soy dice aquí, si la conexión es
+- **[16:24]** un éxito, me sale verdadera, y hice conexión éxitos, hasta ahí, para empezar
+- **[16:33]** como servicios, en servicios, por ejemplo, lo sé si es el que tengo
+- **[16:42]** incorporado, tengo los archivos, que lo que vamos a prear ya, no,
+- **[16:50]** el servicio, tengo servicio y recorreu, donde tengo el configureo y el
+- **[16:57]** login correo y el servicio correo, son de archivo y recorreu, cada uno cumple su
+- **[17:03]** función, obviamente, se lo voy a pasar para que los copie antes de, en
+- **[17:08]** 15, no, no, tiene un archivo de su parte de la pantalla, para que ya lo ya, entonces
+- **[17:24]** aquí, no se le voy a copiar los archivos para que en el SOA, usted
+- **[17:44]** es la otra en 15, vamos a rellenar aquí, en servicio, lo voy a copiar, lo voy a
+- **[17:57]** copiar, lo voy a copiar en servicios, y si lo voy a pasar a usted, si como ya
+- **[18:01]** funcionan milo, tres archivos, para que avanzan rápido y desplico rápido, que
+- **[18:06]** vamos a testar chivo, lo vamos a la mano, en el caro, por aquí, tres, tres,
+- **[18:19]** y voy a poner ese CD, en el que la que te van a ver, que no te van a
+- **[18:40]** probar, y en el go de servicios, aquí voy a aclarar la que hice con la
+- **[18:49]** área, la vela de eso, por ver, si los pasos de hoy en el año, y a los copie,
+- **[19:17]** tal cual coloque bien, por las los pasos, en el saco, en el saco, en el saco, en el
+- **[19:27]** franos, aquí, entonces aquí lo voy a copiar en el CD, en el CD, en servicios,
+- **[19:46]** y corre, esto, va a colocar la pantalla para la mano en el CD, venta, lo que estamos,
+- **[19:56]** lo mandé por mensaje de acciones para que usted rea, y tengo que meter de la
+- **[20:02]** pantalla, porque el player de la historia de la mano, puede ser bueno así, pero es un
+- **[20:15]** algo, y con la cámara, visto lo tengo ahí, dentro de servicios, corre, sí,
+- **[20:21]** lo mismo va aquí acá, el player de servicios de oreo, tengo esto ya, perfecto,
+- **[20:28]** vamos a decir aquí, lo está en día de vez de explico, y con fico río, como
+- **[25:52]** el pelo de en aquí, sí, y con fico río, es de dónde se ven vía, yo les envía aquí,
+- **[26:01]** no sé lo con la clara, si ustedes van a generarse su propio correo, sí, su propio correo,
+- **[26:10]** yo les envía aquí uno con la clave, pero van a generar ustedes su propio correo, que significa
+- **[26:15]** eso, yo les envía sólo para que ven que funciona por el sistema de dos pasos, porque
+- **[26:21]** yo en el elemento de envíaos, como está la clave ahí, sí, pero es que usted ponga aquí,
+- **[26:28]** el correo de él va en vez, estamos de acuerdo, el correo de la empresa, no es de aquí,
+- **[26:34]** usted pone el correo de esto en vez, sí, pero sabe con fico río, los peruadas se desamaneer,
+- **[26:41]** usted pone aquí, el nombre de fos, en este caso, el nombre de servidor, el username
+- **[26:48]** el correo va y lo les van presa, el pasor, el puerto, el 5, 7, 7, 7, 7, 7, 7, 7,
+- **[26:59]** el telé, ese agalincritación, y este cuyo le estaba aquí un poco de leer, tras que he generado
+- **[27:06]** por el programa de dos pasos, sí, segundo, desde donde ven viar a que le salga, de un neoductivo
+- **[27:15]** innovador, y a que sale, para que justamente vivió un poco de escoger, le pregunti, lengua
+- **[27:21]** sobre las y reportes, simplemente esto pase con fíjense de dónde, cosa que se hace
+- **[27:30]** fácil, ahí, como esta en función de dónde se ha enviado, por eso, usted tiene un correo personalizado,
+- **[27:38]** que cada vendedor, el puerto es un correo tan bien, se puede hacer, que es sí, va este
+- **[27:45]** confi, mediante variables, de dónde, qué correo y que la benditación, que el caso de
+- **[27:51]** uno de una fíjense, como que va a ser siempre, se netemita, se netemita, se netemita,
+- **[27:57]** sí, entonces hasta ahí, alguna pregunta, no, es de donde, ahora, se he visto de correo,
+- **[28:09]** este el el el siguiente fue muy difícil, sí, este quise se reviso de correo, básicamente
+- **[28:21]** es decir, voy a que va a utilizar una configuración propuesta por el pH permaillar.
+- **[28:30]** El pH-P-Me instala un vendo, es una librella, una clase, un proyecto que hace permaide básicamente
+- **[28:42]** se instala, es uno que vamos a hacer, pero no necesito que me confirmen si hasta aquí,
+- **[28:49]** es lo que está aquí, es el hecho de correo, hace levantamiento en tu servido web para que
+- **[28:56]** ocultes el vento, vi preguntes a el vento, no está, aquí no es del vento, entonces esto no va
+- **[29:05]** a buscar, ya una vez que tiene esto es parte de que va a hacer uso del autoloat.hp
+- **[29:21]** y va a buscar todas las habilidades que les es, y tenemos que hablar a la importancia que se
+- **[29:33]** llama con bose, el compuso del pH permaillar, tenemos que instalar para que para que funcione
+- **[29:43]** en mi celular local que envía el correo, vamos a hacer la plena de celular local, va a enviar
+- **[29:48]** el correo, entonces el trabajo suyo que consiste, que en conflicto reo no va a usar
+- **[29:59]** mi correo para enviar, va a utilizar el suyo,
+- **[30:03]** tiene que ativarle la contraseña en dos pasos y vamos a entrar en el compuso en su
+- **[30:10]** vector local para que tu funciona, se lo funciona, ya aquí es el código, por ese motivo
+- **[30:18]** cuando viene la función de registro que ya reciben mensaje, esto es la cosa, le llamo
+- **[30:25]** de otro lado para que reciben mensaje y reciben logrados, como como como por aquí este
+- **[30:34]** los correos, por ejemplo, es que viene y por pronto se le dijo correo, porque se dice
+- **[30:41]** su correo, lo llamó a este mismo, es el cito de utilicense, es el cito de los correos,
+- **[30:49]** que tiene los correos, el correo llega la función registro local de mensaje y va a topivir
+- **[30:56]** en la rea y aquí viene en mente y la hora en que se envía, pero es importante que
+- **[31:02]** ustedes lo malpule, este es el registro centralizado de correos, crea un lo sin caso de un
+- **[31:12]** rojo hasta ahí, si lo estamos haciendo, lo estamos haciendo, si no lo hacen, no hay ningún
+- **[31:24]** problema igual tienes que hacer de manera independiente, ya, sí, entonces solamente es el
+- **[31:33]** servicio de correo como funciona, pero vamos a hacer lo que continúa para poder avanzar,
+- **[31:43]** que hemos hecho la posición de la base, hemos probado la conexión, vemos que he hecho
+- **[31:49]** más, simplemente para incorporar en la base a todos los correos que ya este es la función
+- **[31:56]** claro, ese liso de correo que estaba en incorpora, ya está en el rea chivo, en el
+- **[32:02]** chavo en el rea, no sé si lo pudieron descargar, si lo pudieron descargar, si lo pudieron
+- **[32:17]** descargar de activos, siempre vamos a ver aquí, ok, he saco con la señal que es crea y por favor
+- **[32:39]** mi orgen de correo electrónico, pero no es necesariamente sólo para que te puede decir
+- **[32:45]** que funciona, si no le funciona con su correo, pero él es con esto, es sólo para decir
+- **[32:49]** si les sale mensaje en día, y ahora tenemos que tener un archivo que es un carpeta que
+- **[33:00]** se llama el lox correo, porque aquí me van a ir a todo esto, los mensajes de dueños, si
+- **[33:07]** se envió, nos envió un lox correo, entonces, el éxito si vamos a crear aquí fuera de los
+- **[33:16]** servicios, en lo de cdm, aquí voy, vamos a crear una carpeta en lox correo, como se
+- **[33:56]** usa dentro, vamos a crear un rea, ahí sí, vamos a la carpeta, vamos a ver así,
+- **[34:24]** lo que ahora sacarle aquí y vamos a ver, lo que no está en el tráqueo de tu rea, no sé
+- **[34:39]** que dentro de este ahora sí en los correos, aquí en los correos,
+- **[34:53]** aquí en los correos, dentro de este, tenemos que ir a un archí, de qué es este,
+- **[35:08]** porque solamente reciba los correos, porque es que a un archí o un archí o un archí o
+- **[35:15]** de notas, simplemente tengo un archí o de nada más, porque el repuse que esté
+- **[35:22]** preto, pero ese no tiene el pecho de allá, porque aquí lo que hace simplemente es
+- **[35:27]** recibir los correos, nada más, y ya, entonces, de esta manera pues estamos armando,
+- **[35:40]** por lo, para que ustedes se de cuenta si había o no de vídeo, que se acaba aquí
+- **[35:45]** tiene que dejar la cara para si produjo, vamos a ver, la clave también me mandé a vos
+- **[35:50]** te adivino, o fíjense que no son pruebas, yo le cambiaron estos días, solamente que
+- **[35:55]** que usted puede sufreba, ya, hasta ahí, hay una pregunta, los correos, los correos bien
+- **[36:05]** el correo, armamos, listo, tengo el cereeme, lo más he dicho, tengo los correos, bien
+- **[36:15]** aquí, ya, y ahora, o va a ir a un poquito, primero, comento de texto, realmente, que
+- **[36:51]** él había, el ihrbuel pocypeche, peme esta un otro levo, se veréis, se veréis, se veréis,
+- **[37:04]** me es el re Angeliro. Uno es que el filtro se simplemente correo, y ahí, el hijo va,
+- **[37:28]** no tengo nada, no tengo de alguém, me puedo simplemente ir, el inar lo que está,
+- **[37:39]** me ha encado aquí, aquí me salden, luego, es por eso es importante tener este
+- **[37:51]** archivo correo para escribo, correo en un futuro y dentro de los
+- **[37:59]** correos, list, hasta ahí, empezó a avanzar, ya va a bailar los
+- **[38:48]** síndotos, por favor, porque en el trabajo individual, voy a ir al
+- **[38:51]** poquito, no, alguna cosa, alguna pregunta pues aquí estamos, ¿no?
+- **[39:18]** Inferde, disculpido, tengo una duda, una un poco tarde a la
+- **[39:24]** tutoria, le quería consultar con respecto a la dada se estaba probando, bueno, la
+- **[39:30]** carga y le coloque mismo el nombre del nombre del archivo, pero se le debe
+- **[39:37]** colocar ese sense inventario, creo, no, sí, ¿no?
+- **[39:41]** Así que no lo ha buscado, si no hay problema, si le poné algo
+- **[39:45]** lo vas, no hay ningún since, solamente para tener el
+- **[39:48]** cuatro lo vas de...
+- **[39:51]** Convígenes a que quería competir a las anteriores, bueno,
+- **[39:54]** ustedes no le compre, tiene bien muchas opactires, o
+- **[39:56]** igual, como es esa, quería leer el módulo de la base la clave,
+- **[40:00]** es Simple, no, no, no, no, no,
+- **[40:03]** si, se han secretario esa, ok, no, no, no, no, si, si, si, si, si, si, si
+- **[40:05]** Ok, muchas gracias.
+- **[40:07]** Vamos a ir a deschargar el concurso, ¿sí?
+- **[41:05]** Con un cilera y trinta de un cilero, porque es modo de explicarle con un cilera.
+- **[41:11]** No vamos a poder grabar, ya.
+- **[41:15]** Entonces, tal manera le voy a compartir ustedes en el ir para que se lo no.
+- **[41:27]** Vamos a tener cosas, voy a vivir en el mensaje.
+- **[41:30]** El compuser, el perexar, el premayar y el dimedres de meterbe.
+- **[41:34]** Esto va a dar la acceder.
+- **[41:36]** Esta la mostra es un modo emocional.
+- **[41:38]** Entonces, el perexar es en el mensaje.
+- **[41:42]** En el things.
+- **[41:45]** El perexar es el perexar.
+- **[41:56]** El perexar es una verin, el copkin, el mensaje.
+- **[42:00]** Es una verin, el mensaje.
+- **[42:08]** Para mí, el compuser, el puso del dimedres.
+- **[43:33]** No paramos el caminado de aquí.
+- **[43:35]** Oye, ahora vamos a ver instalar con el puse.
+- **[43:43]** Vamos a tener ingetti.
+- **[43:56]** Y ahora fue la página de compuser.
+- **[45:09]** Gicar, pero bueno aquí aquí está aquí este.
+- **[45:14]** Compuser, compuser,
+- **[45:18]** el premayar que tengo yo.
+- **[45:20]** No envió el que tengo.
+- **[45:22]** Este es un compuso para el brapito.
+- **[45:25]** Y ese es lo voy a enviar.
+- **[45:47]** Es que está de compuser.
+- **[45:50]** Este compo hay ese bloqueo, pero que tiene contenido, no permití.
+- **[45:54]** Yo sé en mí.
+- **[45:56]** Péramos con en mí a compuser.
+- **[46:02]** Desde que me lo busquen a ella,
+- **[46:03]** el compuser de generalizar en el gini.
+- **[46:06]** Vamos a enviar el compuser.
+- **[46:10]** Desde que me salan.
+- **[46:18]** Si no me van.
+- **[46:20]** Si no, no se van a venir a ella.
+- **[46:23]** Vía, aquí está hasta el aire.
+- **[46:43]** Me voy a montar la dirección de laía, aquí en el tín.
+- **[46:47]** Pues te mueve permítio.
+- **[46:49]** De el chagiti.
+- **[46:52]** Ve a leer.
+- **[46:53]** Realmente, a ver si lo puedo dejará de compuser de ahí,
+- **[46:55]** por favor.
+- **[46:56]** Tiene que poder.
+- **[46:58]** Ahí.
+- **[46:59]** Vía, si le puede cerrar.
+- **[47:00]** Sí.
+- **[47:07]** No.
+- **[47:09]** Tiene que cerrar, por favor.
+- **[47:11]** Para acá ahí.
+- **[47:12]** Sí.
+- **[47:13]** Sí.
+- **[47:14]** Yo le provee tres, cuatro veces.
+- **[47:16]** Sí.
+- **[47:17]** Estrada.
+- **[47:18]** Perfecto.
+- **[47:19]** Lo mismo le compuso.
+- **[47:32]** Setá lo copia dentro de la carpeta de su proyecto.
+- **[47:36]** En este caso, en la carpeta con el que estamos trabajando.
+- **[47:39]** En la unidad sea.
+- **[47:42]** Le da una actúa de los 80.
+- **[47:46]** C?
+- **[48:34]** En los 80, APD.
+- **[48:35]** Es un acto del contrario.
+- **[48:43]** Voy a encontrar un acto en la carpeta.
+- **[48:45]** Aquí no hay tiempo.
+- **[48:47]** Entonces, твор siempre.
+- **[48:49]** Si estamos presentando el interiador.
+- **[48:51]** Voy a virar, voy a virar.
+- **[48:55]** 確s, voy a virar.
+- **[48:56]** Voy a virar.
+- **[48:57]** Voy a virar.
+- **[49:00]** Voy a virar.
+- **[49:02]** Voy a virar.
+- **[49:04]** Voy a virar.
+- **[49:06]** Voy a virar.
+- **[49:08]** Entonces, tenemos ahí, ¿no? De ahí, me voy a que la ruta y voy a instalarle, para esto me
+- **[49:21]** lico en el GSM. En sí, no lo es este mano, como que ejecuta, como mi he entrado, y
+- **[49:43]** que podemos ser, para ejecutar hasta ahí, después, bueno, no sé cómo esté. Y ya
+- **[49:55]** escribimos ahí, aquí en que no sé tú, con un puse de tu, con puse de tu, con puse de
+- **[50:09]** tu, con puse de tu, con rice, ahí, esa es me sabe que sabe salir, con puse de tu,
+- **[50:21]** es, ve así le sale de esta, si sabe salir, que no lo hay en el proyecto, lo copio, para
+- **[50:29]** que se está en la que le había, para que me haga caso el otro, no, y le pongo el
+- **[50:33]** político el nombre, no reconoce el comán, entonces ahí, no le ha puesto un res, el
+- **[50:40]** como el poble shell, otro más fuerte, porque el poble shell, el poble comítera,
+- **[50:50]** y un por el amor, de cómo ejecutar lo a este aquí, parece que vamos a ver que hay
+- **[50:57]** un poco de aplicación, también mal, por aquí, por aquí, vamos con un go, instale
+- **[51:13]** para todos los usuarios, monta la la aquí, si, que se mueve aquí, propície mólico,
+- **[51:23]** vamos mal, que estoy en la notabilación en el que hay, pero puede ver que está en la
+- **[51:26]** noche, es lo apoyador, bueno, aquí vamos a ser en calar, como yo lo tengo en calar,
+- **[51:34]** aquí es importante seleccionar la ruta del PHP, ya en trozca aquí,
+- **[51:43]** ustedes seleccionan la carpeta y de clic, donde se va a instalar, hasta ahí veamos,
+- **[51:49]** si les ejecuto a la ecuete, me verlo todo no lo voy con tanta ley, no sé si le habrá
+- **[51:55]** entrado, porque tiene el apreciito un poquito más del dios, pues tenemos que tener
+- **[51:59]** la clara, porque si no le hacemos bien, no vamos a poder este, sí, sí, instalo, sí,
+- **[52:09]** es lo que, ya, pero escucha, pero pasa que voy a ser en el poquito ahí, porque
+- **[52:14]** he apido una ruta, una carpeta y creemos, quita la en la unidad, en la unidad, donde
+- **[52:20]** está instalado, es exactamente, yo te lizo mante, entonces, directamente, la
+- **[52:28]** ya es perfecto, el mante, en Bing, en Bing, en donde está los binarios,
+- **[52:33]** de ahí, directamente, el PHP, pues, cojo la versión, sí, sí, no, no sé,
+- **[52:45]** aquí, que voy a tener instalado, sí, tu selección de la carpeta y ese no, y de
+- **[52:50]** que le vamos aquí, pues aquí yo perfecto, aquí, es coca, de caso ya me sale, porque
+- **[53:00]** como yo le instalo nada, no me parece que se me dañe lo que, lo me instalo, en la
+- **[53:07]** semi, como ya sabe, te recuerdo la ruta aquí, sí, entonces aquí, este, la clara, señalar
+- **[53:14]** con tu accent en este caso, son el buen donación BX, en el que está en
+- **[53:17]** centro de Sánco hasta que tiene el mar al otro ahí, tiene que signar
+- **[53:20]** con tu accent en que está trabajado, ya, bien lo que es bien hasta ahí,
+- **[53:28]** no, ununito de clara, uno es que queriera poner tu pepperil de
+- **[53:38]** pared, y se cree, porque es en la clara, si, si, si ya nada más mal eso,
+- **[53:42]** uno va a funcionar, ahí, ahí te voy, pero que bien, y ni a conseguir
+- **[55:30]** la versión de PCHP, instalo, como se instra en la total opusión de la hemoratía.
+- **[55:40]** Ya, listo, a seguir pregos, correcto, sin trabajo, sin trabajo, sin trabajo, sin trabajo,
+- **[55:51]** es la clave, es la clave. Ahora vamos a ver cómo puso en el mujer, que recién tienes,
+- **[55:57]** a través de por ser, lo mismo al semede, como ya ha pintado, me voy a la calpete, el proyeque,
+- **[56:12]** los puntos, la no hay quedos, están, se vea chépedos, y ahí se vea este rey, esto se
+- **[56:24]** vendieron, el gifón, puede ser un reino verde. Ahora sí, ya sabemos que hay con
+- **[56:37]** cosas, por lo menos, ya tenemos todo, sí, o sea, sabemos que está instalado la versión,
+- **[56:46]** ¿sí? Perfecto, entonces, como ya está eso, ahora voy a decirle que requiere dentro
+- **[56:55]** de la carpeta, lo manda por el día de la vez que esté comando, dentro de la carpeta de
+- **[57:05]** otroierto con riquele, si, P.A. A.P.A. A.P.ela.
+- **[57:36]** Te mando, P.A.S.P.A. La x, P.A.S.P.A.A. O sea, que se crea, pero hay que considerar, pero no, no hay
+- **[57:53]** bueno, no salió un error, el que jugué a la tarra de pegas, aquí,
+- **[57:59]** bien, ahora el vento, ahora aquí creado, no tengo vendor, sí, aquí está
+- **[58:09]** dar el vendor, copiar el vendor, puede que lugar, es parte de un
+- **[58:16]** dimental, no tengo un dimental, no tengo un tín, aquí,
+- **[58:20]** vea el cheque, pero no hay vero, es que no es de cidadana,
+- **[58:24]** veamos que vamos a poner la idea, que es el que pasa,
+- **[58:34]** el la de de diente de la yal, está creando,
+- **[58:42]** mira, se ve dentro de la capeta, ahí salió,
+- **[58:50]** hay que inserirme, aquí se actualizándos, sí, ya es
+- **[58:55]** claro que es lo cheque de la yal, ya están los confusos
+- **[58:58]** los locos, ya. Hasta ahí veamos cómo no va.
+- **[59:04]** Como han dicho, ¿verdad? Es el instalo estado totalmente.
+- **[59:38]** Dentro de salud pete, putele, ¿no?
+- **[59:46]** Puedes vivir a mí, no se hable interno.
+- **[59:48]** El instalo, el instalo te la atrejo.
+- **[59:49]** Puedes tener todo lo que me salió,
+- **[59:51]** doblóan, pete, se pema el anime,
+- **[59:54]** un archivo, sí, como que hizo problema.
+- **[59:58]** Eso es que está envolviendo.
+- **[61:10]** Entonces, si les instaló el compusa,
+- **[61:12]** si les quedó que experimenta ya,
+- **[61:14]** no les quedó, me salió a la pantalla.
+- **[61:16]** Paya a maillet.
+- **[61:29]** ¿Ingele mando captura para crever?
+- **[61:34]** Ya, en la carpeta que me diría,
+- **[61:36]** ¿cómo pasa la pantalla?
+- **[61:37]** Me diría la solididad, te la puedo ver como algo.
+- **[61:40]** Lo que ya nos está mirando,
+- **[61:43]** y nadie puede decir, no, no,
+- **[61:44]** ya tenga la iniciativa de que,
+- **[61:46]** ¿cómo es que le van haciendo?
+- **[61:47]** Y le aplique en clases,
+- **[61:48]** contiene un mundo de los textos.
+- **[61:51]** Ya, ahí puede presentar para ver.
+- **[61:53]** ¿Listo ingergar?
+- **[62:09]** Ya, le damos con algún día y dir con el.
+- **[62:17]** De ahí, ahí tenemos compusa,
+- **[62:24]** entonces ya, perfecto,
+- **[62:25]** los dos compusos ya están.
+- **[62:26]** Y aquí se te creó la viento.
+- **[62:28]** Si era después, mira,
+- **[62:29]** la bajo dice en viento,
+- **[62:30]** si ves.
+- **[62:31]** Anda te ha tu proyecto en viso en estudiocó
+- **[62:34]** lo tienes de abierco.
+- **[62:35]** No, ahorita, lo voy a abrir.
+- **[62:37]** Abrele para que le veas,
+- **[62:39]** que dentro de viento le está,
+- **[62:40]** dos captupas.
+- **[62:41]** Paya a maillet en maillet,
+- **[62:43]** y aquí otra vez el pés de maillet.
+- **[62:45]** Acá me aprecio un problema,
+- **[62:47]** y es que me presión bien,
+- **[62:48]** porque ayuda a tener instalado.
+- **[62:49]** Y eso es que me salió sin conveniente,
+- **[62:51]** pero ya le voy a revisar,
+- **[62:52]** yo ya,
+- **[62:55]** para que el sederio,
+- **[62:56]** pero ustedes se le creó,
+- **[62:57]** me negra mucho,
+- **[62:58]** y así a los demás,
+- **[62:59]** tiene que pasar el lo mismo,
+- **[63:00]** no.
+- **[63:01]** En cualquier día,
+- **[63:02]** tenía creado.
+- **[63:03]** A mí más fácil,
+- **[63:04]** ahí se me resorte cuando te ha creado,
+- **[63:05]** como yo tengo en la carpeta,
+- **[63:06]** porque no hay que la he programado,
+- **[63:07]** yo,
+- **[63:08]** se descarga,
+- **[63:09]** esa de internet,
+- **[63:10]** y vas a ver lo que estás que hay está.
+- **[63:11]** Y en la que accedemos,
+- **[63:12]** por medio de COVID y por medio de servicio
+- **[63:15]** de la gente,
+- **[63:21]** mira,
+- **[63:22]** viendo la peviendo,
+- **[63:23]** perfecto.
+- **[63:24]** Ahí,
+- **[63:25]** ahora he vendo,
+- **[63:26]** ahí a lo que habéis,
+- **[63:27]** anda te habiendo,
+- **[63:29]** pero,
+- **[63:30]** pero,
+- **[63:32]** pero,
+- **[63:33]** sí,
+- **[63:34]** si,
+- **[63:35]** ahora,
+- **[63:36]** ahora,
+- **[63:37]** ahora,
+- **[63:38]** ahora,
+- **[63:39]** ahora,
+- **[63:40]** ahora,
+- **[63:41]** ahora,
+- **[63:42]** ahora,
+- **[63:43]** ahora,
+- **[63:44]** ahora,
+- **[63:45]** ahora,
+- **[63:46]** ahora,
+- **[63:47]** ahora,
+- **[63:48]** ahora,
+- **[63:49]** ahora,
+- **[63:50]** perfecto.
+- **[63:51]** Hasta ahí,
+- **[63:52]** esta murilla,
+- **[63:53]** ya está ya,
+- **[63:54]** ya nos da más o más.
+- **[63:55]** Ahí estamos en caminados,
+- **[63:57]** en clases,
+- **[63:58]** como nos quise veintimo aquí,
+- **[64:00]** tú más,
+- **[64:01]** tengan todos listos hasta ahí,
+- **[64:02]** espero,
+- **[64:03]** y hacemos que el coronavirus se va.
+- **[64:04]** Ya,
+- **[64:05]** lo que le va hacer,
+- **[64:06]** ahora,
+- **[64:07]** ahora,
+- **[64:08]** lo que le va hacer,
+- **[64:09]** ahora,
+- **[64:10]** ahora,
+- **[64:11]** ahora,
+- **[64:12]** ahora,
+- **[64:13]** ahora,
+- **[64:14]** ahora,
+- **[64:16]** ahora,
+- **[64:17]** ahora,
+- **[64:18]** Ahora,
+- **[64:19]** Noch,
+- **[64:20]** ahora.
+- **[64:21]** Ahora,
+- **[64:22]** ahora,
+- **[64:23]** ahora,
+- **[64:24]** ahora,
+- **[64:25]** ahora,
+- **[64:26]** que le estaré de機會 a cualquier
+- **[64:41]** perdiada a un día,
+- **[64:42]** ya vamos en clases.
+- **[64:43]** Ahora,
+- **[64:44]** ahora weiß la���la ahí,
+- **[64:46]** para poder ir en su calicración para que el correu tomado
+- **[64:53]** de la aplicación sigue, que vamos a hacer una aplicación normal.
+- **[64:55]** Que el mismo mensaje está texto y me elguí.
+- **[64:59]** Nada más, importante que lo hayamos probado.
+- **[65:01]** Pero eso le queda la base de tu primer idea es que esto es un cliente
+- **[65:06]** y a lo que eso es de cliente,
+- **[65:09]** ya le vale mensaje que el cliente ha sido registrado correctamente.
+- **[65:13]** Estamos.
+- **[65:16]** Hasta ya vamos a crear ya de hoy.
+- **[65:18]** Vamos a ustedes a varios.
+- **[65:23]** Por mi parte, todo bien tengo que igualar a mi normal.
+- **[65:27]** Allá para darfec�.
+- **[65:28]** Bueno, además, un día, porque también se acabó la hora.
+- **[65:31]** Entonces aquí, yo iguales, vi pendiente de esto para la próxima clase
+- **[65:36]** como este mismo, yo ya avanzo aquí, yo ya.
+- **[65:39]** Plicto jóvenes, muchísimas gracias por las noches.
+- **[65:42]** Y vamos a vamos a la próxima, ¿no?
+- **[65:43]** Paso el día.
+- **[65:45]** Bueno, es una noche, ¿qué tengo en la buena noche?
+- **[65:48]** Y van a ir a pasear.
+- **[65:49]** Igualmente, hasta luego.
+- **[65:51]** Es unita.

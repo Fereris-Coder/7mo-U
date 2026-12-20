@@ -1,0 +1,882 @@
+# Transcripción: Semana_8_-_Clase_1_Consultar_e_Insertar_Registros_con_Web_Service_y_Mysql_App_Moviles-20261216_182849-Grabaci_n_de_la_reuni
+
+- **Duración:** 122.7 min
+
+---
+
+- **[01:17]** y si buenas tardes.
+- **[02:41]** ¿La que te hago la noche?
+- **[02:44]** No, no sé, la que hay muchas, no hay muchas.
+- **[04:32]** Hola, mateo, qué tal, buenas tardes.
+- **[04:40]** Premos un minutito más, y no hayan pensado más.
+- **[05:30]** ¿Qué te hago en las contadas bienvenidos a la clase,
+- **[05:33]** número uno de las semanas.
+- **[05:35]** Pero, ocho,
+- **[05:37]** estamos en unidad de aplicaciones civiles
+- **[05:39]** y la gestión de información,
+- **[05:41]** es una nota mediante web service.
+- **[05:45]** El tema que nos compete es la parte de consulta
+- **[05:48]** e instrucción de registros,
+- **[05:50]** como web services y maya secuela.
+- **[05:53]** El objetivo que se ha planteado por el día de hoy
+- **[05:57]** es el de implementar a una aplicación yónic,
+- **[06:01]** la consulta y registro de datos,
+- **[06:04]** y una base gato maya secuela,
+- **[06:06]** mediante un servicio de acceso,
+- **[06:08]** que a mi hepecciones de un servidor web,
+- **[06:10]** y qué proceses de sus respuestas.
+- **[06:16]** Entonces, la temática del día de hoy,
+- **[06:18]** y, antes de cómo,
+- **[06:19]** no sé, vamos a participar primero
+- **[06:22]** como ya es postumbre en una pizarrita digital.
+- **[06:26]** ¿Dónde se les pregunta si usted conoce
+- **[06:29]** la tarja de ventajas que se tiene
+- **[06:33]** a utilizar un servicio web como tal?
+- **[06:37]** Me voy a pasar el link
+- **[06:41]** para que me ayuden y me colaboren
+- **[06:44]** poniendo sus aportes.
+- **[06:46]** Les pasa el link por el chat de la vida.
+- **[06:48]** Ya me ha dado.
+- **[06:49]** Esto es por favor que me ayuden con sus aportes.
+- **[15:38]** Le hizo perfecto,
+- **[15:39]** gracias por sus aportes.
+- **[15:40]** Entonces, todos los aportes
+- **[15:42]** ustedes colocan mencionar que
+- **[15:44]** las plantajas es el mitad
+- **[15:46]** en la lógica de negocio.
+- **[15:49]** Otro de las ventajas,
+- **[15:51]** que visto que se repiten algunas
+- **[15:53]** personas en la parte de la
+- **[15:56]** la tensión de perder al depender de la red
+- **[16:01]** y también nos vencionan por ahí
+- **[16:04]** los tiempos de respuesta,
+- **[16:07]** también se hace un tratamiento
+- **[16:09]** dependiendo igual de la conexión de la red,
+- **[16:11]** obviamente.
+- **[16:15]** Y por ahí,
+- **[16:16]** con venir a estar en un mencionar
+- **[16:18]** la complejidad.
+- **[16:23]** Estovamos de empezar entonces.
+- **[16:25]** Como le doy indicar del tema del día de hoy,
+- **[16:28]** veis la de consultar en ciertos registros
+- **[16:31]** mediante web service.
+- **[16:34]** Recordando que nosotros ya venimos
+- **[16:36]** trabajando
+- **[16:37]** de mi estructura del proyecto para
+- **[16:39]** poder gestionar la información
+- **[16:42]** con un servicio entre yónic
+- **[16:46]** con la deoria,
+- **[16:47]** aquí te te peculent.
+- **[16:49]** Y hemos hecho algunas poscionalidades
+- **[16:52]** que nos van a permitir
+- **[16:54]** facilitar
+- **[16:57]** la gestión de la información
+- **[16:59]** y despliegue
+- **[17:04]** de los mensajes al usuario
+- **[17:05]** conta.
+- **[17:06]** Entonces vamos a ver
+- **[17:09]** el flujo de la aplicación
+- **[17:10]** el inicio de sesión
+- **[17:11]** de mensajes al usuario
+- **[17:12]** consultar y listar
+- **[17:13]** los contactos
+- **[17:14]** dentro de una lista.
+- **[17:15]** Entonces,
+- **[17:18]** el objetivo y ese
+- **[17:19]** ve indicado.
+- **[17:20]** Entonces,
+- **[17:21]** vamos a empezar
+- **[17:22]** con el
+- **[17:24]** login que ya estaba
+- **[17:25]** prácticamente desarrollado
+- **[17:29]** ahí estamos.
+- **[17:30]** Vamos a hacer
+- **[17:31]** el listar
+- **[17:32]** contactos.
+- **[17:33]** Entonces,
+- **[17:34]** es uno de los que nos
+- **[17:35]** va a permitir
+- **[17:36]** obtener toda
+- **[17:37]** la información
+- **[17:40]** de los contactos que tenga
+- **[17:41]** almacenades a persona.
+- **[17:43]** Vamos a hacer
+- **[17:44]** también el
+- **[17:46]** perdón.
+- **[17:49]** Vamos a hacer
+- **[17:50]** el nuevo
+- **[17:51]** contacto,
+- **[17:52]** vamos a insertar
+- **[17:53]** un nuevo contacto
+- **[17:54]** para poder hacer
+- **[17:56]** el inserto
+- **[17:57]** como tal.
+- **[18:02]** Bueno,
+- **[18:03]** el formador de la inicio de sesión
+- **[18:04]** y a lo teníamos
+- **[18:05]** establecido.
+- **[18:06]** Teníamos
+- **[18:07]** hecho también
+- **[18:08]** un trailer general.
+- **[18:10]** Aquí,
+- **[18:11]** una idea positiva
+- **[18:12]** está colocado
+- **[18:13]** un trailer,
+- **[18:14]** un loading
+- **[18:15]** perdón.
+- **[18:16]** Solo para
+- **[18:17]** esta
+- **[18:18]** página,
+- **[18:19]** pero nosotros ya
+- **[18:20]** lo habíamos
+- **[18:21]** generado
+- **[18:22]** dentro del
+- **[18:23]** pos para poder
+- **[18:24]** gestionarlo y
+- **[18:25]** que se muestra
+- **[18:26]** en todas las
+- **[18:27]** peticiones.
+- **[18:28]** Igual manera
+- **[18:29]** se estableció
+- **[18:30]** cómo se envía
+- **[18:31]** y se recibe
+- **[18:32]** la información
+- **[18:33]** a través del
+- **[18:35]** servicio del pos.
+- **[18:37]** Y cómo
+- **[18:38]** la redirección
+- **[18:39]** de la persona
+- **[18:40]** en base a lo que devuelve
+- **[18:42]** el
+- **[18:43]** PHP.
+- **[18:44]** En ejemplo
+- **[18:45]** de la idea positiva
+- **[18:46]** tengo generado
+- **[18:47]** una raíz.
+- **[18:48]** Sí,
+- **[18:49]** por eso está
+- **[18:50]** persona
+- **[18:51]** de la posición
+- **[18:52]** 0.2,
+- **[18:53]** porque es el
+- **[18:54]** genero
+- **[18:55]** como una raíz
+- **[18:56]** para este ejemplo.
+- **[18:57]** Igual manera
+- **[18:58]** teníamos
+- **[18:59]** y a generado
+- **[19:00]** y gestionado
+- **[19:01]** en todas
+- **[19:02]** para
+- **[19:03]** mostrar un mensaje
+- **[19:04]** simplemente
+- **[19:05]** llamarlo
+- **[19:06]** y no a tener
+- **[19:07]** estar estructurando
+- **[19:08]** creando toda
+- **[19:09]** la
+- **[19:11]** todo lo necesario
+- **[19:12]** para mostrar
+- **[19:13]** un mensaje.
+- **[19:14]** Ahora
+- **[19:17]** nosotros vamos a
+- **[19:18]** hacer
+- **[19:19]** y a esta página
+- **[19:20]** contactos
+- **[19:21]** 5.7.
+- **[19:22]** donde
+- **[19:23]** generaremos
+- **[19:24]** nosotros
+- **[19:26]** un
+- **[19:27]** listado
+- **[19:28]** de
+- **[19:29]** los contactos
+- **[19:30]** de la persona
+- **[19:31]** que haya iniciado
+- **[19:32]** sesión
+- **[19:33]** en el planeta.
+- **[19:35]** Entonces,
+- **[19:36]** ahí vamos a generar
+- **[19:37]** que,
+- **[19:38]** si vimos anteriormente,
+- **[19:40]** vamos a mostrar
+- **[19:41]** la información
+- **[19:43]** y por el momento
+- **[19:44]** generaremos
+- **[19:45]** una lista simple.
+- **[19:48]** Para la próxima clase,
+- **[19:50]** cambiaremos
+- **[19:51]** el tipo de lista
+- **[19:52]** para poder
+- **[19:53]** hacer las
+- **[19:54]** opciones
+- **[19:55]** de editar
+- **[19:56]** y eliminar.
+- **[19:58]** Entonces,
+- **[19:59]** también
+- **[20:00]** visualizaremos
+- **[20:02]** el método
+- **[20:03]** y un view
+- **[20:05]** que enter
+- **[20:06]** para poder
+- **[20:08]** restable
+- **[20:10]** ser
+- **[20:11]** un pergón
+- **[20:12]** establecer
+- **[20:14]** lo que nos esito
+- **[20:15]** y demostrar cuando
+- **[20:16]** se generé
+- **[20:17]** la vista
+- **[20:18]** como tal.
+- **[20:19]** Y generaremos
+- **[20:20]** el contacto
+- **[20:21]** paya HTML
+- **[20:22]** con todo lo necesario
+- **[20:23]** para poder
+- **[20:24]** y
+- **[20:25]** guardarlo
+- **[20:27]** o insertar
+- **[20:28]** un nuevo registro
+- **[20:29]** en la basez.
+- **[20:31]** También haremos
+- **[20:32]** la validación
+- **[20:33]** del teléfono
+- **[20:34]** y del email
+- **[20:35]** para que no podamos registrar
+- **[20:37]** un teléfono
+- **[20:38]** que ya se encuentra
+- **[20:39]** almacenado
+- **[20:40]** en la basez
+- **[20:41]** al momento
+- **[20:42]** de ser el insert.
+- **[20:43]** Para no tener
+- **[20:45]** contactos duplicados,
+- **[20:46]** no recordando
+- **[20:47]** que estamos haciendo
+- **[20:48]** una agenda
+- **[20:50]** entonces vamos
+- **[20:51]** a evitar
+- **[20:52]** que se duplicen
+- **[20:53]** los contactos
+- **[20:54]** por el número
+- **[20:55]** de teléfono.
+- **[20:57]** Y obviamente
+- **[20:58]** el botón
+- **[20:59]** guardar
+- **[21:00]** queremos con algunas
+- **[21:01]** validaciones
+- **[21:02]** básicas
+- **[21:03]** en mi hermoso de información
+- **[21:05]** al post
+- **[21:06]** y recibiremos
+- **[21:07]** para atrás
+- **[21:08]** a nuestros
+- **[21:09]** y de 16 años
+- **[21:10]** de otra página.
+- **[21:14]** Entonces vamos a trabajar
+- **[21:16]** con algunos
+- **[21:17]** eventos
+- **[21:18]** dentro del ciclo de vida
+- **[21:19]** de una página
+- **[21:20]** dentro de yónic.
+- **[21:22]** Y dentro de estos
+- **[21:24]** estaríamos
+- **[21:25]** nosotros enfocándonos
+- **[21:26]** el genit
+- **[21:27]** que estudiamos
+- **[21:29]** utilizado
+- **[21:30]** que este ejecuta
+- **[21:32]** una sola vez
+- **[21:33]** al crear la página
+- **[21:37]** tenemos el yón view
+- **[21:39]** dentro
+- **[21:40]** que este es
+- **[21:41]** cada vez
+- **[21:42]** que la página
+- **[21:43]** aparece cada vez
+- **[21:44]** que se muestra.
+- **[21:45]** Entonces este
+- **[21:46]** por ejemplo vamos
+- **[21:47]** utilizar
+- **[21:48]** para recargar
+- **[21:49]** la lista
+- **[21:50]** para cuando hagamos
+- **[21:52]** una eliminación
+- **[21:53]** de un registro
+- **[21:54]** naturalización
+- **[21:55]** en registro
+- **[21:56]** o la creación
+- **[21:57]** de un nuevo contacto
+- **[21:58]** haremos una función
+- **[21:59]** dentro del yón view
+- **[22:00]** y el enter
+- **[22:01]** para que se
+- **[22:02]** refresque
+- **[22:03]** recargue
+- **[22:04]** la lista
+- **[22:05]** del yón view
+- **[22:08]** y el enter
+- **[22:09]** en este igual
+- **[22:10]** es un evento
+- **[22:11]** que se ejecuta
+- **[22:12]** cuando termina
+- **[22:13]** la animación de entrada
+- **[22:14]** y podríamos
+- **[22:15]** hacer
+- **[22:16]** como para
+- **[22:17]** mandar el foco
+- **[22:18]** a un campo
+- **[22:19]** específico
+- **[22:20]** del formulario
+- **[22:22]** y tenemos el yón
+- **[22:23]** view
+- **[22:24]** el ybé
+- **[22:25]** que es el que
+- **[22:26]** se ejecuta
+- **[22:27]** antes
+- **[22:28]** de salir de la página
+- **[22:29]** más o menos
+- **[22:30]** como el onblue
+- **[22:31]** o el
+- **[22:33]** los focos
+- **[22:37]** los vamos a gestionar
+- **[22:39]** dentro
+- **[22:40]** de la aplicación
+- **[22:42]** en diferentes momentos
+- **[22:44]** no es que en todas las páginas
+- **[22:45]** vamos a utilizar todos
+- **[22:46]** estos rentos
+- **[22:48]** sino que en diferentes páginas
+- **[22:49]** en diferentes momentos
+- **[22:50]** los estaremos
+- **[22:52]** llamando
+- **[22:53]** y los estaremos
+- **[22:54]** utilizando
+- **[22:58]** el recupero
+- **[22:59]** hoy
+- **[23:00]** vamos a utilizarlo
+- **[23:01]** perdón
+- **[23:02]** vamos a generarlo
+- **[23:03]** dentro de un modali
+- **[23:04]** con la finalidad
+- **[23:06]** de
+- **[23:07]** alternar
+- **[23:08]** en las diferentes herramientas
+- **[23:10]** que me da el yónic
+- **[23:11]** y poderles
+- **[23:12]** darle a ustedes
+- **[23:13]** también algunas alternativas
+- **[23:14]** en el llamado
+- **[23:15]** de
+- **[23:16]** mentalities
+- **[23:17]** dentro de
+- **[23:18]** queremos
+- **[23:19]** el modal
+- **[23:20]** oremos
+- **[23:21]** a través de
+- **[23:22]** una apertura
+- **[23:24]** de ese modal
+- **[23:28]** y lo
+- **[23:29]** cargaremos
+- **[23:30]** con una página específica
+- **[23:31]** dentro de ese modal
+- **[23:35]** eso
+- **[23:36]** básicamente
+- **[23:37]** con una
+- **[23:38]** pequeña introducción
+- **[23:39]** de lo que vamos a trabajar
+- **[23:40]** y lo que nos ha recibido
+- **[23:41]** nos a la práctica
+- **[23:43]** que es lo que nos interesa
+- **[23:44]** nosotros
+- **[23:45]** Entonces
+- **[23:47]** me permité
+- **[23:48]** voy a abrir
+- **[23:49]** visual estudios
+- **[23:51]** para empezar
+- **[23:52]** con la parte del desarrollo
+- **[24:04]** entonces
+- **[24:05]** con Visual Studio
+- **[24:09]** vamos a abrir el proyecto
+- **[24:13]** vamos a
+- **[24:22]** ir en proyectos yónic
+- **[24:26]** perfecto
+- **[24:27]** así que voy ingresar en agenda. Y voy a establecer un gimmick ser para acordar
+- **[24:36]** a los dos a dónde estaban. No se olviden de alzar el servicio del XMPP para poder
+- **[24:43]** utilizar el web service y la baseats. Entonces aquí tenemos aplicación cita. Ahora
+- **[25:17]** lo que voy a hacer es abrir la baseats porque no me acuerdo cual era. Dos datos de inicio
+- **[25:24]** de sesión. Le voy a agenda personal y aquí tenemos. Entonces está con mis seguros y
+- **[25:39]** la clave 1-2-3. Lo colocaron. Lo teníamos de cargando y ya nos desplegaban hacia el
+- **[25:56]** mismo. Hasta ahí teníamos nosotros desarrollado. Entonces vamos ahora a trasladarnos este
+- **[26:08]** menú y va a hacer el que va a mostrar el listado de los contactos de la persona que inició
+- **[26:16]** de sesión. Entonces vamos nosotros a ver cómo quedó el paso del home que de ahí lo
+- **[26:29]** login hacia el mundo. Entonces, un minutito por favor. Entonces, como estamos diciendo,
+- **[27:27]** tenemos el login, como el login nosotros hicimos el envío de datos. Me da la acción que era
+- **[27:37]** una variable en el usuario travel y clave travel. Y este seguiva a persona. Pechipen. Y a través
+- **[27:47]** del método login me consultaba en la baseats y este me respondía con un estado 2 false. Y el código
+- **[27:54]** de la persona en el caso de que encuentro un mensaje que digo usuario clave incorrecto en el
+- **[27:58]** caso de que no encuentro. Hasta ahí estamos. Y nosotros con ese persona con ese código perdón
+- **[28:07]** que me devuelve el pechipen. Creamos una variable de sesión que se llama barcos persona. Y
+- **[28:13]** redireccionamos al menú para que en este se cargue ya la información. Entonces, ¿qué vamos
+- **[28:25]** a hacer? ¿verto un reticle? Perdón. Entonces, ¿qué vamos a hacer? Vamos nosotros ahora a coger
+- **[28:47]** ese código de persona para nosotros en base a ese código, cargar la información de la persona
+- **[29:02]** que inició eseión y los contactos de la persona que inició eseión. Entonces, ¿vávono nosotros
+- **[29:13]** ahora? Al contactos. En el contactos nosotros vamos a ir gestionando la información. Entonces,
+- **[29:23]** vamos a contactos contactos pechipen. Aquí, primero. Entonces, aquí en contactos vamos a empezar
+- **[29:37]** a nosotros primero, definiendo en la función y un view wheel enter. Entonces, una 5 y un
+- **[29:56]** y ahí me asoma. No. Y un view de wheel enter. Entonces, en este, yo voy a hacer primero
+- **[30:07]** a recoger el valor que en bien el semeno. Entonces, voy a poner aquí una especie de
+- **[30:13]** micod. Entonces, el igual que a White, es punto A, en el video de algo. Me voy a
+- **[30:25]** importar el servicio. Entonces, esto es servicio que esto va. Y el acceso es servicio.
+- **[30:38]** Y de declarar en el constructor, una public servicio, los puntos, las asesas.
+- **[30:48]** Servicio. Todas así, de mis puntos, servicio, punto, get, punto, obtener el sesión.
+- **[31:07]** Él le digo de quién quiero obtener el sesión, del nombre de la variable que le creamos
+- **[31:12]** acá, en este caso era, con el personal. De el personal. Y yo tengo que almacenar esa información.
+- **[31:21]** Entonces, en coz, o en código ponga un código personal, como un código personal, y a tengo
+- **[31:30]** almacenado, el código de la persona que inició sesión. Ahora, qué voy a hacer? Voy a hacer que me
+- **[31:44]** liste los contactos de esa persona. Aquí mismo. Y entonces, voy a escribir una constante
+- **[31:52]** de datos para envial información al, voy a avisar en este caso. Aquí le voy a decir acción
+- **[32:02]** dos puntos, el contactos. El contactos. Y que más necesito envial, necesito envial el código de la
+- **[32:16]** persona. Todas las personas, los puntos, todo es digo a persona. Y es punto a código
+- **[32:30]** personal. Aná está aquí del otro mismo, pero con algo personal. Una vez que tengo armado
+- **[32:44]** los datos que voy a enviar, voy a enviar información, dispunto, servicio, punto, os datan
+- **[33:01]** que quieren ver los datos. Y me suscribí. Esa suscripción me va a dar una respuesta. Y
+- **[33:16]** esa va a ser de cualquier tipo. En todo lo pregunta. Yo desde el BHP voy a enviar siempre
+- **[33:30]** un estado, si es que el estado es tru, voy a hacer una cosa, caso contrario, voy a hacer
+- **[33:38]** otra cosa. Entonces, que el estado es tru, y yo necesito recibir una raíz que me va a
+- **[33:47]** venir desde allá con todos los contactos de la persona que inició sesión. Entonces,
+- **[33:52]** yo necesito una variable, donde voy a recibir todo eso. Entonces aquí voy a venir una
+- **[33:59]** tijame contactos, dos puntos en y, y le digo que va a ser una magriz, contactos, dos puntos
+- **[34:15]** en y. Porchetes, igual a Corechets, como estoy aclarando el amantriz como tarde. Entonces,
+- **[34:22]** ahora si en ese contactos puedo recibir yo, todo de la raíz que viene desde el HP.
+- **[34:29]** Disponto contactos, es igual al res, punto, y allá digamos que voy a enviar una variable
+- **[34:36]** que se llama datos. Esa no me acuerda si tenemos posto datos, como le teníamos puesto.
+- **[34:42]** Y caso contrario, si es que no hay ningún contacto de esa persona, disponto, es servicio,
+- **[34:53]** nuestra mensaje, y le voy a enviar que diga, no existen con los textos. Ya. Entonces,
+- **[35:12]** ahí estaría haciendo algo bastante sencillito para consultar la información y mostrarla.
+- **[35:19]** Esta, le va a poder en una sola línea para, esto puede haber todo. Como no están
+- **[35:27]** muchas variables. Ahí estamos. Ahí estamos. Ahí estamos.
+- **[35:37]** En el enje, en un inje, en un inje, en un le voy a utilizar aquí, así que le va a volar.
+- **[35:40]** Y le voy a lo implementar en un inje para que no me derror porque si no me evo derros, listo.
+- **[35:54]** A él es a espera por favor, si es que alguien está copiando que sería bueno.
+- **[35:59]** Se veintienes alguna duda, me pregunta por favor. Nadie.
+- **[36:11]** Inje, bueno, las noches, no, no, mi, más bien era que quería ver que liberaría el
+- **[36:16]** importo de la primera línea nada más. Pero, luego hay que toigre.
+- **[36:19]** Yo solo lo acceso, servicio, Luis.
+- **[36:22]** Hay, también, bien, bien, bien.
+- **[36:24]** El servicio. Ya, gracias, dice.
+- **[36:27]** Ah, de nada. Entonces, con esto, vamos a hacer que ni bien se cargue la página de,
+- **[36:44]** o sea, ingresa de login, se pasa la siguiente página. Y ya va a cargarse
+- **[36:51]** automáticamente listado. Claro que todavía no cargamos, no recién estamos
+- **[36:54]** haciendo el proceso. Pero la idea es de eso, ¿no?
+- **[36:59]** Ahora, ya hicimos el Ion View, Will Tenter, que como pudieron ver,
+- **[37:03]** este se llama cada vez que se muestre la página.
+- **[37:10]** Porque no hicimos en el enje y o minute, alguien me puede decir, porque no
+- **[37:22]** pusimos todo este código de que se cargue la lista, en el enje y o
+- **[37:27]** minute. Bueno, principalmente, ¿por qué? El enje y el enje y el enje se lo
+- **[37:45]** se ejecuta la primera vez que se llama, o se construye en la lista.
+- **[37:49]** Entonces, si yo le hallegamos la primera vez, la segunda vez que lo vuelva a
+- **[37:54]** mostrar, ya no se ve ejecuta. Por eso, eso. Aquí recién estamos con la
+- **[38:08]** parte del contactosospech.ts. Tenemos que ir a ver si es que teníamos el
+- **[38:15]** contactos en el web service, recordando que estamos utilizando el mismo
+- **[38:19]** web service que construimos para la aplicación en Android. Estamos utilizando
+- **[38:25]** el mismo íctono listo con un tímo en dos. Entonces, vamos viendo el PHP.
+- **[41:24]** Dice que es el contactos. Persona PHP, el mismo del contactos no tenemos
+- **[41:34]** el contactos. Entonces, vamos a crear el contactos y os acción el contactos.
+- **[41:53]** Persona, la misma persona. Se me dice, ¿se? Sona, hacer un resumced, igual
+- **[42:17]** manera. A través de persona, voy a llamar un método que se le ha
+- **[42:22]** metido, consultar algo de hacer, ya y si me le puedo. Vamos a hacerle ese
+- **[42:28]** persona. No debería estar entonces en el. Se le se contacto. Dejen ver en
+- **[42:42]** web services que está ahí. ¿Cómo estamos de algo
+- **[42:59]** service estamos ingresando? A tu vez es 26. Ahí no te vi de hecho, se le es contacto.
+- **[43:15]** Ar, voy a duplicar este寫 de personas rápidas para hacer el de contacto. ¿Ustedes me
+- **[43:26]** haguino que sí tienen hecho? Exacto. Y vamos a hacer aquí el contacto. Este caso,
+- **[43:43]** este se va a llamar si el de ese contacto. Y voy a ser un consultar. Este es lo
+- **[44:01]** y me voy a copiar. Y este sí llamar con consultar por persona. De aquí que voy a
+- **[44:14]** recibir, el podcast persona. Aquí voy a ser un selecto disco from contacto. No me
+- **[44:26]** colorsis que es contacto. Vamos a ver si todos están las ciertos contactos. Persona
+- **[44:47]** con persona. Bueno, persona y un bajo, todo y un bajo persona. Ecriga con
+- **[45:09]** persona. Y me retorne les listo. Hay hecho el consultar contactos y filtrado por el
+- **[45:17]** código de la persona. Para así me voy a consultar persona. Y lo voy a llamar en persona
+- **[45:24]** por el momento. Este voy a ponerle en Europa pero y apps. Entonces, te va a ser contacto.
+- **[45:34]** Este sería contacto. Tiene ese contacto. Y tendría que importar la cargiva el contacto.
+- **[45:48]** Un contacto listo. Ahora sí, con el contacto. Y voy a utilizar el consultar
+- **[46:07]** por el zona en Europa. Y aquí en vivo, lo que viene desde el Android, en
+- **[46:26]** todo el y un bajo, a ver el zona. Codió un bajo, pero es una gran. En mi
+- **[46:32]** el mejor, pero yo bajo persona. Entonces, qué agua aquí. Yo necesito enviar toda
+- **[46:50]** una primera y todo. Vamos a hacer relief. Para las veces que tiene registros, me dice
+- **[46:56]** cuelen un troubles. En ese, yo lo que sé, yo lo he hecho respuestas. Los que pasan
+- **[47:21]** si el RSM, es mayor que cero. Aquí voy a normalar respuesta. Y aquí dije que me envía,
+- **[47:41]** como dije que me envía datos, datos, datos, datos, datos, en milores. Entonces, aquí
+- **[48:07]** tengo hecho el contactos. En el cual estoy armando en Jason que va con el estado y en datos
+- **[48:13]** va a armar el RSM. Ahora, el RSM me podrá enviar así con mejor dicho, podrayos,
+- **[48:21]** recibí lo así directamente. Yo pieno. No, no puedo yo mandar lo directamente. Sí, yo tengo
+- **[48:40]** que con que me lo unar en un rai para que se rai vaya con un rai. En el Jason, si no
+- **[48:50]** me va a ir así. Entonces, qué voy a hacer. Entonces, aquí en el maíz, se cuelen un
+- **[48:57]** troubles después ya derecho. Si es que tiene, no tiene registros. Yo voy a dejar armar una variable
+- **[49:06]** que será que es el armar datos, que va a hacer el tiempo rai y voy a recorrer. Resulte
+- **[49:19]** para armar ese datos, le quiero hacer un white. Entonces, fila, va a hacer igual
+- **[49:29]** a la maíz de cruel. Y ve, ya soc, del RSM. Y aquí voy creando las cinas y los datos va
+- **[49:41]** a hacer igual a la fila que sale de leer es a la fila que se le le ves. Cuando acaba de
+- **[49:50]** recorrer todas las cinas, ahí sí, yo envio. Tats. Y ahí sí, voy a poder recibir en el
+- **[50:00]** otro lado. Ya, imagino que estoy ahora teniendo. Si no me avisan para esperar. Entonces,
+- **[50:16]** tengo ya hecho, y a pefortó, me falta los respostecan. Estado falso. Y aquí le unirse a
+- **[50:32]** crema. Existe, te voy a definir dos listo. En total, el pHP. Ahora, está correcto, que yo
+- **[50:53]** tenga, le está listar contactos. En esta página que estaba enfocando a me directamente a
+- **[50:59]** persona, les preguntó. Yo no sé si hay alguien conmido, ya se fueron de periodos. Yo pienso
+- **[51:17]** que no, porque recordemos que cada clase tiene la separación de responsabilidades. Entonces,
+- **[51:23]** tiene que dedicarse a una clase específica que sea contacto, ya persona HP, espada, una cosa.
+- **[51:32]** Ya, muy bien, Antonio. Y como haríamos acá en el acceso para tener dos servicios y saber
+- **[51:42]** la cual es bien, porque tengo que mía la persona o a contacto. Si esto. ¿Qué hace te ocurre?
+- **[51:52]** Yo digo, al te va a ir el agua irrele para que esté dirigido a ver a contacto HP, pero también
+- **[52:06]** mantenio evidentemente viola para ingresar con la cuenta. Y a pero, tendría que hacer
+- **[52:14]** el rumpo para, para el rumpo para el aeropuropos para el aeropuropos para el aeropuropos para el aeropuropos
+- **[52:19]** para el aeropuropos. Este acusio de hoy es amarillo.
+- **[52:23]** Entonces, no lo sé, está bien, está perfecto. Lo hacer una variable que se va a ser
+- **[52:30]** el aeropuropos de persona. Y una, una variable que se va a llamar, se va a ser contacto.
+- **[52:34]** Y aquí va a cobrar el contacto en el hijo, ¿eh? Pero ahora, aquí como se cual
+- **[52:44]** serve el llamar, vamos a cambiar aquí la, el llamado al postata, aparte de pedir el cuerpo,
+- **[52:51]** los datos, aparte de mandar el cargando a true, aquí yo le voy a pedir que me envié
+- **[52:58]** el serve, que me, el bien, en la tabla persona, tabla va a poner aquí, tabla spring.
+- **[53:17]** Ya, aquí voy a preguntar si es que la tabla es igual a la persona. Aquí voy a
+- **[53:36]** aquí voy a crear una variable que se va a llamar serve, serve va a ser igual a ser
+- **[53:44]** una persona, una forma de condolcone, va a ser igual a ser el persona, y solo si es
+- **[53:58]** que en tabla viene contacto, aquí el serve, se podría, serve el contacto, viene con
+- **[54:19]** una servida, aporía haber creado acá dentro de estas dos directamente acá en el
+- **[54:26]** y en el live, bueno, hay varias formas de ser. Ya, entonces, pero ahora en el home page
+- **[54:33]** aquí a mi derrar, porque solo estoy enviando datos, y voy a enviar de aquí y ver
+- **[54:40]** zona, eh, vamos a estaríamos aquí. Ahora acá en el contacto Spanish, estoy enviando
+- **[54:52]** datos, y aquí le voy a decir que voy a contar, entonces, con eso, cuando venga acá,
+- **[55:06]** nada acceso, dice aquí viene contacto, entonces, como viene contacto, si tienes que
+- **[55:11]** ser serve de contacto. Ahora no tengo todavía hecho el serve de contacto, entonces voy a
+- **[55:18]** duplicar el de persona, y en este live voy a llamar contacto, entonces en este contacto, lo único
+- **[55:38]** que voy a tener es el de listar contactos por el momento, todo lo de vez, estoy listando
+- **[55:44]** aplicado el otro, todo nada más se jue, y a entonces en persona, ya no tengo este
+- **[55:53]** contacto, porque esto ya es del otro lado, y aquí en persona, ya no llamo a lo
+- **[55:59]** en ese contacto, porque aquí es específicamente para persona, en esta es específicamente para
+- **[56:05]** contacto, y ahí estaremos todo, ok, hasta el momento, si alguien está que le pongan
+- **[56:14]** alguna parte de mi avisa por favor, si por favor, si por favor, si eso te, si por favor, no, que sí,
+- **[56:27]** estoy, oh, ya cual yo, yo había cambiado el ingeniero, a ver, le creé este serve de
+- **[57:38]** persona, bueno, esto es el serve, es una hora, le puse a ser el persona, a este serve
+- **[57:42]** contacto, aquí en posta, tenemos el bot y el cargando, pero aquí le puse el tabla, y este,
+- **[57:52]** hay a parte aquí estaba dispuntosa, pero porque si es referencia a la variabilidad de
+- **[57:59]** cargada, como, ya no es un archivoto que estoy utilizando, si no es una variabilidad local, ya
+- **[58:04]** acá del método, entonces ya no va a diserber, si no vas a los serve, sí, pero en nosotros,
+- **[58:35]** como Homepage, que le había cambiado, ah, en el Homepage, aquí a lo que mando a datos,
+- **[58:44]** le pongo entre comillas, tengo que mire la variabilidad de persona, para que sepa, que cuando
+- **[58:51]** yo llamo a este, desde este, se vaya al web service de persona, veamos si funciona a tu
+- **[59:30]** del web, o si se daño algo, nunca se sabe, no, pues me voy a traer, y no, y funciona
+- **[59:55]** todavía, me llamo a persona, no, que está correctos, listo entonces, continuamos, vamos
+- **[60:27]** a hora al contactospech.html, que es el que nos falta modificar, entonces aquí vamos
+- **[60:36]** a poner listados de contactos, y voy a borrar todo el contento, y le dejo ese vacío,
+- **[60:47]** nada más, qué voy a hacer aquí, voy a generar una lista, y un listo, ah, y yo tengo que generar
+- **[61:13]** el unito, en más cierto, unito en escada, una de las filas, y unito, ah, y dentro de
+- **[61:21]** ese unito, voy a mandar un etiqueta, y un leivo, y dentro de ese etiqueta voy a mandar
+- **[61:33]** a que se imprima la información de la persona, pero voy a ocupar unas etiquetas HTML,
+- **[61:40]** voy a poder ver, no, en breve, dos puntos, y aquí siempre me río, voy a hacer aquí
+- **[61:50]** un ver, para hacer un sal, todo el niño, y aquí le va a poner ahora, un teléfono,
+- **[61:59]** el teléfono, teléfono, teléfono, y aquí, en primer día, la variable que va a salir,
+- **[62:11]** ah, y tengo listo por el momento, ahora, ¿qué es esto? hacer, necesito que cada item
+- **[62:25]** coja un valor de los que viene de la vacía, dos, un contacto y lo mostro, entonces yo necesito
+- **[62:31]** repetir, es, entonces voy a hacer un for, ah, a roba, por, ah, ahora ya ves, y después
+- **[62:49]** del guionite, si el for ya es, a roba for, de claro, una variable, en este caso va a poner
+- **[62:56]** el fila, o contacto, se acuerdan que contacto será la rai que declaren, donde vio recibo toda
+- **[63:03]** la información del pechipa, dos puntos track y la punto código, ahí estás, entonces
+- **[63:19]** como que dice a lind y se va a hacer el código, entonces fila va a coger cada uno y
+- **[63:24]** lo va a atraer, entonces, ahora sí, y en primer fila, punto nombre, nombre creo que es en
+- **[63:39]** la vacía, entonces no me acuerdo, en contacto como están, no en contacto, o como le armello
+- **[63:47]** en el, en el, en el, en el, en el contacto, no le mando directo, todo está como el nombre
+- **[63:55]** de la, de la, de la, de la vacía, eh, me estoy persiendo en ciertas cosas abiertas, los fila
+- **[64:08]** punto, no me contacto, no, ya catamé, le digo que, en primer, o de la fila punto,
+- **[64:19]** no, no, no, a coger el otro campo, no, un contacto teléfono contacto, teléfono y un bajo
+- **[64:29]** contacto, ya, y con eso debería generarme la información, veamos hipunciado, en el
+- **[64:57]** centrando perfecto, pero no me estoy llamando al evento, porque no me está hecho en mando
+- **[65:07]** levanto, vamos viendo, ahora, primero que viene esa parte si talla y les espero, y ahora
+- **[69:05]** sí veamos que pasa, y desde lo que pasa, dije que fila está por código, pero en la vacía
+- **[69:15]** a tu no hay código, creo, y es contacto, ojalá sea eso, en consolo y en un error, no, en
+- **[69:37]** un error, no, no, no, no, si no, no, no, si no, no vamos, entonces vamos a ver lo que se está
+- **[69:43]** a perlu que no si no, vamos a ver lo que he contato, en acceso, en acceso, en
+- **[70:01]** acceso, en acceso, en acceso, a acceso, la Brendan lo me ay agua a contacto,
+- **[70:09]** ser el tritty de que todas las canas de la canalia se relervo, bueno, acá vamos a mandar
+- **[70:26]** los consoles log a ver si es que está entrando primero, a este a 5, entonces voy a mandar
+- **[70:34]** un console punto log, vamos a dar aquí el número 1, vamos a llamar, con el que está
+- **[70:42]** entrando, acá vamos a mandar el console log, pero y voy en vial, el código para ver si
+- **[70:55]** es que me está llegando el código de persona, y acá voy antes de leaf, voy a mandar
+- **[71:09]** un console punto log, a la vez es que me está llegando la respuesta, voy a poner 3 y
+- **[71:20]** vamos a ver, donde se está quedando, vamos a ir atrás, vamos a los datos, no está
+- **[72:10]** sentrando, más que me está ejecutando el envío, pero si estoy entrando con navegator,
+- **[72:35]** creo que ver el envío y si se se hay ejecutando, ok, es el problema, algo que voy a
+- **[73:26]** encontrar me le puse así en el envío, ya me perteno el envío, tengo el angular core, no hay
+- **[73:40]** este en la mínica, aquí emplemento el mal, es claro, es al de mi alma, no puedo
+- **[74:53]** me rore en el alma, porque ya pasó el oye, si pero si se fijas no me está llamando en ningún
+- **[75:09]** momento de contacto, y si no sé en qué mejor, en el nacenamiento local, las personas
+- **[75:22]** está viendo con uno, aquí está saliendo a los mensajitos, el cuegue, el cuegue es el sí,
+- **[75:33]** a esto era los que generan ahí, bueno, prueba, vamos de nuevo, el persona está llegando
+- **[75:50]** con uno, es que decir que si se me está generando, creo que pasa, en qué me qué ok, creo
+- **[76:34]** que va a ser, vamos lleno, el lini no, vamos, vamos, voy a sacar un tos, al primero voy a
+- **[76:48]** refrescar desde el pente, el repente, pero no me da, bueno, voy a ser una prueba, porque no creo
+- **[77:51]** el aeroma parece que está en el menú, menú, menú, menú, menú, menú, menú, menú,
+- **[78:00]** menú, menú, menú, me programe, ven que hecho tonteras, yo estoy en el menú y estoy y
+- **[78:19]** todo programe contactos, contactos, pey, contactos, pey, a mi la jale, mi aculpan, vamos a mandar
+- **[78:34]** de contactos, hay si, ahí está la este objeto, sale lú, dos, el resto de lo que yo
+- **[79:12]** quería, y pete, pete, pete, pete, pete, pete, pete, pete, pete, pete, pete, pete, pete,
+- **[79:20]** pete, problema es que esta que grande hay en cargando.
+- **[79:24]** Me damos que me está devolviendo, en contacto en la línea 10 y si, trae accese, rayo ofse
+- **[79:31]** dobb, nul, datos que me está devolviendo, no si me está devolviendo, código no, María, chancho, y
+- **[79:41]** Ahora vemos por qué me está dando error que se les cuesta nada más, no si está
+- **[79:54]** me está dando trudas, listo, entonces ahí estamos ok, ahora contactos page que está
+- **[80:02]** haciendo aquí, este ya no necesito, me no vas a dejar el link ahí de repente, veo que
+- **[80:09]** existen trendos, existen trendos, existen trendos, entonces estamos ok, ya, entonces
+- **[80:33]** aquí en res datos en contactos, está ok, debería estar llegando a contactos,
+- **[80:44]** lo que no estamos hablando de nada más, contactos fila contacto, contacto, fila no contacto, fila
+- **[80:57]** no lo va, ahí está ahí, parece que se quedó en esperan, ver por qué está demorado tanto,
+- **[81:26]** eso no me necesito ver, el vas a dejar y ejecutar de nuevo, pero ya me está dando, voy
+- **[81:44]** cerrando todas las que tengo abiertas, y si en el 80, el prescribio no se oran 1, 2, 3,
+- **[81:59]** y si la obsicción, entonces realmente se orríamos, bueno ahí no se por qué se me está
+- **[82:21]** quedando, vamos a ver, no sé si en el acceso, pues si no nos algún código para
+- **[82:31]** retarder, no, no, no, tengo 8000, pero esto es a las que no das respuestas, el cargando,
+- **[82:40]** o sea cargando, ocultar cargando, eso y digamos acá, nuestro cargando, ocultar cargando,
+- **[83:12]** hasta eso vamos a ver, no, pero eso está cargando, y unico, por el enguro, vamos a ver si es que va a la paginita,
+- **[83:18]** que no va a ver otra vez, y aquí ya quiero ver un botón, ahí, vale,
+- **[83:28]** antes no valía, donde está, lleva un falbutón,
+- **[83:39]** este quiero, este botroncito ya que vamos a utilizar para poder poner aquí, el de la agregar contacto,
+- **[83:46]** ya entonces, voy a copiar este código de equip, y lo voy a llevar a mi proyecto,
+- **[83:57]** eso lo voy a poner en contactospeish.70, y lo vamos a poner a carriba en un title, vamos a ver si me deja con el
+- **[84:16]** hoy, ahí está el botóncito, pero lo vamos a poner a calar la derecha, entonces, a botón y un favor,
+- **[84:42]** yo me mostrar atrás, no quiero atrás, quiero adelante, que posto así me todo después del día,
+- **[85:12]** un header, ahí está, y le voy a mandar a la derecha, eso no me cosa como me, pero sí valía,
+- **[85:27]** aquí está,
+- **[85:35]** este quiero flotante, y entonces, estamos tomando todo, está center, pero,
+- **[86:19]** y así es lo que quiero, en este caso, está por indadajo, pero yo quiero poner la carriba en
+- **[86:30]** el discro, es toda la copiola, ahí está abajo, pero yo quiero arriba,
+- **[86:55]** y son tal en vertical top, ahí debería irme para arriba, ahí está, entonces en este botóncito voy a hacer,
+- **[87:08]** para que me llame, y me permita a incertar un nuevo registro, y ahí ya estamos trando, no,
+- **[87:15]** estamos trando los registros que tiene esta persona, entonces aquí en el nuevo, vamos a dar clic en ese,
+- **[87:21]** y me va a adireccionar al nuevo contacto, que es el que yo quiero generar, entonces,
+- **[87:30]** aquí en el nuevo, le voy a decir que cuando de clic en el botóncito, y un favor botón,
+- **[87:39]** pero aquí no hay un evento clic, llame a 9, ese nuevo todavía no lo tenemos creado, no ya lo vamos a crear,
+- **[87:51]** entonces en contactos page.tc, creamos la función nuevo, y vamos de adíis.nav, no aquí no estoy en
+- **[88:07]** app controles, entonces, es si te importar, no comproles, no comproles, no comproles, no comproles,
+- **[88:13]** acá me necesito de crearlo, no obsté, terele, no comproles, esto ya lo saben, no podría lo
+- **[88:25]** agorrar, pido, pido.navc terele.nav, y lo digo que me envía a contacto, que es la página donde yo voy a
+- **[88:40]** guardar mal información, a contacto, que es el que está carrivo, entonces si yo de clic aquí en el nuevo,
+- **[88:50]** debería llamar mi contacto, ahí estamos perfecto, entonces vamos ahora contacto,
+- **[88:58]** en contacto page.tc, voy a quitar todo esto, voy a poner aquí un nuevo contacto y voy a poner
+- **[89:11]** la estructura para ir agregando y poder ir guardando.y bote, vamos a hacer con un
+- **[89:22]** acitemede, exacto, pageitemede, bueno tengo una vez me mucho más esto, entonces el contacto,
+- **[89:41]** que datos no más tengo, y en la vaciada, si antes que me seas hítrico insertas, el contacto no
+- **[89:47]** es la nombre ha pedido teléfono y me el y nada más, el nombre ha pedido teléfono y me el,
+- **[89:52]** Entonces, quería texte nombre y un item, pero también me quiero que yo, ya entonces
+- **[90:30]** texte nombre ha pedido teléfono y me, no me me he pedido teléfono y me que sería lo
+- **[90:54]** que voy a gestionar en el otro lado, ya estoy en contacto, porque este nombre
+- **[91:07]** te parece que se vein, los puntos de estreín es igual a la conmilla comilla, texte apellido,
+- **[91:17]** los puntos de estreín en el name de una campión para que la se vean de un texto con
+- **[91:32]** leo.
+- **[91:42]** Espero que así que es por los drores.
+- **[91:44]** No contacted si no me interesaban, tanto os he visto en full quotes , este texte que
+- **[91:51]** esto. Y a pues pongamos el email de que Steven listo entonces. Aquí vamos a
+- **[92:01]** dar generar un método que diga guardar y ese método guardar lo vamos a
+- **[92:09]** llamar en un botóncito que vamos a poner de igual manera que va a ser un
+- **[92:20]** un botón o los sukses o la que guarda o la generar el clic y este es
+- **[92:39]** mismo que ya me lo guarda. Este guarda y le estamos diciendo que ya me
+- **[92:46]** guarda. Pero aquí el guarda, primero y tom, estamos del servicio, no?
+- **[92:52]** A veces el servicio declaramos en el constructor acceso a dos puntos.
+- **[93:03]** A veces el servicio y con eso ya tengo cayón y para ir armando y lo
+- **[93:12]** que voy a ver, vamos a dar todos la serie igual a un acción dos puntos
+- **[93:23]** nuevo. Este sirve voy a hacer hacia abajo porque va a ir agugras cosas.
+- **[93:35]** Aquí iría nombre, un punto de que este nombre ha pedido, un punto de que este
+- **[93:49]** pérdido. Este es lo que voy a enviar. Entonces, punto de que este teléfono
+- **[93:57]** correo y es punto de que este es lo que voy a enviar. Entonces, punto de
+- **[94:14]** servir y acceso, acceso a servicio, no estamos bien en otros. Sí, servicio, aquí
+- **[94:21]** el proceso. Sí, sí, sí. Entonces, punto de servicio, punto de
+- **[94:33]** dar tan que voy a enviar a los datos, a qué tabla voy a enviar. Este también es
+- **[94:39]** la contacto, punto de suscribir a los puntos en y a los libros.
+- **[94:58]** Y lo que hacemos antes, ¿no? Y el sépto, el tiempo es punto de estado, es
+- **[95:10]** igual a el proyecto, vamos a llamar a servicio, punto de mostrar mensaje y va a venir
+- **[95:21]** un mensaje desde allá mismo, ¿verdad? Es punto, mensaje.
+- **[95:26]** ¿Te va a hacerle qué? Voy a utilizar una control, pero no importa, así que voy
+- **[95:34]** a dejarle todo esto. Y caso contra iría lo mismo, bueno, de riesgo un mensaje y se
+- **[95:41]** quedaría ahí mismo. Y yo, necesito un app control de procesos en la dirección
+- **[95:51]** de miento, un app control, un app control y lo de clav.
+- **[96:00]** Así que, ¿verdad? Serpere de miento. No, no, no, no, no.
+- **[96:07]** Sí, es punto de un app control, lR. Bueno, vamos a ir a �x.
+- **[96:21]** Ahí esta diórdole. No hay tailgordar, la acción nuevo, no me ha peído teléfono
+- **[96:28]** y me. También los variós respectivas. Al Po se le digo que voy en
+- **[96:33]** vieres estos datos, le digo con cual el dirección moera le voy a
+- **[96:37]** a trabajar y recibo la información que me da en cambio el PHP, entonces vamos al contacto
+- **[96:46]** punto PNGP, pero voy a copiar un íser del mundo en el de acá, para no demorar nos
+- **[96:55]** mucho, entonces aquí vamos a crear un contacto, aquí las no le posee, me parece contacto,
+- **[97:17]** tacto, tacto, y aquí me viene el nombre, me viene el apellido, hay algo en mi vida de
+- **[97:39]** enviar, pero el iPhone no, por real, y me falta la persona, sino como sabía que personas
+- **[97:51]** perteneces de contacto, eso me falta, contacto, contacto, criados a ti solamente,
+- **[98:10]** pero es al crear el contacto, ya, entonces me falta enviar código personal, no es si no me
+- **[98:19]** acorde de enviar, entonces el contacto PNGP vamos a enviar, podria un bajo PNGP, sonando,
+- **[98:28]** por supuesto va a ser igual, no es junto, y me falta recibir ese código personal,
+- **[98:41]** perdón, ese código personal que le tengo en las variales de sesión, no, entonces
+- **[98:47]** aquí en el constructor puede ser, voy a declarar aquí uno que se llama el código de un bajo
+- **[98:54]** Pedro de Sona, para ser igual, como ya comía, igual digo, aquí le pongo a dis punto
+- **[99:05]** del personal, no, va a ser igual, a ser visión, un to, o sea, a mi ejercicio, a mi ejercicio,
+- **[99:13]** a mi ejercicio, de código de un bajo persona que le tiene, y nos está, nos está, nos está,
+- **[99:45]** nos está, creer con, actos, aquí está, a mi cual te la voy,
+- **[99:59]** el persona, co, persona, co, persona, listo, el que está malo, co, persona,
+- **[100:19]** dos con su estilo, igual a comía con esto, bien, servicio, aquí, porque ya me estaba diciendo
+- **[101:02]** que el obtener se sían, puede devolverme un estring o puede devolverme un, entonces me
+- **[101:07]** estaba diciendo que le pongo con las dos opciones, entonces ya ya se ve el error, entonces
+- **[101:12]** ahora sí, a poder enviar dis punto, con persona, aquí va a tener un error de conflicto de variable,
+- **[101:22]** entonces, aquí vas a ponerle, pero salamos, y una cosa, pero sana, entonces,
+- **[101:34]** donde me está dando el error, donde me está dando el error, donde me está dando el error,
+- **[101:40]** porque me hace el vuelta acá, pero saludo, para que me dice la white,
+- **[102:07]** sólo en todo el nivel del mundo lo dice, ya no me decone hacer, listo,
+- **[102:26]** ahí se noten horros, entonces, llevo persona al pea chepe,
+- **[102:34]** tanto y no va con personas, aquí no tiene sido persona, ahora en contacto, me falta
+- **[102:42]** insertar, en la clase contacto, aquí va a tener insertar, otra copió de insertar de acá,
+- **[102:59]** y el contacto, aquí venría un hombre, me he pedido, le he formado, correo,
+- **[103:18]** y perdsó, inserto contacto, aquí las campos de la base a todos, no me puede
+- **[103:36]** utilizar un contacto, un contacto, un contacto, apic contacto, el respondo, contacto,
+- **[103:56]** y correo, contacto, creo, y me he contactado, y me he contactado,
+- **[104:08]** me he contactado, ahí me falta la persona, ¿no? pero zona, el sol, el bien de los valores,
+- **[104:21]** antes tengo tengo 1, 2, 3, 4, 5, tengo aquí 1, 2, 3, 4, 5, justo,
+- **[104:36]** y me he rellado mi onda acá, y está a insertar, inserto, que debería llamar yo de contacto,
+- **[104:52]** y en ser nombre ha perdido el dejo en los correos persona, y debería estar rupe, veamos, la
+- **[105:05]** La muestra 30% de la primera selección.
+- **[105:07]** Lo que me voy a hacer es que la buena selección se llama sesión, venimos acá, el targándonos
+- **[105:21]** sé porque está haciendo ese sí de lemptom, yo voy a arrubicar.
+- **[105:25]** En la gimana se demora pero aquí sí se demora.
+- **[105:45]** Y para mí es el patchP, no, el patchP, ya de los puertas secuores.
+- **[105:52]** ¿Pig?
+- **[105:55]** Entonces en elión, Ignizmo, esta clase, así que me ha ganado nada de ustedes.
+- **[106:33]** Ah, ¿por qué se está demorando?
+- **[106:37]** A ver, vamos viendo, ¿por qué se me está demorando en contactos?
+- **[106:52]** ¿Puedes ser una prueba?
+- **[106:55]** ¿Puedes acercar del Ion, Vio?
+- **[106:57]** Lí, y le va a mandar el NG.
+- **[106:59]** Init a ver qué pasa.
+- **[107:19]** ¿Puedes ir a la zona?
+- **[107:23]** ¿Puedes ver eso?
+- **[107:31]** ¿Rídeos datos?
+- **[107:33]** ¿Puedes ser por esto?
+- **[107:39]** ¿Qué tengo la variable con el mismo nombre?
+- **[107:47]** ¿Puedes ponero data?
+- **[107:51]** Data?
+- **[107:53]** ¿Me amo si es que te repelent eres?
+- **[108:09]** No, no sé si se represcaría, o no se represcaría.
+- **[108:11]** ¡Tanata!
+- **[108:20]** ¿Ríes estado?
+- **[108:22]** ¿Dis contactos?
+- **[108:24]** ¿Crees punto datos?
+- **[108:35]** ¿4, 5, 6, 7, 8, 9, 10?
+- **[108:40]** No, me des.
+- **[108:44]** ¿Por qué igual ya le camie?
+- **[108:45]** Él y contactos.
+- **[108:48]** ¿Puedes persona?
+- **[108:51]** ¿Puedes persona?
+- **[108:52]** ¿Me enchigaste a ver por qué está donde roja esta cosa?
+- **[109:05]** ¿Pues de acción?
+- **[109:07]** ¿Contacto ni es?
+- **[109:08]** ¿Se contacto?
+- **[109:10]** ¿Contacto?
+- **[109:11]** ¿Con su tar por persona?
+- **[109:13]** ¿Vos coste persona?
+- **[109:15]** ¿Más equino un dos mil que cero?
+- **[109:18]** ¿Entra datos es de raíz?
+- **[109:21]** ¿Va el final?
+- **[109:24]** ¿Veja soca?
+- **[109:25]** ¿Eres ese datos general a la pina?
+- **[109:31]** ¿Es cuesta?
+- **[109:36]** No hay por dónde que se quede esta cosa.
+- **[109:47]** Y es más de aquí no es el problema.
+- **[110:05]** ¿Tau qué vez cuál es el problema con eso?
+- **[110:10]** ¡Ah, ver, vamos bien, no sé qué va a de cargar esto.
+- **[110:12]** No sé qué va a de cargar a las que estrés.
+- **[110:19]** ¿Contactos?
+- **[110:20]** ¿Contactos?
+- **[110:21]** ¿Contactos?
+- **[110:25]** Por un momento voy a suspender esto.
+- **[110:28]** Solo para probar el nuevo, ya.
+- **[110:31]** No, no voy a probar nunca, no.
+- **[110:35]** Si se es nuevo, vamos a poner datos deja algo suite.
+- **[110:39]** Watch, Ahh, uh, uh...
+- **[110:43]** Vamos a domandar a guardar.
+- **[110:45]** No se puedo conectar con el sirvidor dette.
+- **[110:51]** Porque no se puedo conectar con el sirvidor.
+- **[110:58]** Losinkling!
+- **[111:01]** Con line 10 directions, slights contactos, or assigned wild.
+- **[111:06]** Se lo hace.
+- **[111:08]** 지.
+- **[111:09]** SLloc, el otro, el otro.
+- **[111:13]** ¿Es interíndo contacto?
+- **[111:31]** 2, 3, 4, 5, ¿Te amais?
+- **[111:40]** ¿Dónde se contacto en la línea 10?
+- **[111:53]** O nieve 10, 8.
+- **[111:59]** Arra, aquí me está dando una rai.
+- **[112:10]** En el último...
+- **[112:12]** En el último, en el último, en el último en persona.
+- **[112:16]** Como recota, ¿sabra?
+- **[112:22]** Lo persona?
+- **[112:26]** Lo persona.
+- **[112:34]** A raí me está pegando a raí
+- **[112:54]** Pero lo que lo estoy en mi ando
+- **[112:55]** Me parece que estoy en mi ando algo más y me ayudan a ver si es que alguien está pura y clavista
+- **[113:02]** Pod persona
+- **[113:05]** Dice que estoy en mi ando una raí
+- **[113:11]** Fera porque me iba aquí esto
+- **[113:12]** Y me olicó digo y me dago que son
+- **[113:18]** Y me dago que me dago que me dago que son
+- **[113:33]** Podigo que son
+- **[114:17]** Podigo que son esta era donde se como a raí
+- **[114:19]** Fíjese a que
+- **[114:21]** O que fuera un arraí
+- **[114:23]** Porque se me está yendo como fuera un arraí
+- **[114:26]** A dónde está donde está donde está
+- **[114:30]** Con tacto pello
+- **[114:32]** Disco persona
+- **[114:34]** Este me está devolviendo nada
+- **[114:42]** Os persona me está devolviendo un arraí
+- **[114:45]** Pero no sole punto lo
+- **[114:50]** Disco persona
+- **[114:53]** En los que me está devolviendo eso
+- **[114:55]** Y los puntos con
+- **[115:14]** Disco persona
+- **[115:38]** Bien, bien
+- **[116:11]** No va a estar recogiendo
+- **[116:13]** Y en el constructo
+- **[116:15]** Un curivo de la persona en el contacto
+- **[116:19]** Peixe punto de ese
+- **[116:21]** ¿Por qué?
+- **[116:28]** ¿Por qué?
+- **[116:29]** ¿Por qué?
+- **[116:30]** ¿Por qué?
+- **[116:38]** ¿Por qué persona?
+- **[116:40]** Me voy a contactas
+- **[116:42]** O que estoy recibiendo
+- **[116:54]** No digo persona
+- **[116:55]** A white
+- **[117:00]** Disponto servicio
+- **[117:02]** Disponto servicio
+- **[117:09]** ¿Por qué?
+- **[117:12]** ¿Por qué?
+- **[117:35]** Ahora que usted no va aoy
+- **[117:37]** La verdad nos da
+- **[118:03]** ¿Por qué?
+- **[118:47]** y otra vez, esta podemos ver, vamos a ir a este tiempo, ya y si a salió el cuadro,
+- **[119:26]** ya, para que sea el nombre de Adermelo, acto envió todas las respuestas, pues,
+- **[119:43]** hay si ya tengo un error de el médico a nada más, y vamos a revisarles en la próxima,
+- **[119:49]** ya, ahí vamos a quedar por el día de hoy, nada más de gemén, y nadie sala que
+- **[119:55]** lo necesitan, voy a ir a jugar un minuto más de nada más, en la parte de la regulación
+- **[120:03]** formativa, recuerda también que el día de mañana se habilita para la evaluación del
+- **[120:11]** parcial, no, y van a tener el tiempo necesario y correspondiente, pero va a estar
+- **[120:16]** habilitado solo a 24 horas, entonces mañana va a estar habilitado y se cierra después
+- **[120:24]** de 24 horas, digame António, y en general respecto a la evaluación, me acuerdo que en la
+- **[120:33]** deponio de parcial había dicho todo eso de a sabierto, pero no sé qué haber pasado
+- **[120:39]** estaban como dos o algo así y casi no lo veo subir todo lo que ejercicio, era el pequeño
+- **[120:46]** problema, que si podía considerar un poco de tiempo más, sí, no, no, sí, vamos a ir,
+- **[120:54]** sí, y tranquilo, tres horas va a estar habilitado, no hay bien ni genial, y es muy bien
+- **[121:03]** general cuando de ejercicio van a eso, siempre igual que todas las evaluaciones van dos
+- **[121:08]** de ejercicios, obligatoriamente, hay que colocarles dos de ejercicios, de eso,
+- **[121:17]** aquí va a ser habilitado, desde mañana o desde ahorita, decida a ustedes, si es que
+- **[121:26]** habilitado ahorita, 830 mañana, 830 es decir, mejor mañana, y entonces habilitado mañana,
+- **[121:37]** 830 de la noche hasta el siguiente día, 830 de la noche, y por favor, y que mucha
+- **[121:43]** gracias, ok chicos, entonces le doy la descopo participar al final, y las mediante nos vemos
+- **[121:53]** de la próxima clase, ya de aquí no nos vemos un feliz año, feliz de mi edad, les vaya todo bien
+- **[121:59]** y nos vemos el próximo año de los mediante, puedes decir disfruten las fiestas, gracias
+- **[122:07]** a los noches, feliz de sus fiestas, pero no nos diga gracias

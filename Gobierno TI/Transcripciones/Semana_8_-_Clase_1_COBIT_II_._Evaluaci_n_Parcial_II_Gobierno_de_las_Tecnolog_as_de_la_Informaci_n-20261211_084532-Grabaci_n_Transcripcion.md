@@ -1,0 +1,653 @@
+# Transcripción: Semana_8_-_Clase_1_COBIT_II_._Evaluaci_n_Parcial_II_Gobierno_de_las_Tecnolog_as_de_la_Informaci_n-20261211_084532-Grabaci_n
+
+- **Duración:** 60.1 min
+
+---
+
+- **[00:06]** Muy buenos días, debado estuviances, los cuales saludarlos, pues,
+- **[00:13]** deseándole mi cordelos éxitos, a cada uno de ustedes,
+- **[00:19]** considerando que este en la última clase del año, del 16,
+- **[00:26]** en la sinatura de gobierno de las tils,
+- **[00:32]** es muy importante para un día en esto, completar la exposición
+- **[00:39]** y el conocimiento y el sílabó en un 100% de esta manera, pues,
+- **[00:45]** nosotros vamos a terminar el año cumpliendo los contenidos,
+- **[00:52]** porque ni a un disciplio, la mala que inspiran, ¿no?
+- **[00:57]** ¿Te tal manera pues preocupada por todos los contenidos
+- **[01:04]** que vienen a hacer los cuvestos, se graba en esta clase,
+- **[01:09]** en la sinventura de gobierno de las tecnologías de la incorporación,
+- **[01:15]** en toca en próximos cuvestos,
+- **[01:19]** los mismos que tenemos conocimientos que unían después
+- **[01:24]** para posibilidad de legales a los recursos,
+- **[01:30]** de tal manera pues esta semana oche,
+- **[01:33]** la se número bueno se la lleva de efecto,
+- **[01:36]** con una temática, la temática conocida,
+- **[01:42]** todos ustedes, siguiendo el sílabó que es lo más importante, ¿no?
+- **[01:49]** Es que ha apartado de seguir el sílabó,
+- **[01:53]** nos dice que el tema es pueden llamar dos.
+- **[02:03]** El objetivo es analizar los procesos en par militadores
+- **[02:09]** que implementación de fotos,
+- **[02:12]** así como la asesonia de proyectos,
+- **[02:16]** y lo unían bien el de COVID-19,
+- **[02:20]** mediante el estudio de sus componentes
+- **[02:23]** y aplicación de prácticas para el forcalesamiento de la gestión
+- **[02:28]** y el gobierno de las tecnologías,
+- **[02:30]** de la información y la asporta de cesurros.
+- **[02:35]** Recordemos que COVID es una norma,
+- **[02:39]** el sílestantar es algo que fue priado por casa,
+- **[02:44]** el cual viene y evolución,
+- **[02:47]** que vimos en la clase anterior,
+- **[02:49]** la misma que hoy en día tiene una versión
+- **[02:55]** y una enorme como es COVID-19.
+- **[02:58]** De esta manera pues podemos nosotros abordar
+- **[03:01]** que sea planificado en el que la temática para poder avanzar.
+- **[03:12]** COVID nos permite una asesuría de proyectos
+- **[03:15]** y lineamientos pasados en COVID-19.
+- **[03:20]** Siempre la versión superior se basa en la anterior
+- **[03:24]** para poder avanzar.
+- **[03:26]** Y de esta forma pues en el claro el propósito
+- **[03:33]** con el auge de haber concebido
+- **[03:38]** conocimientos en el tema anterior.
+- **[03:42]** Por eso es motivo,
+- **[03:44]** podemos decir que tenemos en la semana ocho,
+- **[03:48]** el plan de clase aprobado y en los bondages,
+- **[03:55]** los preseplanificos en la semana ocho
+- **[04:00]** es analizar los procesos habilitadores de implementación de COVID-19.
+- **[04:07]** Dos,
+- **[04:09]** así como la asesuría de proyectos y los lineamientos de COVID-19.
+- **[04:13]** mediante el individuo de sus componentes
+- **[04:15]** y aplicaciones prácticas para el fortalecimiento de la gestión,
+- **[04:20]** y el gobierno de la tecnología de la información en las organizaciones.
+- **[04:28]** La clase magistral, en la clara, totalmente.
+- **[04:33]** Pocierando,
+- **[04:35]** llevando el feito,
+- **[04:38]** el virtual y hay un dayer para esto.
+- **[04:43]** Recordemos que el contenido reivita clase de base de semana.
+- **[04:49]** Son procesos habilitadores para COVID
+- **[04:52]** procesos de implementación de COVID
+- **[04:56]** y tenemos aquí lo que es asesuría de proyectos y el trabajo.
+- **[05:03]** También tenemos la explicación de la evaluación parcial dos
+- **[05:11]** que tiene las posibilidades de hacerlo.
+- **[05:17]** Para el trabajo autónomo sí,
+- **[05:19]** el trabajo autónomo de coaborespecial
+- **[05:22]** para que se ha incluido en el prejuente dos de las bases dos
+- **[05:28]** o va a permitir que llevarlo a efectos de 10 lunes,
+- **[05:35]** 10 lunes debido a que se debe presentar calmingricaciones,
+- **[05:41]** en manera especial que el trabajo es corto y tenemos realizado.
+- **[05:46]** El material hidáptico,
+- **[05:48]** considerado para en la clase son las diaposilivas,
+- **[05:53]** preparadas por el docente,
+- **[05:56]** los vídeos cortos y la tratamos utilizando la cor.
+- **[06:02]** Hubo resulto de aprendizaje,
+- **[06:04]** vamos a identificar los procesos habitadores de COVID.
+- **[06:09]** Describiendo sus características,
+- **[06:12]** funciones principales.
+- **[06:16]** Tenemos la evaluación formativa,
+- **[06:19]** va a haber un instrumento en la plataforma deuca play
+- **[06:24]** para interactuar en base a un guay de uno de lo que he estructurado.
+- **[06:33]** Para esto tengo la diaposilquiva,
+- **[06:37]** a mí, que la voy a descargarlo para poder avanzar.
+- **[06:52]** Tenemos COVID-2, lo siento,
+- **[07:19]** y tenemos como contenidos los habitadores y los principles.
+- **[07:25]** Venvimos con los COVID-5 y habitadores,
+- **[07:31]** que nos dice que el saca lanzó el virus de abril del 2012,
+- **[07:40]** la nueva edición de este mar.
+- **[07:43]** De referencia, de marco, de tan norma,
+- **[07:50]** con el último edición del reino,
+- **[07:53]** mundialmente aceptado.
+- **[07:56]** Es igual proporciona una visión empresarial del gobierno de rité.
+- **[08:05]** Que tiene a la tecnología y a la información
+- **[08:08]** como troca conistas en la creación de valor para las empresas.
+- **[08:17]** COVID-5 se basa en COVID-4.
+- **[08:21]** Inmabreción, 4.1,
+- **[08:24]** y a su vez lo amplia mediante la integración de otros importantes marcos y normas,
+- **[08:31]** como barbarity,
+- **[08:35]** res y tem,
+- **[08:37]** y formención, tecnologi,
+- **[08:39]** inverso, pura libre,
+- **[08:41]** o muy tienen conocidas en el nombre,
+- **[08:44]** y las normas, y eso,
+- **[08:45]** no son la otra nicesión de estándares internaciales,
+- **[08:50]** relacionaban con esta valor.
+- **[08:52]** COVID-5 abarca o COVID-4,
+- **[08:57]** y tiene interriso y listo.
+- **[09:02]** Ocas palabras,
+- **[09:04]** la clase anterior, lo que estudiante decía COVID-5,
+- **[09:08]** como muy limitado,
+- **[09:11]** y su vez más amplio, COVID-19 está absorbiendo las normas,
+- **[09:18]** que a lo mejor no tuve en COVID-4,
+- **[09:20]** para formar el COVID-5 y ser esta forma,
+- **[09:23]** la organización en con sus procesos de avanchomas y prescientes.
+- **[09:34]** Habilitadores de COVID-5,
+- **[09:38]** tenemos dos procesos,
+- **[09:44]** estructuras organizacionales,
+- **[09:46]** cultura ética y comportamiento,
+- **[09:51]** todo esto se abarca apreamente que COVID-5 tiene
+- **[09:53]** principios políticas y marros.
+- **[09:58]** Pero, para ello,
+- **[10:00]** tiene sus procesos,
+- **[10:02]** los procesos podríamos decir de seguridad,
+- **[10:07]** un proceso de monitoreo,
+- **[10:09]** un proceso de trobamación,
+- **[10:12]** y que es lo que va a tener sus dificultas
+- **[10:14]** organizacionales,
+- **[10:15]** va a elegir gente de TI,
+- **[10:17]** va a ver el daño de sus propieténicos,
+- **[10:20]** va a ver el área de teleconcíncaciones,
+- **[10:22]** va a ver el área de trobamación y sistemas.
+- **[10:27]** Pero, todos estos procesos
+- **[10:29]** pueden llevar a que
+- **[10:32]** vengan con una cultura ética y comportamiento,
+- **[10:35]** por eso está en la parte de reino,
+- **[10:38]** porque de lo contrario,
+- **[10:39]** si no, el recurso humano,
+- **[10:41]** si,
+- **[10:43]** que está en la parte de agua,
+- **[10:45]** tiene que aceptar toda la parametización
+- **[10:49]** sobre estas políticas de marco,
+- **[10:51]** sobre estos marcos,
+- **[10:53]** pero los humanos van a ejercer su trabajo
+- **[10:57]** en base a lo que está
+- **[11:01]** fipulado en la parte de su empleo.
+- **[11:04]** Si yo contrato
+- **[11:06]** una persona que se ha hablado a la maura en sistemas,
+- **[11:11]** que tiene habilidad,
+- **[11:12]** que tiene convendencia,
+- **[11:14]** perfecto,
+- **[11:15]** pero no tiene étnica,
+- **[11:16]** no tiene comportamiento,
+- **[11:21]** no respeta la herraquía de
+- **[11:22]** estructura organizacionar.
+- **[11:26]** Lo único que hace es servirlo,
+- **[11:28]** proceso que es de trobamación,
+- **[11:32]** no estamos cumpliendo
+- **[11:34]** con los agricultores de cruz.
+- **[11:36]** Los vitrores,
+- **[11:37]** hoy que sí,
+- **[11:37]** con un permiten que estas personas,
+- **[11:41]** que si de seguridad y va a ser
+- **[11:42]** un auditorio constante,
+- **[11:44]** en ir responsable,
+- **[11:45]** que todas las cámaras
+- **[11:47]** del sistema de oigilancia,
+- **[11:48]** que sea responsable,
+- **[11:49]** como enemblonó,
+- **[11:51]** el tiene que sacar res,
+- **[11:52]** algo,
+- **[11:53]** tiene que responder,
+- **[11:56]** de la misma forma,
+- **[11:58]** el control de versiones,
+- **[11:59]** de ciertos procesos,
+- **[12:00]** automatizados,
+- **[12:03]** porque,
+- **[12:04]** si no hemos respaldo,
+- **[12:05]** en las bases de datos,
+- **[12:06]** temo,
+- **[12:06]** el palo de control de versiones.
+- **[12:09]** No se está preso,
+- **[12:10]** no se trata de invliendo,
+- **[12:11]** o va a estar reccín.
+- **[12:13]** Y para habilitarlos,
+- **[12:14]** debemos considerar que
+- **[12:16]** esto ha apartado,
+- **[12:17]** aprende a la parte superior,
+- **[12:20]** deben ser acogidos
+- **[12:22]** por los de la parte inferior.
+- **[12:24]** Para que la persona se ha habido,
+- **[12:25]** y competencia y quienes necesitan
+- **[12:26]** un recurso como la información,
+- **[12:28]** a ver con tu información,
+- **[12:29]** voy a trabajar,
+- **[12:30]** un alegra que voy a trabajar.
+- **[12:33]** Si no existen información,
+- **[12:34]** con la que voy a trabajar,
+- **[12:36]** como la persona
+- **[12:37]** va a poder se envolverse
+- **[12:38]** y eso es un buen trabajo.
+- **[12:43]** Y, y, y, y,
+- **[12:45]** es lo recurso de la infraestructura,
+- **[12:47]** la idea de pasión,
+- **[12:48]** de la organización,
+- **[12:54]** para que estas personas,
+- **[12:56]** para que toda esta haria
+- **[12:57]** el pueblo,
+- **[12:58]** se dice,
+- **[13:04]** ahí este servicio
+- **[13:08]** de herencia,
+- **[13:09]** que permite
+- **[13:11]** prendar
+- **[13:12]** recursos para que voy a trabajar.
+- **[13:15]** Ahora me refiero
+- **[13:16]** a las licencias de programas.
+- **[13:18]** Me refiero
+- **[13:20]** a las aplicaciones
+- **[13:21]** en las que se va a desvolver
+- **[13:23]** y toda mador.
+- **[13:24]** Eres cosas.
+- **[13:30]** Por eso están separados,
+- **[13:31]** me arriba y abajo.
+- **[13:35]** Y la estructura de sensacional
+- **[13:37]** contiene que actuar,
+- **[13:38]** siempre va a estar
+- **[13:39]** predominante por todo,
+- **[13:41]** lo que hagamos en un recurso, ¿no?
+- **[13:48]** Resumiento,
+- **[13:49]** dice COVID-5,
+- **[13:50]** uno de los cinco principios
+- **[13:52]** que veriten
+- **[13:53]** a la organización
+- **[13:55]** de ensurir un marco
+- **[13:56]** efectivo,
+- **[13:57]** de gobierno y administración.
+- **[14:00]** Pasado,
+- **[14:01]** en una serie holística
+- **[14:04]** de siete habitados,
+- **[14:06]** que optimizan la inversión
+- **[14:08]** de tecnología
+- **[14:10]** e información
+- **[14:11]** así como subuso
+- **[14:13]** en beneficio a las partes interesadas.
+- **[14:18]** Hay uno de los
+- **[14:18]** más tan profundiéndose
+- **[14:20]** COVID-2, COVID-1,
+- **[14:23]** COVID-1,
+- **[14:24]** llegó hasta el 4.2
+- **[14:26]** la versión
+- **[14:27]** toda la versión de los
+- **[14:28]** años anteriores,
+- **[14:29]** y COVID-2,
+- **[14:31]** ya es porque es otro
+- **[14:33]** a partir del 2012.
+- **[14:37]** En la versión sí, COVID-1,
+- **[14:39]** por ejemplo,
+- **[14:39]** COVID-2,
+- **[14:40]** se le conoce de esa manera,
+- **[14:44]** igual y saca
+- **[14:45]** sigue siendo
+- **[14:46]** por ejemplo,
+- **[14:48]** hablamos de que yo,
+- **[14:51]** COVID-1,
+- **[14:53]** solamente la auditoría,
+- **[14:56]** COVID-2,
+- **[14:58]** el control,
+- **[14:59]** en el COVID-19 y el COVID-3,
+- **[15:01]** ya tomó fuerza en el año 2000.
+- **[15:04]** COVID-4,
+- **[15:06]** viene lo que sólo lo
+- **[15:07]** gobierno de esta
+- **[15:08]** misma información.
+- **[15:12]** 2005,
+- **[15:13]** el 2007,
+- **[15:14]** viene aquí 2008,
+- **[15:15]** por parte de COVID-4.1.
+- **[15:17]** COVID-5 que he conocido
+- **[15:19]** un COVID-1,
+- **[15:20]** ahora sí ya,
+- **[15:22]** es un gobierno
+- **[15:23]** operativo de
+- **[15:25]** COVID-4,
+- **[15:27]** COVID-4,
+- **[15:28]** es un gobierno de
+- **[15:29]** TI
+- **[15:30]** por acá en COVID-4,
+- **[15:31]** que se ha dejado en
+- **[15:32]** COVID-2.
+- **[15:33]** El conocimiento de
+- **[15:34]** este,
+- **[15:35]** porque ya involucra,
+- **[15:37]** otras
+- **[15:37]** que no formas
+- **[15:39]** y estándares
+- **[15:41]** para que desea
+- **[15:42]** COVID-2.
+- **[15:48]** Precípio de COVID-5,
+- **[15:55]** tenemos
+- **[15:56]** cinco países.
+- **[15:59]** Es difícil hacer
+- **[16:00]** las necesidades
+- **[16:02]** de las partes diferenzas.
+- **[16:07]** ¿Vale son las partes diferenzas?
+- **[16:09]** Primero,
+- **[16:10]** lo interto.
+- **[16:12]** La estructura organización
+- **[16:13]** ha bien perdido.
+- **[16:15]** Homo está dividido en esta
+- **[16:16]** organización,
+- **[16:19]** porque organización
+- **[16:20]** le interesa tener una norma
+- **[16:26]** implementada
+- **[16:28]** para hacer el buen uso,
+- **[16:30]** todos los recursos y más
+- **[16:31]** tenolónicos.
+- **[16:38]** Entonces COVID-5,
+- **[16:39]** satisfacer,
+- **[16:40]** están parte interesados.
+- **[16:44]** Dos,
+- **[16:45]** publica la organización
+- **[16:47]** de forma integrada.
+- **[16:50]** No significa por qué.
+- **[16:53]** Yo soy
+- **[16:54]** ingenio del sistema,
+- **[16:55]** soy en el software
+- **[16:56]** que voy a tener la tensión
+- **[17:00]** hacia el área del
+- **[17:01]** partamento de letras
+- **[17:03]** por las personas
+- **[17:05]** con las capas situaciones,
+- **[17:07]** las esoria,
+- **[17:08]** los lineamientos, la dirección,
+- **[17:11]** de qué trajente
+- **[17:14]** pueda cumplir bien su rol
+- **[17:18]** con el uso de la temodo quidentemente.
+- **[17:20]** Obviamente, si está asignada,
+- **[17:23]** que se supone que algunas
+- **[17:24]** cajeras más ventas
+- **[17:25]** está bien direccionado
+- **[17:28]** este punto.
+- **[17:31]** Forma integral
+- **[17:33]** es cada una de las
+- **[17:35]** farias de la organización
+- **[17:38]** que se van a considerar.
+- **[17:41]** Con forma integral,
+- **[17:44]** todo dice que
+- **[17:45]** escruyamos a
+- **[17:47]** esforita la organización
+- **[17:50]** que COVID-5 la va.
+- **[17:55]** En la parte de otra es
+- **[17:57]** aplicar un solo van
+- **[18:00]** integrado,
+- **[18:03]** que sea un estándar para todos.
+- **[18:09]** Y a lo que se refiere,
+- **[18:11]** habilitaron un poco en polista
+- **[18:14]** y aquí un enfoque bolístico
+- **[18:26]** podemos dedicar
+- **[18:29]** que COVID-5 en carga y se caracteriza
+- **[18:34]** en tener este punto muy engolta
+- **[18:43]** es porque trata
+- **[18:50]** a la organización y con un sistema integrado.
+- **[18:54]** trata a la organización
+- **[18:58]** que entiendo toda conectada.
+- **[19:08]** No tiene que ver nada y el lado
+- **[19:10]** todo tiene que ser
+- **[19:11]** programado
+- **[19:14]** involucrado en la sala
+- **[19:19]** para verlo.
+- **[19:22]** Cada una en las áreas de
+- **[19:24]** las diferentes
+- **[19:26]** esas debe tener
+- **[19:27]** es la característica.
+- **[19:34]** Se hubo un periodo de 24
+- **[19:36]** la organización es muy importante
+- **[19:39]** ya que
+- **[19:43]** esccionamiento de esto
+- **[19:45]** nos contieba
+- **[19:48]** a que en un elemento de sección a sol
+- **[19:56]** vamos a decir que un proceso
+- **[19:58]** desde ese tipo de información y
+- **[19:59]** la estructura
+- **[20:03]** y a unción
+- **[20:08]** y porque están las personas en el
+- **[20:09]** proyecto de funcionario.
+- **[20:10]** No, tenemos que intercomicarnos.
+- **[20:12]** Tenemos que en las que son
+- **[20:14]** sí.
+- **[20:16]** Tenemos que relacionarlo
+- **[20:17]** con lo que abarca la empresa
+- **[20:33]** a lo que pasó.
+- **[20:36]** Y esto nos va a permitir que existe
+- **[20:43]** una organización tecnológica
+- **[20:45]** contra la necesidad de todas las
+- **[20:47]** parte interesadas.
+- **[20:49]** Sí.
+- **[20:51]** Los elementos claves
+- **[20:53]** es un elemento clave
+- **[20:54]** haricador
+- **[20:55]** porque nada funciona
+- **[20:57]** por sí solo.
+- **[21:06]** Vamos a la siente.
+- **[21:08]** Sinto, separar el gobierno
+- **[21:10]** de la administración.
+- **[21:15]** Aquí, en separar el gobierno de la
+- **[21:17]** organización
+- **[21:21]** conlleva a que el gobierno de la
+- **[21:27]** tecnologías
+- **[21:31]** debe separarse la administración.
+- **[21:35]** ¿Cómo esto invito a que
+- **[21:38]** decimos unplicamente
+- **[21:39]** de una persona que es todo lo
+- **[21:42]** que no pueda miro y un crack?
+- **[21:47]** Solo.
+- **[21:48]** No puede ser mi fecénimo
+- **[21:50]** y no puede ser grabado, no puede ser.
+- **[21:52]** O sea, la persona que va a estar involucrada
+- **[21:55]** va a saturarse.
+- **[21:57]** Realmente, el problema de la
+- **[22:00]** administración
+- **[22:02]** para que se en copi y se
+- **[22:04]** relaciones y entrar en su
+- **[22:06]** adaptación, o el aerobilero.
+- **[22:18]** Y o cinco, principios de
+- **[22:22]** COVID, satisfacé las necesidades
+- **[22:24]** de la parte interesada,
+- **[22:25]** fuller la compañía de
+- **[22:27]** forma integral,
+- **[22:28]** aplicar un sol fobar
+- **[22:30]** cointegrado,
+- **[22:31]** habilitado en el que
+- **[22:32]** he solicitido,
+- **[22:33]** fide parar en gobiernos de la
+- **[22:35]** administración.
+- **[22:38]** Hay un lixo que él,
+- **[22:39]** de cinco milíquicamente
+- **[22:40]** a partir de los sus ojos. Aquí es el saber de la actúa, es que vamos con la primera
+- **[22:53]** la explicación y una de la positiva satisfacer las necesidades de las partes interesales.
+- **[23:03]** La compañía existe para crear valor para sus parte interesadas.
+- **[23:07]** Aquí tenemos necesidades de las partes interesadas, pero esto impulsa no es objetivo de
+- **[23:18]** gobierno, realización de beneficios, optimización de riesgos y optimización de recursos.
+- **[23:26]** Que tenga creación valor que le da a las partes interesadas.
+- **[23:34]** Realización de beneficios, perfecto, una norma donde estándar que a lo mejor no llega, pero
+- **[23:45]** si es importante, usted como vieron en acto, si la empresa se encarga de vender producto en la
+- **[23:51]** civil, un vasar, dice voy por cada 20 horas de compra, vamos a un boleto para una rifra de
+- **[23:57]** moto secreta. Si haces siendo la rifra de 5 boletos, se va a ser 58 horas, pero vamos en 2 boletos,
+- **[24:06]** porque eso le va a ver y te va a ver y te va a ver y te va a ver.
+- **[24:09]** Y esta manera puede ser, se me pregen, lo no, es un beneficio, claro que es un riesgo,
+- **[24:16]** que a lo mejor sólo venta siendo a la rifra de una moto, pero para esto hay que evaluar
+- **[24:23]** muchas cosas. Si este es una de las cosas, lo que va a ser, la necesidad de la clara
+- **[24:30]** reiquita de las manos, 2 de la compañía de forma integrada.
+- **[24:41]** ¿Cuál es los componentes para la del sistema de gobierno?
+- **[24:49]** Tenemos el objetivo de gobierno creación valor, probablemente, pero ¿qué hay algo?
+- **[24:55]** ¿Cuál es uno de los gobiernos, ya lo vimos? ¿Cuál es el alcance de este gobierno?
+- **[24:59]** Hasta donde va a llegar, realización de beneficios, optimización de riesgos, optimización
+- **[25:07]** de los lluxes. Para esto tenemos lo gole de mi actividad y relaciones, y saca, vemos
+- **[25:21]** trocos de 5, leyendo esto role de equilibria de relaciones para los componentes claves de
+- **[25:27]** seguridad, y aquí los tenemos, dueño y parte interesadas, hay esos resultados, pero los dueños
+- **[25:35]** de lega, hay un entreregulador, va y viene, deja las directivas, viene la inmigración,
+- **[25:49]** incluir y alinear, la operación de que le ejecució. Imagínense todo el proceso, el todo
+- **[25:58]** es directivo su imano, para llegar a la operación de la ejecución, y este ejecución viene
+- **[26:12]** el entreregulador y prenedición de cuentas a los dueños y partes interesadas, parte interesadas,
+- **[26:21]** si consideran genial, es obligado a aplicar un único marco integrado.
+- **[26:39]** Oben, está leñado con un último marco de normal galewante, es usado las organizaciones,
+- **[26:51]** pues, oso, el M, hizo, traíce en 9000, traíce 30,000, traíce en 30,000, traíce, traíce en
+- **[27:02]** 8000, 500, se relaciona. Conitil, la serie hizo y ese 27,000 y la tofa, que me voy, pues,
+- **[27:12]** entonces, me me, así se permite, a la organización, utilizar un 5, un integrador, un
+- **[27:24]** macho, en la macho de invernidad, estraso y saca, deja de desarrollar, desarrollando el modelo
+- **[27:35]** de capacidad en los procesos para facilitar al usuario de COVID, en un aspecto de las
+- **[27:41]** prállicas de actividades contra los marcos y normas de terceros.
+- **[27:47]** Entonces, por el motivo, tenemos anroso, M, hizo y ese 9000, si queremos ver, por ejemplo,
+- **[28:01]** algo de, vamos por aquí, oso, viste un marco reprencial y intermacionados, y es de la
+- **[28:29]** gestión del veido en presagiales. Hay normas filales fundamentales para este, el uso de
+- **[28:39]** corporal y un directo, hay 2.3, hay 2.17, pero este se enfoca a los 11 de la migración en tema
+- **[28:50]** de una supervisión en la tejión, y lo beneficio de este gobierno doctorativo, un lenguaje
+- **[28:58]** como entre el directo de experiencia y la autolina. Se toma decisión, pero siempre a ver
+- **[29:07]** revisión de cuentas, de esta forma, se detecta y se ingredientes fraudes y falla de control de
+- **[29:14]** definitiva. Entonces, aquí lo invita a que exista este, pero ahí no forma, pues no
+- **[29:21]** son los que la autolina positiva, pero en la misma dia positiva, creemos que vamos
+- **[29:28]** por el índice 31000, la comprativa, pero, pues todo mi disyocho también es una escanda
+- **[29:49]** internacional, que no va a invitar cualquier riesgo en organizaciones, preferente, se aflica
+- **[30:03]** a cualquier sector o tamaño de tipo de riesgo, pero activo, financiero, el que lo tengo
+- **[30:07]** dos. Sole, os premediarse con eso 31000, para técnica de valoración, de riesgo. Entonces, yo me
+- **[30:19]** hago una pregunta usted. ¿Cómo consigo? Pona ser utilicación y ese, cumpliendo, cumpliendo
+- **[30:42]** con toda la gestión de laís, para que no chequeen y no le duren la empresa. Entonces,
+- **[30:51]** tal manera pues es muy importante para conseguir las certificaciones en cada uno de estas. Pero COVID-5
+- **[31:00]** abarca, es cierto conocimiento, a la moditud, tiene una, una forma muy interesante, donde básicamente
+- **[31:12]** tiene prohibiciones, pero ¿Qué tienen? De la misma forma es para los servicios, mejora la calidad
+- **[31:33]** contínua, para los usuarios, acelerar la reducción de coincidentes y estabiliza los servicios.
+- **[31:40]** ¿Máguines, alinear y tipo de negocio, que quizás costos y retenzos, son muy interesantes.
+- **[31:49]** No sé, los claves, aquí tenemos la versión de team, tres, cuatro, sí,
+- **[31:56]** en movilidad, es la crubranzada. ¿Por qué? ¿Por qué en activo inteligencia artificial,
+- **[32:03]** yo modelo unificado el ciclo de vida, produjo el ciclo de vida, produjo el ciclo. ¿Te enfoque un
+- **[32:15]** listico? Se es la fileneta, también, de aplicar un enfoque un listico, pero la fileneta,
+- **[32:26]** realmente, a los factores, que individual y colectivamente influyen sobre si algo
+- **[32:34]** funcionara en el caso propio, gobierno y administración, sobre la tejil, corporativa, impulsado
+- **[32:44]** por las metas en clacjada, o sea, las metas de alto nivel relacionadas, con la tejil,
+- **[32:51]** que deberían lograr los diferentes ambientadores de espíritus o el marco covid sin en
+- **[32:58]** siete categorías, anteriormente, en el desrecurde, que disaca, va desarrollando un modelo
+- **[33:10]** para facilitar el seguimiento de su área, y el enfoque un lístico, es justamente por
+- **[33:18]** que intero, toda la persona, que nada se puede hacer sobre. Los analicemos, esto es
+- **[33:29]** purio en corcángeno, si vamos con la fileneta, que hanilitados en un poco un lístico,
+- **[36:06]** tenía estos procesos, que he aprobado el aplicado anteriormente, y voy a continuar, separar
+- **[36:19]** el gobierno de la administración. 1. Una cosa de gobierno en la tipio, otra cosa en la
+- **[36:30]** reacción. El marco de covid 5, plasma una vintensión muy clara en el gobierno y la
+- **[36:40]** administración. Picha do disciplinas, comprenden diferentes tipos de actividades, requieren
+- **[36:51]** diferentes estructuras o organización bars, cumplen diferentes propósitos y el gobierno en la
+- **[37:01]** mayoría de las organizaciones, el gobierno es con salgida de la Junta Directiva, o el
+- **[37:10]** lígico de su presiden. La administración en la mayoría de organizaciones, la administración
+- **[37:18]** es responsabilidad de la herencia creativa bajo el herágio del gobierno generado el ser.
+- **[37:25]** Entonces, aquí se clara, donde básicamente el herágio generado el ser es la que la
+- **[37:37]** instravar en el preso. Ligo vieron, tiene obviamente su presiden, para esto cada uno cumple su
+- **[37:49]** la capela y su otocic. Entonces, tenemos la actividad en clase. Entonces, la actividad
+- **[38:32]** o actividad en clase dice, lea un proyecto el siguiente escenario. Te forma parte de una
+- **[38:42]** corrupción toda de ley. Una institución educativa ha tenido calles en la administración de
+- **[38:53]** un sistema de matricre, ver bien rato de los estudiantes y ratrasos en un reporte de sacanemos.
+- **[39:00]** En todo el edencia, que este escenario se ha solicitado a sesoria basada en marcojóvito, para
+- **[40:15]** indicar de habilidades y aplicar procesos habitadores y proponer mejores. Secciona procesos
+- **[40:26]** habitadores en el momento y significa siempre problemas claves que en institución del escenario
+- **[40:35]** y ese en el que no le desarrollar a el virus, no hay problema, puede hacerlo en cualquier
+- **[40:48]** aplicación, problema, perdida de ratos, procesos habitadores y propósitos contra el
+- **[40:55]** respalos. Susificación asegura la incondibilidad de la incorporación, ¿qué mando dice la institución
+- **[41:06]** educativa? Ha tenido fallas en administración de los sistemas de matricre, pero que hay datos,
+- **[41:16]** este es un problema de estudiantes y retrasos en el reporte de sacanemos. ¿Cuál es el otro
+- **[41:22]** problema, sería retrasos en el reporte de sacanemos? El proceso facilitador de COVID fue en
+- **[41:43]** serín, el anterior fue con todos los regalos, en la que igual sería, de un retrato
+- **[42:00]** al recordante que no solamente les voy a dar lo que se pierde en los datos, también se pueden
+- **[42:05]** dar, porque lo mejor la aplicación o el ritmo de sus datos, entonces el proceso habitador
+- **[42:15]** para que esto acontece bien es control y monitoreo de calificaciones, la justificación
+- **[42:23]** permite entregar reportes a piel. Otro problema, podríamos decir que los usuarios no
+- **[42:40]** ingresclicos sus planes, podemos ponerles el problema a los usuarios no se validan correctamente,
+- **[42:52]** el proceso aplicador puede ser y verificar el acceso a la aplicación, la
+- **[43:07]** publicificación, puede ser y ver si con eso, el ingreso a los usuarios para las calificaciones,
+- **[43:24]** el ingreso registro control de calificaciones de los estudiantes, creado en estrés,
+- **[43:32]** vuelvo a leer el negociado, un institucido activa tenido falle en la migración de sus
+- **[43:38]** temas de patrícula, ahí hay el problema cual se crean, matícula de estudiantes,
+- **[43:47]** que con eso habilitaron mi convidos, podríamos ponerle a un ritmo a la matícula,
+- **[43:59]** no le ma patrícula de estudiantes, podría ser control y revisión,
+- **[44:07]** creando de patrícula, postificación, tener en orden las patriculas en los cursos
+- **[44:19]** que respondí en esa forma, vamos avanzando y vamos 5 problemas, no en que está ahí, otro problema
+- **[44:35]** podríamos decir la administración del tema de matriculas, los estudiantes, los estudiantes
+- **[44:41]** tienen representantes no a hacer en las estatales, proceso cual sería, control y registro de representarte
+- **[44:51]** y estudiante en un usuario y pocreas señas para que accedan sistema de patriculas,
+- **[44:57]** la multiplicación, usuarios, seguros de generar sesos a los datos y a las calificaciones de los
+- **[45:11]** estudiantes, siempre hay que hacer unos solitadores por y dos, otro documentito en el sistema
+- **[45:23]** de matriculas, podría ser que no punso no está un formado, no le va, cursos o años no se encuentran
+- **[45:37]** el debidamente formados por ser solitador cual sería, realizar que todos los cursos
+- **[45:51]** que pone a imposición como perca lo miedo activa, que se tenis grandes, la notificación,
+- **[46:01]** evitar publicaciones de patriculas y otra podíamos ver para esta pergiedad o de problema,
+- **[46:14]** es verificar el arquitectura del sistema, entonces he solitado, sería la revisión de
+- **[46:34]** código fuente, verificar que el software utiliza un patrón o una norma adecuada en su desarrollo,
+- **[46:53]** pasado en los que era molinado 24 y a el docente normalizó, tendró que poner a estar le
+- **[47:00]** clieptusando y comirle en el doctor, vamos a contizar un poquito, tenemos un recurso
+- **[47:12]** importante, como es el video, y pues voy a que va a pintar ya para que te voy a ser
+- **[47:31]** ¿Cómo siguiente punto les voy a dar a conocer las metas de COVID-19, las metas de COVID-19
+- **[47:38]** de vez a una callez que van a ser metas corporativas, es decir, que estas van a consolidarse,
+- **[47:44]** van a reducirse y van a ser actualizadas y revisadas, estos pasan de 13 a 17 metas, estas metas de
+- **[47:52]** eliminación también son de los esfuerzos en la tecnología de la información, con los objetivos
+- **[47:57]** en negocio, estas no van a pasar a ti mismo de 17 a 13 metas, en las últimas era llamadas las metas de la
+- **[48:05]** tecnología de la información, eran los llamados COVID-5, esta actualización busquen si aclarar
+- **[48:12]** frequentemente en la confusión porque se pensaba en sí, que estos eran objetivos internos del
+- **[48:18]** departamento de la tecnología de la información, los dominios COVID-19, el dominio COVID-19
+- **[48:26]** es singular al COVID-5 en COVID-19, los objetivos de gobierno y los objetivos de gestión
+- **[48:34]** son aquellos que se dan a conocer centro de este tipo de dominio, dentro de este tipo de dominio
+- **[48:40]** encontramos los objetivos de gobierno, entre ellos se encuentra el evaluar, dirigir y monitorear
+- **[48:47]** conocido como EDM, este dominio se basa en un organismo de gobierno que va a evaluar las opciones
+- **[48:56]** de estas técnicas, de las direcciones de las degerentes, con respecto a las opciones de estas
+- **[49:01]** técnicas, en lejidas y que se va a monitorear en la consecución de dicha estrategia, y ese mismo
+- **[49:08]** las y los objetivos de la gestión son los siguientes, es de que ya que es dividida por
+- **[49:15]** a porque es alinear, planificar y organizar esa boda, la organización en general por estrategias
+- **[49:24]** actividades de apoyo entre otros, la segunda es construir, adquirir e implementar conocida
+- **[49:30]** como BI, este es encargencia de la definición, la discusión y la implementación de soluciones
+- **[49:37]** de la tecnología de la información con la ciudad como T, entregar, dar servicios y
+- **[49:43]** soportes, la tercera conocido como T, este es, es de que el que aborden T le ejecución operativa
+- **[49:49]** y el soporte de servicios del TEI y monitorear evaluar y valorar conocido como EDM, que
+- **[49:57]** aborda la motorización y la conformidad de la TEI y los objetivos del desempeño interno
+- **[50:04]** dentro de la organización, bien, más pueden observar justamente con parte de un video relacionado
+- **[50:17]** hoy, tema por y dos, de nosotros podemos decir que en el domínio de COVID, se nos permitió
+- **[50:28]** abarcar en este video, más objetivos donde se incorpora esta simulidad y se le deeme
+- **[50:40]** en algo que dice el video que va a loar dirigir y no ni tolizar, sonos objetivos del gobierno.
+- **[50:50]** Todos lo danismo a San Epo, el blun, dirigen y un poquito bien. Para esto pues es muy importante
+- **[50:58]** tener claro que COVID tiene sus metas, según el video nos dice que tenemos la metra en caca
+- **[51:09]** y cada una de estas tiene sus biobusores, a más de eso tiene metas corporativas, metas alineación,
+- **[51:16]** los objetivos del gobierno, buenos objetivos de este video. Entonces COVID gusta realmente es mejorar
+- **[51:24]** el servicio de la TEI que tenemos en las organizaciones y siempre alinearlo con los objetivos del
+- **[51:32]** negocio, a más de esto pues hay una palabra muy importante que en los objetivos de vestión
+- **[51:39]** los dios de conseguir el video COVID, COVID, alinea, planifica y organización, ya por eso también que
+- **[51:48]** hacíamos estos procesos en un placer anterior, cuando hemos creído algo de COVID, teníamos el
+- **[51:53]** país, es construir, aquirir e implementar. Entonces, otros partados que nosotros consideramos
+- **[52:06]** el COVID son muy importantes para poder tenerlos en labor, para poder aplicar, pensar, pensar,
+- **[52:13]** el país, conseguir aquirir e implementar el nemo, elitorial, el valor, el valor. Esos son los
+- **[52:21]** principios, y dentro vez hay un signo de procesos y actividades, ¿no? Que nosotros podremos justamente
+- **[52:28]** abordar para implementar los en las condatizaciones. Entonces, meto con esta partado pues vamos
+- **[52:39]** a continuar, me indicando las indicaciones finales sobre esta. Pint, tengo también aquí en Plata
+- **[52:50]** para hablar por la cual algo sobre COVID, estamos procesos habilidades, estamos cinco que
+- **[52:56]** ha más explicado, que lo sé su implementación de COVID y que estamos procesos, lo tenemos que
+- **[53:01]** llevar el fleque. Sí, y me interesa algo interesante, donde dice el dominio, planificación
+- **[53:10]** de organización, definido un planeta pico en de y el ejemplo del proceso, hay que sesión implementación,
+- **[53:17]** el lado se equilibrio y mantener software, entrega y soporte, el DS5, va a asegurar la seguridad
+- **[53:24]** los sistemas y monitoreo y evaluación en medio de su prohibición de procesos. En esto pues
+- **[53:32]** hemos terminado la clase, y voy a explicarle de una idea también de que el apartado de
+- **[53:39]** que es la preemisad. Aquí está la tarea 1.8, bien se el cazón se distiebre el que en el 1 de
+- **[53:51]** naraz 8, la mañana para poder revisar, aquí tenemos un taller básico fundamental, no dice,
+- **[54:12]** que desarrollaron un análisis profundo, los procesos son habitadores de incrementación de COVID,
+- **[54:17]** así que no son cazión, cactica en hacer software que construyó la cible y consolía a los
+- **[54:22]** cocinques de cridos de gobierno de COVID. ¿Qué no dice crear una incorporación de COVID en una
+- **[54:31]** empresa? Esplica. Y identificación de necesidades, planificación de implementación y monitoreo
+- **[54:39]** y monitoreo. Cuando lo tenemos que hacer, puede ser un cuarto de la incorporación o
+- **[54:45]** si no das tablas, hay un inconveniente y esto me sube hasta el día bluades. No hay más,
+- **[54:52]** porque ya se los acaben y se me explitó que pasamos hasta el día al 1, no? Entonces por favor
+- **[54:58]** van el especial punto en las evaluaciones, tengo el forma, tenemos aquí la evaluación
+- **[55:04]** normativa y en incacero, esta vence de igual forma es un debate, no dice, abre el en un
+- **[55:14]** paper y básicamente sube la imagen, no? En este tema te han partido simplemente en una participación
+- **[55:24]** por cada incluyente para poder acabar sai, y de evaluación parcial dos, tenemos la
+- **[55:39]** exiguncista, para el veintidógenos, pero siempre se hay avanzate tiempo, igual dentro de la
+- **[55:47]** en la incumenienta, transmito el en término de pensión y esto consiste en lo siguiente, ¿no?
+- **[55:54]** Es seis preguntas, y de luna en seis, de un total de vinigua, probando de preguntas, sí,
+- **[56:03]** aleatorias, por ejemplo, voy a ver las preguntas aquí en esa lente en seis, de que se trata
+- **[56:10]** simplemente preguntas de unción muy tible, ya, de la siete a la diez, salen un total de
+- **[56:16]** cuatro preguntas, pero se aleatorias, aquí tenemos que considerar que los son en sails, donde
+- **[56:25]** encaren sails, aquí no hay ejemplo una respuesta correcta, dice caren sails y se expliquen que
+- **[56:31]** con si esté covinhos y importancia para el gobierno de teín, el organización, para poco
+- **[56:36]** por favor, en este sails básico obligatorio de tener infrecerlo y secucilio en la conducción, y
+- **[56:43]** la pregunta 11, a la 14, se mostran 4, pero con reatorias, en primer control de 14, en
+- **[56:50]** el debate con preguntas, y igual forma, son mensa y un manminucioso, dice de comparación
+- **[56:55]** modelo de gobernación de teín, calvermo y con clodin, cuáles son así militudes y la
+- **[57:00]** mejorencia de esos jugos de explicación, ponen para rafos para poder contribuir con en la
+- **[57:06]** secucilio, y esta forma con completamos el trabajo, entonces, está imponido en elevación para
+- **[57:15]** ciertos, está imponible en negocio formativo, por favor, lo son bien, la gente es
+- **[57:24]** parcri, si del recuende dos, yo el de lunes y a suvo, en frecuende dos, trabajos
+- **[57:31]** agrasados, no olvides, por favor, por favor, para que tenga consideración, es la
+- **[57:45]** no, pero que, en su trabajo, un comentado, donde quiera que vayan, siempre trabaje con
+- **[57:55]** las normas, trata de incorporar normas, ya que eso es muy importante para las
+- **[58:01]** organizaciones, ellos se sientan respalado y se entan siempre, seguros de lo que pensamos
+- **[58:07]** de cerco a cotar, una organización se va a sentir seguros y usted aplica a estantes normativas
+- **[58:16]** internacionales, y de esta forma pues, vamos a ser las cosas de la mejor manera y no olvides
+- **[58:25]** siempre tenga sentido de pretenencia o tenga empatía y sobre todo, si no está por
+- **[58:36]** demás, que tenga valores, tratemos bien a las personas para que no traten bien y en la
+- **[58:45]** misma manera pues, hoy me he visto este nuevo año porque ya no tenemos otro, ya se nos
+- **[58:54]** ha marcado, este año que seguí en el nuevo año pergo y el que estamos dejando en
+- **[59:00]** que los vivimos en 16, se ha en los 16, si pues tenemos la verdad, la vida, buena salud,
+- **[59:06]** llena de éxitos para la de esta forma nosotros poder contemplar y a la de sajo, un infuerto
+- **[59:14]** abrazo, un feliz año para cada uno de ustedes, una buena navidad, junto a sus
+- **[59:20]** electrivos del Corio y esta forma que estamos hablando o cerrado, 20 años de 1996 y en
+- **[59:28]** el 17, viene de energía y en la dirección es y sobre todo, en el 2017, si viene de
+- **[59:36]** su meta, ser ingeniero, si, ya prácticamente acabamos, el último semestre de la gente viene
+- **[59:43]** por qué de las trajefocas y hasta afectéjando, ya su ingeniería, prácticamente,
+- **[59:50]** así sería, jóvenes, éxitos, en un año son polegas, he dios al mundo regional y se tenga
+- **[60:00]** siempre, como el semestre del año en el caso de todos, ¿eh?

@@ -1,0 +1,800 @@
+# Transcripción: Semana_7_Recomendaciones_Agradecimientos_Referencias-20261207_183027-Grabaci_n_de_la_reuni_n
+
+- **Duración:** 120.5 min
+
+---
+
+- **[00:02]** de hoy, de hoy siete de diciembre, se escucha por favor Antony, sí, sí se
+- **[00:11]** escucha, ingenio, perfecto, muchas gracias, bien, damos inicio, entonces voy a
+- **[00:21]** compartir pantalla y Antony, confirme, si se está compartiendo la
+- **[00:38]** de positiva, sí, sí, se está compartiendo, perfecto, listo, muchas gracias, y
+- **[00:48]** vamos a esperar, entonces, o mientras esperamos que los compañeros se
+- **[00:54]** se conecten a clase, vamos a avanzar con la temática de día de hoy, referente a
+- **[01:02]** la sección de recomendaciones, agradecimiento, referencia de bibliográficas en
+- **[01:07]** mapa y sus anics, seguimos viendo la depositiva, perfecto, listo, a estos, bien, como
+- **[01:42]** índice de esta sección de clase, tenemos información general, objetivos y
+- **[01:46]** resultados de aprendizaje, hablaremos ya sobre la sección de recomendaciones, agradecimiento,
+- **[01:52]** referencia, sin mapa, y sus anicsos luego revisaremos la evaluación formativa y la
+- **[01:58]** teréutónoma para esta semana, las conclusiones de la clase y el cierre,
+- **[02:03]** empezaremos entonces como objetivo de aprendizaje de esta sección de clase, se está
+- **[02:11]** implementada secciones de recomendaciones, agradecimiento, referencia de bibliográficas en
+- **[02:16]** mapa y anicsos de un artículo científico en ingeniería de software, mediante la
+- **[02:28]** selección de datos y fuentes importantes y la redacción de estas secciones utilizando
+- **[02:33]** la presentación muy timedia y herramientas web 2.03.0 para el fortalecimiento de competencias en la
+- **[02:41]** producción de documentos científicos, claros y pobres, como resultado de aprendizaje tenemos
+- **[02:49]** el redactar un artículo científico utilizando un estilo adecuado en el área de conocimiento de
+- **[02:55]** trabajo de investigación en la ingeniería de software, entonces nos vamos a la parte inicial de esta
+- **[03:06]** clase comentando acerca de la entrega del trabajo autónomo para esta semana, tiene conexión
+- **[03:17]** o relación con su proyecto integrador. Por lo tanto me gustaría saber la opinión de Antoni
+- **[03:25]** Antoni Gabriel, ¿cómo están avanzando en su proyecto integrador? Bueno, respecto a proyecto integrador,
+- **[03:34]** estamos a ir adaptando el respectivo, el respectivo documento relacionado con ellos, o sea,
+- **[03:45]** y a con el juego de mat, de momento estamos avanzando de apoco, porque más nos estamos enfocando
+- **[03:53]** en la aplicación porque nos ha pedido más eso de ingenierio, una báncie de ello, es algo me
+- **[04:01]** di extraño, ya que en un inicio no se enfocaban, nos podemos en la documentación y luego en
+- **[04:05]** aplicación, pero en esta vez nos pide el todo y avanzada en la aplicación, un poco más, es un
+- **[04:13]** irña, y listo, gracias Antoni, entonces hay vamos a tomar una decisión, estamos ya en la semana 7 de
+- **[04:21]** clases, faltándonos una semana más de contemidos, en donde ustedes ya deben presentar el trabajo
+- **[04:31]** final de esta signatura, que es el artículo científico, vamos a llamarlo así el borrador de
+- **[04:38]** la artículo científico, por lo tanto, toda la parte de metodología que ya tiene, o sea,
+- **[04:46]** o que a menos ya la tiene en caminada o vista como realizar, pues la aplicación móvil,
+- **[04:52]** la ave, y sobre que este destinado por grupos, estaría redactada dentro de este borrador
+- **[05:02]** de la artículo científico, sin embargo, la parte de lo que son resultados, conclusiones,
+- **[05:12]** recomendaciones que vamos a finalizar de ver el día de hoy, eso pues habría que realizarlo,
+- **[05:21]** no, no digamos lo de manera de manera ficticia, sino digamos lo acercándolo más posible a lo
+- **[05:29]** que se pretende obtener, porque si bien es cierto, la parte de desarrollo aún no la tiene
+- **[05:35]** finalizada, o esta media es verdad, y hasta finalizar la pasará la segunda fase que yo ya tengo
+- **[05:44]** que pasar la nota en esta primera fase, entonces la idea de la signatura ha sido empatar los
+- **[05:51]** conocimientos que se imparten con la parte práctica del proyecto integrador, entonces como todavía
+- **[06:01]** el proyecto integrador finaliza en la segunda fase donde la signatura ya termina, pues nos
+- **[06:08]** vemos obligados a que la parte de resultados, recomendaciones, discusión, conclusiones, sean adaptadas
+- **[06:20]** al tema, pero no están desarrollando, no van a ser las reales, no van a ser las definitivas
+- **[06:27]** ni las, ni las que salga de su proyecto, pero servirán para poder dar una nota de esta
+- **[06:35]** signatura, la parte de las referencias bibliográficas y anexos creo que eso sí, eso sí perdón
+- **[06:43]** estaría la mano de ustedes, por cuanto se entiende que para la parte de introducción,
+- **[06:50]** para la parte de metodología, han buscado o tienen ya aceptadas referencias bibliográficas.
+- **[06:58]** Antón, mi vídeo en la palabra.
+- **[07:02]** Bien, y genial, respecto a las referencias bibliográficas, usted no se ha enseñado que, con, por ejemplo,
+- **[07:11]** si son varios autores, se tiene que poner etal, pero hemos usado algo, si mirada a engord, autocitas,
+- **[07:21]** escargado de la nueva etal, no vemos a paseptima edición, pero ahí escribe y otros, es un pequeño
+- **[07:27]** problema ahí, entonces, para generar las autocitas, al final, las referencias bibliográficas
+- **[07:34]** se hace de esa manera, pero no sé si a de haber otra cosa que instalar o yo que sea para, en caminar
+- **[07:44]** yo, como no se enseñó. No, no, no, Antón, no, no hay problema con eso, y de hecho aprovecho
+- **[07:51]** la pregunta que me hace, porque en tutorias también despeje otra en que tú muy parecidas,
+- **[07:57]** a ver, Antón, cuando nosotros ponemos eta a ele, en español significa y otros, por lo tanto,
+- **[08:08]** si su programa, si su software o el gestor bibliográfico que estoy utilizando, le está citando
+- **[08:15]** en español, no hay ningún problema porque está dentro del formato de las normas a paseptimedición.
+- **[08:21]** Entonces, si trae con eta a ele o y otros está correcta, me he necesitado la bibliográfica,
+- **[08:30]** las referencias bibliográficas, ¿de acuerdo? Perfecto, entonces, ingenier. Ya, y ahí otra pregunta
+- **[08:40]** que salió en tutorias decía, usted nos enseñó un artículo, un ejemplo de un artículo, solamente
+- **[08:49]** de redacción bibliográfica, y es cierto, en una sección anterior de clase, yo les compartí
+- **[08:57]** un artículo del desarrollo de software visto desde un estudio bibliográfico, pero eso no quiere
+- **[09:06]** decir que sólo así se dera entregar el artículo, no, es eso un tipo de artículo, de revisión
+- **[09:15]** bibliográfica y a nosotros artículos que son originales en donde uno va contando todo el experimento
+- **[09:21]** toda la metodología del desarrollo de software. Y en las tutorias en el video creo que no les
+- **[09:30]** puede cargar en el blaco, pero si lo compartí al video de la tutoria, no sé si es su correo
+- **[09:37]** les llegó, si quisiera que me confirmen, por favor, en el video de la tutoria, si les mencioné,
+- **[09:44]** ustedes pueden escribir el artículo, según el punto de vista que quieran enfocar, lo si quieren
+- **[09:50]** hablar únicamente del desarrollo, pues del software adelante se lo puede hacer con sus secciones
+- **[09:58]** de introducción, materiales resultados, conclusión, recomendaciones, etcétera. Pero si dice
+- **[10:05]** no, yo quiero enfocarme a la parte teorica de la redacción bibliográfica porque utilizado
+- **[10:11]** un métodoón. Prisma para elegirlos los artículos, también lo puede hacer, entonces
+- **[10:18]** tenemos esos dos tipos de enfoques de los artículos científicos y son validos y nada más
+- **[10:24]** faltaría adaptarlos al formato de la redista que se liga. De acuerdo, entonces lo que les digo
+- **[10:31]** yo en clases no es lo único que existe. Entonces, en cuanto a la referencia bibliográfica
+- **[10:38]** te a él o yo otro, está bien en inglés, lo otro en español, los artículos de
+- **[10:47]** referencia bibliográfica, los artículos originales, todas esas opciones tienen ustedes disponibles
+- **[10:53]** para que puedan presentar su suborrador de artículos científicos. De acuerdo, bien, hay alguno
+- **[11:02]** trinquetud antes de empezar. Yo tengo otra, la siguiente semana, si no me equivoco, tenemos
+- **[11:10]** ya lo que es la evaluación del segundo parcial de la signatura. Entonces, sentiendo que para
+- **[11:17]** el siguiente lunes, al terminar la sesión de clases, está planificada pues la evaluación
+- **[11:24]** en el blaco. Entonces, tomar en cuenta esa parte, asimismo ya esta semana será la revisión
+- **[11:32]** de los, de las calificaciones, porque hay que ingresarlas al sistema. Entonces, quién
+- **[11:39]** es no han entregado por a obesito acción, las actividades 4, 5, 6, por favor, enviarlos
+- **[11:48]** para no estar haciendo, pues, papel e os o gestiones extras al final para poder subir la
+- **[11:54]** nota. Hasta la fecha del siguiente martes, me parece sí. Hasta el martes 15 de diciembre
+- **[12:04]** tengo para subir en el sistema, las notas de la evaluación frecuente. Entonces, quién
+- **[12:12]** es no han entregado los trabajos por favor hacerlo en esta semana o comunicarse conmigo
+- **[12:17]** directamente para que no se quede con cero o como alguna corrupción en algún trabajo.
+- **[12:25]** Y no tener que hacer luego gestiones para subir la nota de acuerdo. Pues empezamos.
+- **[12:33]** Entonces, esta sesión de clases llendo ya hacia el final de la redacción de un artículo
+- **[12:39]** científico, ¿qué va a ser el trabajo? Pues que ustedes ya la semana que viene,
+- **[12:49]** a más tardar lo presentaría. Si me gustaría, por favor, que la medida de lo posible,
+- **[12:58]** me ayuden con sus cámaras, en sendidas, de vida, en chefe, son muy impar, por favor,
+- **[13:06]** y me pueden ayudar. Bueno, recordemos analisemos y inferir que es lo que vamos a realizar esta clase.
+- **[13:16]** Y, parto de un caso, gracias a San Gelanto, ni gracias las cámaras, parto de un caso de un
+- **[13:24]** contexto, pues ficticio, un caso ficticio que me sirve, pues justamente, para poder recordar la clase
+- **[13:32]** de la semana anterior. El contexto dice, un equipo de desarrollo un sistema de gestión
+- **[13:39]** de inventarios para una cadena de ferretarias, obtuvo resultados positivos, pero al redactar
+- **[13:47]** el artículo dudo sobre qué recomendar. Aquí en agradecer y cómo ordenar la referencia
+- **[13:56]** de bibliográficas. Entonces, recordemos qué diferencia existe entre una conclusión y una recomendación.
+- **[14:07]** Dentro de un artículo científico, mencionemos un ejemplo de cada uno aplicando el o aplicado
+- **[14:18]** al sistema de inventarios en este contexto ficticio que acabó de mencionar. Para esta primera
+- **[14:26]** pregunta, me va a ayudar por favor. Muy merpaul, me escucha. Muy merpaul, se, eh, Guamán.
+- **[14:39]** Sí, que sí, para lo que está y camino así. Sí, aleye, sí le puedo ayudar, pero esto y también
+- **[14:45]** ya, perfecto. Perfecto, ya, regresen en un momento muy mer. Vamos con la siguiente pregunta que
+- **[14:52]** dice, ¿por qué las recomendaciones deben derivarse de los resultados y no de las opiniones
+- **[14:59]** personales. Decir, estamos ya concluyendo la redacción de nuestro artículo que bien dije
+- **[15:05]** la semana anterior, nace de la redacción de su informe del proyecto integrador. Entonces,
+- **[15:11]** ya tienen la quieta. Estamos concluyendo esa redacción y cuando voy a recomendar algo del proyecto
+- **[15:22]** en sí, esta debe derivarse de los resultados y no de las opiniones personales o sujectivas que
+- **[15:33]** en mi grupo de trabajo tenga o yo tenga, ¿no? Entonces, ¿por qué debe pasar eso? ¿Por qué debe ser así?
+- **[15:41]** ¿Explica qué ocurriría si un artículo de software recomienda migrar a la noved, algunos datos,
+- **[15:49]** sí que estos sean sustentadas. Para esta segunda pregunta, por favor me va a ayudar,
+- **[15:56]** Jeffers o Mauricio. Jeffers o Mauricio, ¿sincuenta?
+- **[16:07]** ¿Próbste de camino a casa en los diminutitos llegó por?
+- **[16:13]** Listo. Y hasta tanto, vamos con la última pregunta que dice, si un artículo no incluye
+- **[16:22]** agradecimientos ni anexos, ¿qué información sobre el proceso y el apoyo recibido se pierde?
+- **[16:35]** ¿Qué información sobre el proceso y el apoyo recibido se pierde? Arbumenta con un
+- **[16:41]** caso de desarrollo móvil, un caso de los que ustedes están haciendo sobre desarrollo de
+- **[16:47]** aplicaciones móviles y explica qué artefacto llevaría a un anexo. Es decir, ¿qué incluiría
+- **[16:57]** niños anexos de este artículo? Me ayuda, por favor, David, David Bacca. En los anexos
+- **[17:16]** incluía el código fuente. Por ejemplo, no, cierto, los anexos podrían incluir el código fuente.
+- **[17:25]** Pero la pregunta dice, si un artículo no incluye agradecimientos ni anexos y información sobre el
+- **[17:34]** proceso y el apoyo se pierde, se perdería el código fuente, ¿qué más se da bien?
+- **[17:40]** ¿Se pierde quiénes aportaron en el desarrollo? Ya, parece los agradecimientos. En los
+- **[17:50]** anexos también se puede poner, por ejemplo, en entrevistas, la mayor parte de la entrevista realizada,
+- **[17:58]** esa es cosa, los, las partes importantes del archivo lo cual ya no se puede integrar resultados
+- **[18:06]** porque ya sobrepase el límite, los de esos se podría perder. ¿Y qué tal de la parte
+- **[18:17]** David de fotos, de tablas, extensas, tal de una figura, todo lo que ya no incluía, por eso,
+- **[18:26]** todo lo que ya de resultados ya no va a basteció, esos incluyen anexos, pero como se ya no hay,
+- **[18:33]** se pierde todo eso. Ya, y David, el data se o el conjunto de datos o el archivo, con el
+- **[18:42]** cual hizo sus proyectos o pongamos, que supongamos que tiene algunos meiras de, de tamaño,
+- **[18:52]** lo incluiría en anexos, también. Se lo incluye esa, artes y es que llegue a incluirse
+- **[19:04]** pero de ahí no, o dónde dejaría eso, o lo pondría la redacción del texto principal.
+- **[19:13]** No, no sé, pues vía como redacción tan resultado de tal cosa y listo, porque si es demasiado
+- **[19:19]** pesado, no, y lo verían. Así es, y no, y no habría espacio, no, al menos en el artículo para
+- **[19:28]** colocarlo, ni en el contenido principal ni en los anexos, donde crees que irían este anexo
+- **[19:38]** o David, o no, o nunca lo incluyen ningún lado, David. Si es que llegase a ser 100% esencial para
+- **[19:56]** demostración o algo, se le incluiría parte de nunca un compromiso, pero si es que no llegase
+- **[20:03]** en el sesión no incluye. Ok. Ok, listo David, gracias. Gracias, David, la intervención.
+- **[20:13]** Voy a regresar con la primera pregunta con el primer paúl.
+- **[20:20]** ¿Ugo a mi jefe, una noche?
+- **[20:25]** Bueno, noche.
+- **[20:26]** Aquí los que no dice, los los, y los que ustedes me decía, las dos, ¿cuál era mi, pero
+- **[20:34]** los casos pictísel y la cifra y la iniciativa grano?
+- **[20:38]** Bueno, ¿qué diferencia existe entre conclusión y recomendación dentro de un artículo
+- **[20:44]** científico?
+- **[20:45]** Ya, la conclusión es un sistema de gestionado de inventario, o sea, ¿qué por ejemplo no
+- **[20:51]** tal, algo que nosotros ya podemos describir, o algo que ya podemos, nosotros de dar como
+- **[21:00]** resultado. Por ejemplo, el CEO digo que 20, 30 productos y de los 30 productos en la conclusión
+- **[21:07]** es que de los 30 productos de los 20 están al 100% de los materiales y el 10% de
+- **[21:17]** estante no está, todos los la conclusión es que se llegó a una 90% del pregar o la que
+- **[21:23]** tiene con mis productos, como se dice, eso es un ejemplo que él pondría, si estoy bien
+- **[21:31]** o mal, no le escuché, no, pero hablamos entre conclusión y recomendación muy
+- **[21:41]** mer, y la recomendación, yo lo que recomiendo es cambiar tal vez de proveroro o que
+- **[21:48]** se yo, en este caso nosotros estamos haciendo un software, nosotros recomendamos directamente
+- **[21:53]** por ejemplo, y así digo que en la recomendación es mantener los deseas, los deseas,
+- **[22:00]** los deseas activos, por ejemplo, por caeras del sistema, o esa parte, entonces la recombra
+- **[22:06]** conclusión es algo concreto y la recomendación son algo que yo podrás hacer en el futuro,
+- **[22:12]** eso más.
+- **[22:14]** listo, listo, Wilma, muchas gracias, solamente ahí recalcar que cuando hablamos de conclusión
+- **[22:22]** no hablamos de resultados, entonces en la conclusión yo no voy a poner, se obtuvo
+- **[22:28]** el 80% de efectividad, no, no, ahí no pongo así, eso pongo en la sección de resultados,
+- **[22:37]** en la conclusión lo que hago yo es poner el significado la interpretación de ese resultado,
+- **[22:46]** si obtuvia el 80% de aciertos en tal prueba, qué significa eso, qué implica, qué consecuencias,
+- **[22:56]** tiene que se puede cumplir que el sistema funciona, no funciona, que la metodología
+- **[23:02]** es la adecuada, no es la adecuada, que se logró cumplir con la hipótesis, no se logró que se
+- **[23:09]** compreva, que se verifica, etcétera, no, en ese sentido, va la conclusión, y entras que
+- **[23:16]** la recomendación, como bien lo dijo Wilma, pues es una sugerencia, es un, una porte incluso
+- **[23:25]** un trabajo futuro, sí, se recomienda que para la siguiente versión de este proyecto,
+- **[23:32]** si utilice esta tecnología de desarrollo o esta metodología o o qué es ello, tener
+- **[23:41]** otro tipo de aportes económicos, etcétera para el desarrollo del proyecto, entonces
+- **[23:52]** tener cuidado con esa parte, listo, gracias Wilmer, no sé si está ya por aquí,
+- **[24:00]** el Jefferson, sí, sí, pero ya vamos con la segunda pregunta, es de analizar, no, porque
+- **[24:09]** los recomendaciones deben de arribar a este de los resultados y no de opinión es personal,
+- **[24:13]** ¿no?
+- **[24:15]** ¿Qué ha ver, lo que entiendo es que una recomendación es una interferencia científica,
+- **[24:20]** ¿no?, debe de ser una consecuencia lógica de la evidencia presentada y no una preferencia
+- **[24:27]** del autor, si se basara en datos o opiniones personales, seron pelada, la coherencia, el
+- **[24:36]** lector no puede ver el canni, ni de aplicar el razonamiento que lleva la acción a sugerida,
+- **[24:42]** en el caso de la o qué es de la novedad sin datos, o es si un artículo de software
+- **[24:49]** se recomienda migrar a la novedad sin métricas, el doctor no puede evaluar si la decisión
+- **[24:56]** es pertinente para su contexto, ya, entonces prácticamente lo que, y es, es, por ejemplo, la
+- **[25:07]** diferencia científica es la, el proceso lógico de sacar una conclusión a partir de
+- **[25:12]** lo que es los datos, sería prácticamente eso, correcto. Entonces, Jefferson, estaríamos
+- **[25:20]** diciendo de que si pasara esto de que se recomienda migrar a la novedad, usar este software o
+- **[25:28]** esta metodología, estaríamos diciendo que el lector, en otras palabras, los investigadores
+- **[25:34]** no va a poder replicar este, este experimento a futuro, ¿no?
+- **[25:42]** prácticamente. Así es, sin datos que los sustenten, no habría manera de replicar el
+- **[25:48]** experimento el proyecto. Claro, no había un proceso lógico, con los datos recabados.
+- **[25:56]** Un correcto, listo, Jefferson, muchas gracias. Ayo, una última pregunta que tengo de recordar,
+- **[26:03]** dice que elementos debe tener una referencia bibliográfica en apacete, creo que es tan poco
+- **[26:09]** bueno, redundante, puede ser, porque ustedes ya han venido trabajando con estas, con este formato,
+- **[26:17]** ya algunos semestres, entiendo que hay algo, probablemente que pudiese prestarse a mayor
+- **[26:26]** explicación, ya lo vamos a ver en un momento, o las preguntas que ustedes tengan, como
+- **[26:31]** la que hizo Anto ni al inicio, que fue muy acertada en cuanto a que conocen cómo se debe
+- **[26:39]** visitar esa parte de otros investigadores, ¿no? Este, y dice, ¿por qué debe coincidir
+- **[26:46]** con las citas, con las citas del texto? No habrá el menos cuatro elementos y explica su
+- **[26:54]** función. Como dije aquí, pues es importante que el estilo de citación se mantenga en todo el documento,
+- **[27:04]** tanto en las citas al pie de cada parrafo o entre parrafos, como al final en la sección de referencia
+- **[27:11]** bibliográficas, debe tener este mismo estilo de citación. Entonces, si hubieran más inquietudes
+- **[27:23]** para dar este tema, pues lo vamos a ver en un momento. Perfecto, gracias, y con esto nos vamos a
+- **[27:29]** hablar, entonces ya de lo que es la sección de recomendaciones en las cuales, pues vamos a dar
+- **[27:35]** una breve definición, y que, alias vos principales, se deben ubicar, así como también algunos
+- **[27:45]** tips de redacción sobre la misma. Entonces, a este punto, ustedes ya tienen su resultado
+- **[27:53]** de su proyecto, de su software, de la solución, al problema, ustedes ya tienen vistos los resultados,
+- **[28:03]** en porcentajes, en valores, en datos cualitativos, es un buen o es malo, es excelente,
+- **[28:12]** en fin, ya tienen los resultados. Y ya pudieron haber realizado las conclusiones, entonces,
+- **[28:21]** ¿qué va en la sección de recomendaciones que es lo que sigue?
+- **[28:25]** Dice que una recomendación es una propuesta fundamentada y accionable, ya no puedo recomendar algo,
+- **[28:35]** que no lo voy a poder hacer, que no va, que no va a ejecutar una acción que se puede hacer.
+- **[28:42]** En orienta decisiones futuras, o sea, que también, como lo dijo algún compañero, en la recomendación,
+- **[28:51]** yo puedo poner qué se puede hacer a futuro, trabajos futuros. Hay algunas revistas que, como lo expliquen
+- **[28:59]** tutoría, hay algunas revistas que divide, solo sección de recomendaciones y otras, solo trabajos futuros,
+- **[29:09]** y hay otra que lo unen. Dice, en la sección de recomendación, incluye trabajos futuros. Eso va
+- **[29:17]** de pender de la revista que se lija. Si me quedó pendiente que me confirme, si tienen acceso al
+- **[29:24]** video de la tutoria, ahí dice más explicaciones acerca de las revistas. Entonces, por favor, si alguien
+- **[29:32]** puede revisar y me confirma, tanto ni si lo tienen al video, lo tienen en su correo, cuando se compartió
+- **[29:40]** porque fue algo raro y aquí se copiándles en el Blackboard, no me permitió, solo me permitió
+- **[29:46]** enviar como el grupo. De verdad, desde el Blackboard y más o menos, desde el almacenamiento
+- **[29:56]** del time, la caepeta, esa desde The Coldings, de verdad es que siempre me ha salido recientemente
+- **[30:04]** que solo hay el video vacío, no hay nada, me paso también con todos los materiales, me quede
+- **[30:11]** como qué pasó, pero accediendo directamente a lo que se ha grabado de la tutoria o sea, en el
+- **[30:22]** vane, el que tenemos aquí, entramos a detalles y ahí se muestra el resumen y ahí sale el video de esa
+- **[30:30]** manera, pero usted está hablando en el Teams, exact, en el Teams, ya lo deado, no estoy hablando
+- **[30:39]** muy revista, bueno, pero entiendo que las clases anteriores en el Blackboard si están subidos
+- **[30:47]** los videos, ahí le revisan, por favor, si pueden acceder, si no me avisan, me avisan para
+- **[30:58]** solucionarlo, muy bien, o en la función de la sección de recomendaciones en el artículo,
+- **[31:10]** este cierre es ciclo de investigación, acción, cierre es ciclo de lo que se proponiese
+- **[31:18]** y la acción, conecta resultados con mejores concretas y demuestra su utilidad paráctica,
+- **[31:29]** modíje la recomendación, es no es algo teórico, o lo general no dice, refierase a este autor para
+- **[31:38]** encontrar más información, ni dice refierase a este libro, en donde vaya a mayor explicación,
+- **[31:43]** eso no es una recomendación, en software suele traducirse en cambios de proceso, productos,
+- **[31:52]** o nuevas líneas de estudio, sí, entonces creo que está claro cuál es el horizonte, cuál es
+- **[32:00]** hacia dónde se debe de enfocar la escritura de la sección de recomendación, diferencia con las
+- **[32:09]** conclusiones, la conclusión sintetiza y responde a los objetivos, ya dijimos, algunas clases
+- **[32:19]** anteriores, por cada objetivo voy a generar al menos una conclusión, la recomendación propone
+- **[32:28]** qué hacer después, o en quién y bajo qué condiciones verificables, cuál es la diferencia
+- **[32:38]** con las limitaciones, la limitación reconoce, alcances, restrecciones de la estudio, es decir que
+- **[32:47]** hay algunas revistas que le ponen en una sección de limitaciones, fíjense ustedes entonces, que
+- **[32:53]** según el formato de la revista, yo pongo ciertas secciones o no, o las uno, o sea, no es porque
+- **[33:02]** la profesora y escrito que debe haber o hay explicado, que debe haber una sección de
+- **[33:08]** limitaciones que tiene que ir obligatoriamente no, depende del formato de la revista, para
+- **[33:17]** la carrera ustedes entregan un informe del proyecto, y el informe tiene un formato, es lo
+- **[33:24]** que el formato les pido ustedes tienen que poner, lo mismo sucede con las revistas,
+- **[33:33]** en tipos y técnicas, mejoras al producto o al código, por ejemplo, digamos, que mejor
+- **[33:43]** hace pueden hacer al app, a la aplicación móvil, o al código que se ha escrito, por ejemplo,
+- **[33:53]** adoptar pruebas de regresión automatizadas en apis de pago, con un medio de validación o
+- **[34:01]** de validación, citando responsables, métricas, etc. Tipos de proceso y organización ajustar,
+- **[34:11]** por ejemplo, la metodología ágil, la revición de código, para la organización de finir
+- **[34:18]** políticas de calidad, capacitación, o gestión de riesgos en plazos razonables, serían
+- **[34:26]** algunas delas en recomendaciones que se podrían citar, y también se puede incluir ahí
+- **[34:35]** la parte de investigación futura ya sea para forseguido, o si la revista tiene informato
+- **[34:44]** una sección de trabajos futuros, en donde se plantean preguntas abiertas, se replica el estudio
+- **[34:52]** con más muestra, hay artígenas que dice para el siguiente estudio, se deberá aplicar una
+- **[35:01]** muestra de mayor tamaño, porque parece investigación no se tuvo el recurso suficiente, entonces
+- **[35:11]** te dice replica lo, pero con más muestra o evalua tecnología emergentes, como por ejemplo,
+- **[35:21]** y si hemos este sordo, pero para una siguiente versión, se recomienda utilizar ya, es alguno de
+- **[35:29]** los ejemplos, siempre vinculado a los hallazgos, no a modas o a tendencias, pero a uno
+- **[35:40]** opiniones, es que como leía en un artículo, y esto es lo que se está haciendo hoy en día, no, no,
+- **[35:48]** en base recomienda, en base a sus resultados, a sus conclusias, bien, sigamos la redacción de la
+- **[36:02]** de la sección de recomendaciones van con verbos de acción, por ejemplo, implementar automatizar,
+- **[36:10]** documentar, capa citar, evaluar, replicar, si ven, todos estos verbos invitan a la acción,
+- **[36:21]** se debe evitar frases como se debería, se podría invitar, no, no se debe utilizar este tipo de frases,
+- **[36:37]** y sin sujeto, no, sin sujeto en la oración, más bien que se debe de especificar responsables,
+- **[36:48]** condición y resultado esperado, o como dije hace un momento y aumentarla muestra, ya, cuando
+- **[36:57]** la estructura, pues esta, por demás, va el verbo objeto con texto finalidad, por ejemplo,
+- **[37:06]** automatizar las pruebas de regresión de HP, antes de el próximo ciclo, entonces se va
+- **[37:13]** tan del contexto la finalidad para reducir fallos repetitivos, etc., etc., criterios de
+- **[37:23]** validez, debe ser acciónable, está vinculado en resultado, ser viable con recursos generaron
+- **[37:30]** beneficios verificables, no repetir la conclusión con palabras. Por ejemplo, una recomendación
+- **[37:38]** mal escrita sería, se recomienda mejorar el sistema porque todo fallos, o se recomienda mejorar
+- **[37:49]** el sistema porque no obtuvimos los resultados, está mal escrita, esa recomendación, es
+- **[37:57]** vagano, invicación, no, no puede responsables, no, no ponemétricas, como debería de quedar, esa frase,
+- **[38:07]** esa, esa, esa, esa oración, incorporar, estoy invitando a la acción ya, incorporar pruebas de
+- **[38:17]** regresión automatizadas, en el módulo de notificaciones, antes del siguiente despliege, está más claro
+- **[38:28]** de un contexto de una finalidad, con cobertura mínima del 70% y un seguimiento semanar, esa recomendación
+- **[38:40]** está bien escrita, así para que ustedes vayan verificando el momento que realiza en las
+- **[38:48]** recomendaciones, aquí les dejo la pregunta de control y dice, tu recomendación puede verificarse
+- **[38:56]** con un indicador medible en un plazo definido, entonces vemos bien del verbo que no es
+- **[39:04]** dedicado, veamos en qué tiempo se lo puede hacer, o qué indicador lo puedo medir, si las
+- **[39:17]** respuestas dos, probablemente sigue siendo una intención, incluso una conclusión, y necesita
+- **[39:25]** que ser reformule para que ser recomendación, de acuerdo o sentiente, un error frecuente que se
+- **[39:37]** le ocurrire las recomendaciones, es confundir la recomendación con el deseo o publicidad
+- **[39:46]** es decir, yo quisiera publicitar mi proyecto, pero eso no va en la sección de recomendaciones,
+- **[39:55]** evitar promesa resultados falsos, nos respaldados y limitar el alcance a lo que la evidencia
+- **[40:03]** y el contexto permite sostener, es decir, todo tiene la herida, todo tiene covencia, no puedo
+- **[40:13]** ni debo inventar nada que esté fuera de lo que el proyecto ha planteado en donde en sus objetivos,
+- **[40:21]** bien, avanzamos una de positiva más, aquí hay algunos criterios para las recomendaciones
+- **[40:28]** que les dejo ustedes como un list como un listado de cheques, para verificar si la redacción
+- **[40:36]** de su sección de recomendaciones está bien, entonces rápidamente, acción 1, el verbo que debe
+- **[40:44]** concretar una acción y criterio 2, vinculación con los resultados, tienen que estar vinculados
+- **[40:51]** a los resultados, que tiene que ser viable y hablen y tiempo con recursos, con los conocimientos,
+- **[41:00]** 4, tiene que tener un beneficio verificable, que es esto, que se define un indicador como reducir
+- **[41:12]** los fallos del sistema en que porcentaje, es decir, si mexicano hay forma de valor el
+- **[41:21]** éxito del proyecto o del app que están realizando, criterio 5 no repetir conclusiones, es decir,
+- **[41:33]** ya cumplimos hace un momento en las recomendaciones, no estaría involver a colocar la misma
+- **[41:41]** conclusión, por ejemplo, si la conclusión de afirma hubo fallos por Timeout, la recomendación
+- **[41:50]** añade la acción futura que se debe hacer para no caer en ese robo, en ese bache, etcétera,
+- **[42:02]** cuenta cuando los 5 criterios, cuando los 5 criterios falla, cuando decimos, se recomienda que
+- **[42:10]** la app y funcione mejor, y vamos que en la recomendación ustedes están escribiendo la frase,
+- **[42:18]** se recomienda que la apio que la aplicación móvil o que el sol guard función mejor, esta frase,
+- **[42:29]** un play, los 5 criterios que acabo de mencionales, sino porque expliquenme o como que debería
+- **[42:38]** de quedar una recomendación en la que empieza diciendo, se recomienda que la app y funcione mejor,
+- **[42:46]** y dice, por favor, David Alexander me escucha la vez, Alexander Cañas, David Alexander
+- **[43:12]** Cañas, no se escucha, no, por favor, el señor Ángel Stalin, Ángel Stalin, el señor Ángel Stalin
+- **[43:51]** alcancella, está por aquí, no, el señor Mateo Alejandro, una de las noches en general, como le
+- **[44:11]** va Mateo, ahí es de me con esta última pregunta, si en la recomendación ustedes encontraron
+- **[44:18]** a frase que dice, se recomienda que la app y funcione mejor, esta correcta no es a recomendación,
+- **[44:25]** bueno, si la recomendación planteara, dicha frase, pues personalmente estaría incorrecto
+- **[44:36]** que una recomendación debe, con base a los estudios realizados, debe plantear, posibles
+- **[44:45]** mejoras para el proyecto, ¿de acuerdo? ¿cómo crees que quedaría? ¿cómo debería de
+- **[44:58]** ser podría colocar algo como se recomienda, se recomienda mejorar, se recomienda y detallar
+- **[45:17]** la funcionalidad que es específica, bueno, como es un ejemplo general, si no se
+- **[45:27]** se recomienda, me pueden ver, no. Si, si es algo por el estilo, no se recomienda mejorar y
+- **[45:37]** bueno, y se detallaría la función laidad que es, bueno, se de mejora y, claro, o sea, la idea
+- **[45:47]** Mateo es de no poner en términos generales, no, se recomienda que la app y funcione mejor no
+- **[45:54]** no sabemos en qué verdad, no sé qué, que manera, con que tecnología, con que técnica,
+- **[46:05]** entonces especificar, especificar que es lo que va a funcionar mejor, o que se debe
+- **[46:11]** usar para que la epifunción de mejor, listo, gracias Mateo, bien, con esto nos vamos a
+- **[46:19]** hablar sección de agradecimientos, agradecimientos, que va en la sección de agradecimientos,
+- **[46:26]** no sé si de la sección de recomendación que, do claro, existe alguna pregunta por favor,
+- **[46:32]** listo, gracias, gracias Antonio, entonces seguimos con la sección de agradecimientos, seguimos
+- **[46:51]** aquí con más teoría, pues así nos toca en esta parte, la sección de agradecimientos, pues dice
+- **[46:58]** aquí en, aquí vamos a agradecer personas equipos de personas instituciones, comunidades,
+- **[47:12]** que aportaron de forma significativa a la estudia, eso no puede ser, por ejemplo, el equipo de desarrollo,
+- **[47:19]** verdad, digamos que el artículo hicimos de entre 2, entre 3, pero 2, 3 compañeros más apoyaron en
+- **[47:29]** cierta parte del desarrollo, no escribieron el artículo, pero apoyaron, ellos irían en donde en la parte
+- **[47:37]** de agradecimientos, también se puede agradecer a la área de teí, a la parte de infraestructura, a la
+- **[47:46]** parte de redes, no, que si es que formamos parte de una institución o de un proyecto, pues grande,
+- **[47:53]** verdad, también se puede agradecer a los usuarios piloto, quienes son ellos, son los usuarios que,
+- **[48:01]** con los cuales se inició el uso del software, se testió, se probó y que dieron realmente un gran
+- **[48:10]** aporte y pues, los autores de si ven a agradecerle, es en la parte de la sección de agradecimientos,
+- **[48:19]** por ejemplo también se puede agradecer a la comunidad de código abierto, por facilitarnos este software,
+- **[48:27]** este código, está que se yo, pues el retroalimentación de los usuarios en el hija, por ejemplo,
+- **[48:41]** también se puede agradecer el apoyo técnico que se haya recibido de becas de fondos
+- **[48:49]** de investigación, de infraestructura, conviene indicar el tipo de apoyo, pero no es necesario poner
+- **[48:57]** montos. Por ejemplo, agradecemos a tal institución, guardianecemos a la universidad, pero no es necesario
+- **[49:05]** decir con qué cantidad de dinero, si es que fue el caso. Lita un poco revelar datos,
+- **[49:11]** salvo que haya un autorización expresa de la institución para revelarlo, caso contrario no
+- **[49:22]** simplemente con agradecer a la universidad, la institución es suficiente, también se puede agradecer
+- **[49:29]** el apoyo técnico, es decir, gracias como dije a un momento a la parte de infraestructura,
+- **[49:36]** por el acceso a los servidores, a la disencia, a la revisión de código, también puede ser la
+- **[49:43]** sesoria estadística, su parte del laboratorio, es decir, ser más específico para que el
+- **[49:51]** lector entienda que tipo de contribución se abrinda. Además, se puede agradecer el apoyo logístico
+- **[49:59]** y académico, es decir, facilidad de trabajo de campo, convocar participantes, revisar borradores,
+- **[50:07]** validar instrumentos. Por ejemplo, a profesores que les redizan el borrador, perdón, el borrador de
+- **[50:15]** la artículo, entonces fue una muy buena ayuda, muy buena porte, y los autores deciden, pues,
+- **[50:24]** agradecer a esta parte docente, el cuerpo docente, o a tal profesor, si es que el profesor permite
+- **[50:33]** dar el nombre por el apoyo brindad. No hay necesario poner una lista extensa de agradecimientos,
+- **[50:45]** de agradezco a la persona A, B, C, X, Y, no, no tampoco así, es decir, no bralos de manera general,
+- **[50:53]** que no se deben incluir, pues no se deben incluir personas que no autorizaron ser nombradas, lo que decimos
+- **[51:00]** hace un momento. Tampoco se debe poner datos personales, si es que el que les ayudó, no dio su consentimiento.
+- **[51:11]** Tampoco podemos poner promesas de resultados, mi publicidad de la empresa, mi agradecimientos y
+- **[51:19]** irónicos, evitar también a quienes cumplieron solo su obligación, pero no estuvieron pues, no fueron
+- **[51:31]** mentores de la idea o del proyecto. Si el tono, finalmente el tono y la extensión de esta sección,
+- **[51:41]** y que tener un lenguaje sobre, respetó sobre de unas tres a seis líneas, no más, no vaya a poner
+- **[51:51]** par refus de par refus de agradecimientos, no, y este obviamente pues van después de las conclusiones,
+- **[51:58]** y también va antes de lo que son las referencias bibliográficas. Se rebe el redactar de manera
+- **[52:05]** continúa y no han manera en amodo del listo, creo que esta clave está parte de agradecimientos.
+- **[52:13]** Vamos a ver un ejemplo, dice agradecemos a la comunidad de software libre, que mantiene las bibliotecas
+- **[52:20]** de pruebas utilizadas en este estudio, por su documentación y su porte técnico de asinteresar,
+- **[52:28]** ya está, se acabó la en la agradecimiento. No hace falta de nombres de apellidos de nadie,
+- **[52:35]** se puede ampliar un poco más y podemos decir, también agradecemos a los estudiantes voluntarios
+- **[52:41]** que participaron en las sesiones de la habilidad y a la coordinación académica por facilitar los laboratorios.
+- **[52:48]** Yo fue en el caso. ¿De acuerdo? Entonces, ¿por qué funciona? ¿Por qué reconoce
+- **[52:55]** e aportes concretos, como por ejemplo, puede ser bibliotecas, y fue el caso, su porte participación,
+- **[53:03]** laboratorios, no se inventa nombres, no se inventa filiciones y son todo lo que ubica es factible
+- **[53:13]** de verificar. En no puedes decir o no se debe afirmar que la comunidad ha valor los resultados,
+- **[53:24]** ni que los estudiantes avalaron los resultados obtenidos. Tampoco se incluiron las ses de personas,
+- **[53:33]** ni poner un doy, por ejemplo, o un horele de una página web personal, ni correos personales,
+- **[53:42]** ni sugerir este patrocinio, etc., etc., o sea, así de limpia, va a la sección de agradecimiento.
+- **[53:49]** Se agradecemos a tal persona y institución, listo. Pregunta el agradecimiento de incluir a los autores
+- **[53:58]** de la referencia citadas. Es decir, si yo investiguee a la autor área en el 2020,
+- **[54:08]** debemos colocar el doctor en la sección de agradecimientos, que dicen ustedes.
+- **[54:15]** No, verdad, no, porque este va en las referencias biográficas más no en los agra de cimientos.
+- **[54:26]** Perfecto, creo que está claro, no está parte de agra de cimientos, vamos a ver aquí un caso,
+- **[54:33]** un estudio de usar habilidad de un sistema de gestión hospitalaria recibió apoyo de tres colaboradores,
+- **[54:42]** una enfermera que coordinó las sesiones, un ingeniero que configura el entorno,
+- **[54:49]** y una bibliotecaria que realizó las referencias, en tres personas,
+- **[54:56]** intervenieron en este sistema de gestión hospitalaria. La enfermera facilito el acceso a los
+- **[55:05]** en este caso, a diez participantes o deberían a diez pacientes, no? El ingeniero preparó los servidores
+- **[55:13]** y los seguidos. La bibliotecaria verificó que estén en el formatoapa,
+- **[55:22]** ninguno figura como autor del artículo. Entonces, aquí voy a preguntar,
+- **[55:31]** dice, regactro parrafo de agra de cimientos de tres a cinco líneas, que reconozca los tres aportes
+- **[55:39]** sin incluir datos personales sensibles, ni tampoco sugerir autorías, ustedes en las agra de cimientos,
+- **[55:47]** no pueden poner a lo que diga si hubiera sugerido que a la enfermera se la ponga como autor a nuevo.
+- **[55:54]** Eso es algo interno antes de sacarla, el escrito o de enviar el escrito a la revista.
+- **[56:02]** Entonces, ¿cómo quedaría un parrafo de tres a cinco líneas en donde se agradezca?
+- **[56:09]** A la enfermera al ingeniero y a la bibliotecaria.
+- **[56:15]** Por favor, si me ayuda con este caso, vamos a trabajar con el señor Christian Mauricio.
+- **[56:26]** Cristian Mauricio. No se escucha Cristian. Cristian Mauricio está viajando, nos dice Cristian.
+- **[56:44]** A ver quién más, no sé si por aquí estará ya el señor Ángeles, ¿Talí?
+- **[56:51]** Ángeles, ¿Talí no canse la? No. El señor Luis Fabian, Luis Fabian, guayco.
+- **[57:10]** Sí, ingeniero.
+- **[57:12]** Listo, Luis Fabian. ¿A ver? ¿Cómo cree que quedaría usted o le puedo habilitar la sección de compartir y
+- **[57:19]** zarla? ¿Cómo quedaría un negra de cimiento de tres líneas?
+- **[57:26]** Para el caso de la enfermera, el ingeniero y la bibliotecaria. Se ha todo junto en un solo parrafo.
+- **[57:32]** ¿Cómo quedaría la agradecimiento o a lo mejor usted me dice, no? No tenemos por qué agradecerles.
+- **[57:37]** Ni a la enfermera ni a la ingeniero ni a la bibliotecaria. No es necesario. ¿Qué opinamos de Luis Fabian?
+- **[58:10]** Pero, en verdad, habilitar. Bueno, yo consideraría que si, pues corresponde, voy a agradecerles,
+- **[58:17]** porque esta persona también brindó un apoyo para regresar a este estudio, ¿no? Entonces,
+- **[58:26]** si se debería realizar un parrafo, te voy a reconocer la parte de la pregencia de la enfermera.
+- **[58:34]** Entonces, la puyó en la parte logística, sobre lo que dice que en la enfermera, el apoyo técnico
+- **[58:39]** también del ingeniero, me parecía que había. Sí, y la revisión académica también que era de la bibliotecaria.
+- **[58:47]** Entonces, yo sí, pues incluiría su nombre y todavía la me va decimente y todo eso.
+- **[58:55]** Ya, el nombre si solo sí, ellos lo permiten, ojo con eso, ¿no? Sí, sí, no da su consentimiento.
+- **[59:04]** O también podéis poner una parte general que diga, agradecemos pues a la parte académica, a la parte
+- **[59:10]** ten para la bibliotecaria, a la parte técnica para el ingeniero. Así como también a los pital,
+- **[59:17]** a la clínica, al dispensario médico, no sé dónde se haya, a los pital sería, porque ese
+- **[59:27]** sistema de gestión hospital área, por el aporte y las facilidades brindadas. ¿Punto? No hace falta de decir
+- **[59:33]** a la enfermera, la bibliotecaria, explico? Sí, sí, sí, sí. Listo, Luis Fabian, dice acá, explica en
+- **[59:49]** qué orden el egiste y qué tipo de apoyo representa. Aquí está lo que decía, el apoyo logístico,
+- **[59:57]** técnico, administrativo. Realmente ordenó, no, no, no, te eres a muchos, es decir, a no ser que la autor diga,
+- **[60:04]** pues para mí fue fundamental el apoyo del ingeniero que configuró el servidor. Esto es lo,
+- **[60:12]** lo coloco primero. Es decir, no hay un orden en el cual valian la lista de agradecimientos.
+- **[60:20]** Esto va a depender mucho de los autores de cómo consideren que fue la aporte que cada uno de ellos brindó.
+- **[60:28]** Ehh, pregunta, mencionaría ese nombre completo de la enfermera, sí, su consentimiento, pues ya lo dije que no.
+- **[60:36]** Se, no, no se puede poner en la desea, nos has usana áreas por haber revisado el artículo
+- **[60:43]** no. Mas bien, sería de manera general, agradecemos a la parte académica, agradecemos a la universidad
+- **[60:50]** y si podemos agradecemos a la universidad, se entiende que se agradece a todas las secciones que
+- **[60:55]** conforman parte de ella, académica, técnica, etcétera. Bien, ya que dejo una lista de verificación de si estás
+- **[61:07]** escribiendo, redactando viento, sección de agradecimientos. Ehh, nombre aportes concretos, distinguen la
+- **[61:18]** apoyo logístico, técnico y académico, respeta la privacidad, mantiene un tono sobre o evita promesa
+- **[61:25]** y publicidad, si esa respuesta es no, entonces está pues correctamente escrita la sección
+- **[61:36]** de agradecimiento. Y con esto nos vamos a la sección de referencias bibliográficas que la
+- **[61:48]** vamos a realizar muy brevemente porque pues se entendería en principio que lo maneja pues bien o que
+- **[61:57]** lo manejan, a la referencia se informa tu mapa en Aga Paseptimedicio, pero si no pues si hay preguntas que sea
+- **[62:06]** este el espacio para poder despejarlas. El propósito de esta referencia es de que identifican localiza
+- **[62:17]** y verifican las fuentes que se han citado, tan credilidad evita en el plagio y muestra una
+- **[62:26]** conversación académica, que es la que se inserta en el artículo o en el proyecto o en el informe.
+- **[62:37]** El orden calfabetico se ordena por apellido, primero autor y si coinciden por las iniciales y luego por el año,
+- **[62:44]** creo que esto ya redonda y hemos hablado, se puede utilizar una sangria francesa, encursiva, se debe
+- **[62:53]** ubicar el doy, el lugar él es, es que lo tiene, el autor y coincidencia con citas, es decir,
+- **[63:00]** todas si ten el texto debe tener su referencia, no se vale que usted sitia al piel autor y al final, no,
+- **[63:09]** o al revés, al final, cita el autor y al y entre el texto no aparece citado al pie en ningún momento.
+- **[63:19]** Es decir, todo tiene que tener o mantenerse una correspondencia entre lo, entre todas las
+- **[63:29]** secciones del artículo, del artículo del informe del proyecto tiene que tener una correspondencia exacta
+- **[63:37]** de los autores, de las citas, de las referencias y del formato, hay algunos que mezclan entre
+- **[63:46]** el formato papá y el formato triple, entonces no todo el documento con un solo formato de referencia,
+- **[63:54]** que en este caso no se me ha manejado como el formato papá, de acuerdo, pregunta sobre papá,
+- **[64:06]** aquí va a lo que nos preguntaba Antonio Almicio, dice si son dos autores en la referencia se separan con
+- **[64:14]** cómo y a empezar antes del último, por ejemplo, peres, él, a apresan, seca, digamos lo que así en inglés,
+- **[64:24]** pero en español le quite la empresa en el pone y y como le llama, y griera, oye, oye, oye,
+- **[64:37]** lo sería pérrez, él y seca, seca, m, en las citas narrativas se usan y en la paréntica
+- **[64:47]** a empresa, y más, tres o más autores en la referencia se listan hasta 20 autores, separados con
+- **[64:58]** cómo con amperesan antes del último en el texto se citas sobre el primero y se pone ht a
+- **[65:05]** él y si no en español se pone y otros, porque ht a él significa y otros, eso es para no dejar
+- **[65:17]** fuera los demás autores, pero claro, no no da el espacio para no dar a cada uno de ellos, entonces
+- **[65:25]** con estas iniciales, te significa y otros, pues estamos adjuntándolos en el artículo, pero
+- **[65:37]** sí mencionar sus nombres, el uso de la empresa dentro del paréntesis, y una cita paréntica y en la lista de referencias,
+- **[65:46]** buera del paréntesis, en texto narrativo se escribe y oye, oye, según el idiom, en títulos de
+- **[65:59]** artículos capítulos y libros en inglés se capitaliza solo la primera palabra, se capitaliza
+- **[66:07]** la mayúscula, no? nombre es propio si la primera palabra tras dos puntos, que en español se respetara
+- **[66:14]** mayúscula inicial y los nombres casi que lo mismo, por ejemplo, redacción y publicación de artículos
+- **[66:22]** científicos, conversa, conserva la mayúscula inicial y lo mismo en un título de inglés,
+- **[66:27]** software test impractor, es decir, solo la primera y no se pone mayúscula todo a las iniciales,
+- **[66:35]** vamos si tarías en el texto una hora de tres autores y como aparecería en la lista de referencias,
+- **[66:45]** como quedaría los tres autores, nombraría a los tres o pondré a uno, el primero y otros,
+- **[66:56]** como quedaría en un texto de tres autores, que dicen que dicen ustedes cómo quedaría,
+- **[67:11]** está por aquí de la vida Alexander y profe de la vida Alexander, vía a mí, de a mí le escucho,
+- **[67:26]** y el de tres o más autores, profe, sí, sería telé prácticamente, de los tres autores y luego,
+- **[67:46]** el primero autores lo ha pedido y punto telé me parece, sí, té a él y,
+- **[67:58]** sí, té a él o si me han español y otros y otros, correcto, correcto, gracias también,
+- **[68:08]** ejercicio, ordenar al javéticamente y corrigir formato a pa' en estas cuatro siguientes referencias,
+- **[68:15]** bueno, ejercicio, los dejo para que ustedes los revisen en casa y vean cómo ordenar al javéticamente,
+- **[68:21]** porque claro, al final en el artículo, en la paga, basitando de manera al javética,
+- **[68:28]** los nombres, que en este caso, aquí nos dice pérez, por ejemplo, está un artículo de pérez,
+- **[68:40]** decisneros, sí, vamos por el apellido, de vera, verisneros vera, ya acá hay de una
+- **[68:53]** asociación de psicología, dice cuál sería el orden correcto, que si nos falta antes de
+- **[69:02]** empezar en la idea, qué error de orden presenta de como se corrige, que referencia es
+- **[69:10]** ficticia y como se marca, sí, entonces ojo con las referencias fictices que a veces la
+- **[69:19]** y así les da, les da una referencia, pero el momento de revisarla no existe ninguna base,
+- **[69:25]** y ningún sitio existe esa referencia, entonces ojo con las referencias fictices,
+- **[69:33]** bien, no sé si hasta ahí hay preguntas de la situación en apá, el apá septima edición,
+- **[69:42]** algún inquietudo novedad de las referencias a apá, no, bueno, y vamos finalizando con la
+- **[70:06]** sección de anexos, vamos a la sección de anexos, lleva en la sección de anexos, pues incluye todo
+- **[70:17]** lo que son instrumentos como en vuestras guías de entrevistas pueden ser test, pueden ser listas
+- **[70:26]** de observaciones, sí, pueden ser requisitos casos de prueba, fragmentos de código, registros
+- **[70:37]** de ejecución, configuraciones, material complementario, qué respal de el estudio sin interrumplir
+- **[70:47]** la lectura, podemos usar un criterio de inclusión que diga que el anexo debe ser necesario
+- **[70:55]** para explicar o verificar el trabajo, pero demasiado extenso o detallado para el cuerpo, si es
+- **[71:06]** breve, puede ir en el texto natal, ojo aquí con esto, cuando es demasiado extenso, yo le
+- **[71:13]** es una pregunta, me parecía la vida de vaca, si tengo una tabla demasiado extensa o tengo
+- **[71:20]** un data set que es imposible poder lo imprimir en una página en una hoja, pues yo tengo
+- **[71:29]** que poner en anexos que todo el código o que esa tabla o que esa data set va a estar publicado
+- **[71:40]** en un sitio de hija, incluso ubico ahí el huerele o el enlace del hija, que por lo
+- **[71:50]** general, ahí se suele, se suele, pues subir el código un data cedo o información extensa del
+- **[72:04]** proyecto de investigación, entonces se puede poner aquí en anexos que el data cedo completo,
+- **[72:12]** porque es importante el data cedo en una revista, si emvamos en vía a una revista o un Congreso
+- **[72:19]** o una revista, porque para poder replicar ese experimento que están haciendo, los investigadores
+- **[72:27]** van a decir, pero veamos con que datos trabajaron, revisamos estos datos, están normalizados,
+- **[72:34]** estos datos pues están filtrados, como están trabajando para poder haber adquirido
+- **[72:41]** eso resultados, y si en ningún lado nosotros lo ubicamos al data cedo al conjunto de datos,
+- **[72:49]** no hay manera de replicarlo, no hay manera de de saber qué es experimento, lo voy a poder
+- **[72:57]** replicar es que es veridico, que es confiable, entonces si eso es muy extenso, no lo voy a poner
+- **[73:05]** en anexos, no me da, en el texto tampoco, lo voy a poner en un sitio como hija y ubico
+- **[73:13]** ahí de que el data cedo se encuentra en este sitio en este lugar, para que el investigador
+- **[73:21]** selector, acceder y pueda revisar, puede revisar ese excel, puede revisar ese excel, puede
+- **[73:28]** revisar ese excel, esa base de datos, si fue el caso no, o puede revisar ese excel, ese data
+- **[73:36]** hacer con el cual es ustedes esta entroja, porque luego el revisor va a decir bueno aparentemente
+- **[73:44]** se inventó los datos, porque no se logra ver dónde están los datos, cómo es que sacó esos
+- **[73:51]** resultados, ustedes como ingenieros o futuros ingenieros saben, de soboar saben que para
+- **[74:01]** poder sacar un resultado todo eso partido de los datos de inicio de la data que haya empezado
+- **[74:08]** el proyecto, entonces es importantísimo decir aquí en anexos dónde están esos datos de
+- **[74:16]** partida, ese data cedo original donde está y más aún si utilizando un data cedo ya probado
+- **[74:23]** validado que está colgado en internet pues con mayor razón mencionar que fueron tomados de este
+- **[74:31]** hija que por lo general están ahí, puede este sitio web o de esta página etc. En cuanto a la
+- **[74:41]** numeración se etiqueta con mayúsculas, por ejemplo anexo, a anexo vea, anexo, según la naturaleza
+- **[74:53]** de los anexos, si hay un solo anexo se pone anexo, cada anexo debe mencionarse al menos
+- **[75:06]** una vez, por ejemplo, si estoy hablando del data cedo, vea, se la anexo va, o cierto, o si estoy
+- **[75:15]** hablando de una tabla extensa, vea, se la anexo vea, si estoy hablando del encuesta que se utilizó
+- **[75:21]** para recopilar los datos, vea, se la anexo se y así sucesivamente como paya redactando en el texto
+- **[75:30]** del artico. En los anexos se colocan después de las referencias, sí, entonces va la bibliografía
+- **[75:41]** y al final ya colocamos lo que son los anexos del artículo o del proyecto integrador. Cada
+- **[75:57]** anexo va en una página nueva, no se intercalan entre secciones ni se incluyen antes de la lista
+- **[76:05]** de referencia. Siempre va al final al final de todo el documento.
+- **[76:11]** Y ojo con esta parte, los datos sensibles, que son los datos sensibles. En nombre, cedulas,
+- **[76:19]** de fechas de nacimiento, por ejemplo, tipos de enfermedades, este, si todos los datos
+- **[76:28]** demográficos de las personas son datos sensibles y permisos, se debe eliminar, aquí lo
+- **[76:39]** dice claro, elimina no fresco, reo, identificadores, datos de salud, al menos que se cuete
+- **[76:49]** con un consentimiento y autorización institucional.
+- **[76:54]** Supogamos que para desarrollar un software ustedes tuvieron que en la encuesta preguntar
+- **[77:01]** o la entrevista preguntar, no me apelidos a que se dedican donde vive el número de teléfono
+- **[77:09]** correlectrónico, todo eso es datos sensible. Y para poderlo publicar en anexos necesita
+- **[77:17]** el consentimiento de estas personas usted, porque ha sido el creador del proyecto, no puede
+- **[77:25]** poner a toda esa información de los usuarios o de los estudiantes, no lo puede poner
+- **[77:31]** en anexos porque usted desea. Tiene que tener un consentimiento y autorización institucional
+- **[77:40]** para ponerlos para poner esos datos, caso contrario solo pone la lista de preguntas,
+- **[77:48]** o solo pone que se yo la guía de entrevista o el caso de prueba, pero no pone datos
+- **[77:57]** de los de las personas. Y si tuviera el consentimiento ojo con esto, si tuviera el consentimiento
+- **[78:05]** y la autorización institucional debe de anonymizar los datos, que significa eso, que
+- **[78:13]** tiene que ponerle así como con las bases de datos se graban las claves o con reseñas
+- **[78:18]** de los usuarios, que pasa usted le pone un anónimato, un ceodo código, un ceodo nombre
+- **[78:29]** a esa persona, entonces sí, si la persona que contestó de sus anarias usted le pone un
+- **[78:36]** zodo código como un usuario uno o le cambia de nombre o qué se yo le pone un anónimizador
+- **[78:44]** para que los lectores no sepan que esos datos corresponden efectivamente sus anarias,
+- **[78:52]** y no que corresponden a los usuarios uno listo, siempre se debe a anonymizar, y que no
+- **[78:59]** que está prácticas y la maneja a ustedes como desarrolladores, en la parte de base de datos,
+- **[79:05]** es decir, cuando dan las claves de acceso a un sistema, no se ve ahí la clave que ustedes
+- **[79:11]** le dieron, esa clave está anonymizada, está, no cierto, ya del mismo modo sucede acá en el artículo,
+- **[79:20]** en la parte de anexos, que más, cada anexo inicia en una nueva página con etiqueta título
+- **[79:31]** conservo el estilo de los encabezados, pueden incluir listas código formularios y fuera el caso,
+- **[79:38]** los anexos tienen que tener una traza habilidad, es decir, el texto debe indicar qué contiene
+- **[79:46]** la anexo y para que se usa, evitar a anexos guerfanos que significa eso que en ninguna parte
+- **[79:56]** del texto del artículo o del proyecto y se referencia a ese anexo, y simplemente apareció al final,
+- **[80:05]** entonces de dónde salió este anexo para que sirve, tengo que haberlo referenciado en el texto,
+- **[80:17]** o al revés, usted dice, se incluyen el anexo, se, y vamos a ver, no hay anexo,
+- **[80:25]** entonces eso son anexos guerfanos, la repros de usimilidad en ingeniería de sobar los casos de prueba,
+- **[80:34]** la configuración, de equipos guiones desde despliegue, permite arreplicar el estudio,
+- **[80:43]** ananimizar rutas credenciales y nombres de servidor, pues va a ser muy útil para que alguien
+- **[80:50]** mangos pueda reproducir, es decir, a nadie mal interesa saber el nombre de los usuarios, por ejemplo,
+- **[80:56]** si les interesa ver que hay esos usuarios, pero no necesariamente su nombre,
+- **[81:01]** qué más, se debe de respetar las licencias de código y de instrumentos de tercero,
+- **[81:08]** si fue el caso, si tal afuente, evitar publicar material con derecho de restringidos sin autorización,
+- **[81:17]** ese es otro tema bastante interesante, por ejemplo, hay veces que, si yo entré a las bases
+- **[81:25]** de datos, de latín, de ex de cielo, o vamos a los más allá, las que revisamos en tutoría,
+- **[81:31]** escopos y si web, bueno, no lo vimos, si web, pero si vimos escopos, y dentro de estas bases
+- **[81:38]** de datos hay actículos que están cerrados, es decir, que tienen un candado, que dice
+- **[81:43]** pague para que le lea, entonces, como estudiantes, eso recuerdo no están a nuestro alcance,
+- **[81:53]** verdad? Entonces, yo busco el Open Access, que fue la demostración que les hice en la
+- **[81:58]** tutoría, pues que el Open Access y tengo artículos que puedo leer los todos, pero supogamos
+- **[82:04]** el caso de que un artículo, que es muy afín a mi tema y que va a respaldar muchísimo
+- **[82:12]** el tema que estoy haciendo y que prácticamente parece que ha trabajado conmigo esos autores,
+- **[82:20]** pero es de paga, es pagada, es artículo, necesito introducir una trjeta de crédito para
+- **[82:27]** poderlo descargar, porque al menos, mi universidad no tiene acceso a él, hablemos de un escopos,
+- **[82:34]** entonces, que pasa muchos estudiantes, se van por las herramientas en ratitas como el Sajaf, entonces,
+- **[82:42]** es decir, no, yo, entonces, Aajaf le pongo el doy o le pongo el nombre del artículo y hace descargar
+- **[82:51]** y a lo tengo y yo lo puedo citar, pues esas prácticas en Ecuador no son aceptadas, porque si los autores
+- **[83:02]** son de una universidad, e incluso en los agradecimientos le agradecen a esa universidad, pero
+- **[83:10]** en la referencia, usátículos que a los cuales esa universidad no tiene acceso, pues se tiene
+- **[83:22]** que la amplagiad, y de hecho, sí, hicimos el plagio por medio de que desayaf, plagie el artículo,
+- **[83:30]** porque se vean, pues que es un sitio que no, qué abre, cualquier artículo que es de paga, que es
+- **[83:38]** de pago, entonces, pues, no es una práctica recomendable, no es una práctica recomendable,
+- **[83:46]** y, por tanto, es preferible, pues, citarlos a pículos que se han open access, comísimos en la práctica
+- **[83:55]** de la tutoria, o que si en verdad, es decir, un artículo, pues no me quedaría más que hacer
+- **[84:03]** la compra del mismo, o pedir a la universidad que vea de la apertura, porque puede ser también
+- **[84:09]** es el caso, y con eso todo quedaría en regular, ¿no? Comprobar que cada uno o que cada
+- **[84:22]** nexot tenga su sitio en el texto ya lo mencioné, y finalmente, un argumente extenso de código
+- **[84:28]** con credenciales de acceso de vería ni de en un anexo, pues ya lo dijimos, no, no debería ir,
+- **[84:36]** no debería imprimir, siempre haginas de código, no, de ese es imposible, ese código lo debe
+- **[84:44]** subir en un sitio que se comparta, por ejemplo, como el Gidha, listo, y ahí tenemos algunos
+- **[84:58]** de los ejemplos que pueden ir en la sección de anexos, el anexo va, puede ir todo lo
+- **[85:04]** que son encuestas, entrevistas, cuestionarios, escalas de líqued, en el anexo vea, historias
+- **[85:12]** usuarios, casos de uso, criterios de aceptación, en el anexo ser registros de puede, de pruebas
+- **[85:19]** tablas, centradas, resultados, incluidos los fallos, en el anexo de configuraciones, como
+- **[85:29]** por ejemplo, de fragmento de la archivo de integración, de compilación, de pruebas,
+- **[85:36]** de irian, por lo general, de una sección de metodología, no, es bueno, hay un ejemplo de
+- **[85:41]** cómo más o menos deberían estructurar la parte de anexos aquí, ni es, pues, para
+- **[85:48]** quienes los generan, en la mayoría de los casos en la parte de desarrollo, deben existir
+- **[85:53]** anexos, porque eso permite comprobar esa trasabilidad y poder verificar y reproducir
+- **[86:02]** el experimento o el proyecto, alguna pregunta de la sección de anexos, no, está todo
+- **[86:13]** claro, bien, entonces con esto llegamos a esta actividad número 2, que es la clase
+- **[86:23]** de cincrona en patle, aquí está el link, ahí les copio en el chat, el link de esta
+- **[86:37]** de esta actividad, ingresemos por favor al inlace, ya esta actividad, pues habla sobre
+- **[87:18]** lo que es la sección de recomendaciones, agradecimiento, son referencias y napa que,
+- **[87:27]** como dije, es algo que ya ustedes lo han venido manejando y lo que tiene que ver,
+- **[87:32]** con anexos en donde fina lisa, fina lisa prácticamente en esta sección 7, estamos finalizando
+- **[87:40]** la explicación de cómo debe ir redactado un artículo científico, con anexos terminamos.
+- **[87:48]** La siguiente semana vamos a ver cómo buscar una revista, cómo va a descargar el formato
+- **[87:57]** y aplicar la información que hemos recopilado en nuestro informe del proyecto o en nuestra
+- **[88:04]** tesis, tomar lo que no sirva y ponerlo en el formato del artículo de la revista, eso
+- **[88:13]** vamos a hacer la siguiente semana, y entonces hasta el día de hoy finalizamos ya lo que
+- **[88:20]** sería la explicación de un artículo científico, que como ustedes han visto pues he dado
+- **[88:30]** bredes casos, su ejemplos de cómo debería ir redactado, que vendría a hacer en función del tema
+- **[88:36]** que ustedes tienen, así, nadie obviamente por grupos, de tal manera que en el artículo científico
+- **[88:42]** van a aparecer los dos tres o cuatro integrantes del proyecto integrador, se espera que usted
+- **[88:51]** pueda pues entonces he reconocer la estructura de lo que es la sección de recomendación,
+- **[88:58]** los agradecimientos, la referencia y los anexos, te desarrollará una competencia de analizar
+- **[89:07]** la estructura y la coherencia de un artículo científico y se dará el seguimiento de esta actividad
+- **[89:14]** dos con la captura de la misma y subirlo en el blaco, en la sección de evaluaciones, considerar
+- **[89:27]** que ya hasta el siguiente martes tengo que subir las notas de la evaluación frecuente,
+- **[89:34]** entonces se le arredó un poco el tiempo para que puedan entregar esta actividad y voy a revisar
+- **[89:42]** para que hecha está en el blaco, dejen me revisarles, en el blaco la actividad 7 está para él 11 para el 11 de
+- **[90:07]** este mes, es decir, hasta este día viernes, sí, para poder tener tiempo de calificarles,
+- **[90:14]** pueden visualizar la actividad, ya, perfecto, avanzamos para revisar un video que nos da
+- **[90:37]** mayores, lineamientos, de comor de adaptar las conclusiones y las recomendaciones, vamos a escuchar
+- **[90:48]** por favor, o mentito que no me deja compartir el audio, con el audio no me deja compartir,
+- **[93:12]** no, no se escucha, no se escucha el, ustedes si me escuchan verdad, sí, pero el audio no se escucha el audio
+- **[93:59]** a ver, un momento para ver cómo funciona algo pasor, quien, pero que ahí funciona
+- **[96:05]** de todo en los aspectos de forma, este apartado contiene mínimo 500 y máximo 600 palabras,
+- **[96:12]** por otra parte, a las conclusiones, las vamos a redactar bien se a través de parafus que con
+- **[96:18]** dan el estilo de por poder texto, o tan bien la otra alternativa es acudir a las lineetas que
+- **[96:24]** también contamos con este estilo dentro del panel, así mismo en el caso de las recomendaciones,
+- **[96:31]** podemos emplear vignetas, o no, en este caso pues utilizaremos el estilo de cuerpo del texto,
+- **[96:37]** tener en cuenta que independientemente de la opción de formato que empleemos, tenemos que
+- **[96:43]** contar con parafue de transición, después de las conclusiones para que vemos paso a la presentación
+- **[96:48]** de las recomendaciones, de esa manera logramos que los lectores tengan claro en qué momento
+- **[96:55]** están pasando a la sección de las recomendaciones y que no haya confusión, dado que no vamos a
+- **[97:01]** tener en este apartado un subtitulo para conclusiones o un subtitulo para recomendaciones,
+- **[97:08]** adicionalmente una sugerencia que les puedo hacer al momento de redactar es que evitemos
+- **[97:16]** poner las palabras de ese recomienda o se sugiere que ya que al momento de que vamos paso
+- **[97:21]** para redactar estas recomendaciones o sugerencias ya se sume que estamos en ellas con lo cual
+- **[97:27]** podríamos evitar tranquilamente repetir información y por otra parte también recomendarles que al
+- **[97:34]** momento de redactar, vale la redundancia, las recomendaciones podríamos optar por alternativas
+- **[97:40]** como hacer sugerencias sobre el ejercicio profesional, con base en los resultados que hemos obtenido,
+- **[97:46]** pero por otra parte también sugerencias metodológicas o de investigación como por ejemplo que otros
+- **[97:51]** estudios pueden llevarse a cabo a partir del que ustedes han hecho o por ejemplo a través de que otras
+- **[97:58]** técnicas de investigación se podría abordar este estudio, a que otras muestras se podrían investigar,
+- **[98:04]** etcétera, todo lo que tenga que ver con metodología y finalmente recordarles que en este apartado
+- **[98:12]** no tenemos indicaciones de citar a otras fuentes o de citar a autores porque en la parte de la discusión
+- **[98:19]** era donde teníamos que hacer eso, sin embargo en conclusiones de recomendaciones ya no aquí va
+- **[98:24]** todo lo que tiene que ver con lo que nosotros aportamos con nuestra investigación, con lo cual no tenemos
+- **[98:31]** que citar a la autores que aportamos. Listo entonces como hemos podido ver aquí en el video pues
+- **[98:43]** que no habla acerca de que debe de ir, como se debe de redactar, como se debe de estructurar
+- **[98:53]** el apartado pues de las recomendaciones y también de las conclusiones como para agregar
+- **[98:59]** información adicional a lo ya mencionado en clases, muy bien y con esto y con este nos vamos a
+- **[99:12]** dar las conclusiones de esta sesión y pasar luego ya a explicar el trabajo para para estos días
+- **[99:25]** porque como dije ya no nos queda más tiempo, ni para ustedes ni para mí de entregar un documento
+- **[99:35]** que ejemplifique como quedaría el borrador porque llevó vamos a leer el trabajo de esta sesmana un borrador
+- **[99:43]** de un artículo científico. Bien, decimos entonces que las conclusiones
+- **[99:51]** convierten los hallazgos en acciones verificables, bien formuladas orientan mejores tecnicas de proceso y de investigación
+- **[100:06]** y evidencia la utilidad práctica del estudio. Recordemos que el tema de cómo redactar las conclusiones de
+- **[100:13]** el artículo, lo mismo es la semana anterior. En cuanto a los agradecimientos pues en ellos se debe de reconocer
+- **[100:22]** apoyo con tonosóbrio, con respeto especialmente por la privacidad de los datos, distinguir en la colaboración
+- **[100:34]** de autoría, de quienes son los autores, de quienes se ayudaron en el desarrollo del proyecto,
+- **[100:44]** fortalece la parte de la transparencia de cómo se realizó el trabajo. En cuanto a las referencias
+- **[100:53]** pues en este caso estamos utilizando el formato a paperojo con algo suponamos que para la revista
+- **[101:01]** que ustedes se lijan por decir para su autesis o para esta signatura mismo, la revista les pida el formato de referencias
+- **[101:11]** y triple. Entonces nada más lo único que vamos a hacer es cambiar de formato a papá a formato y triple,
+- **[101:23]** eso significa cambiar entre los parrofos y cambiar al final a bibliografía. Claro, manualmente va a
+- **[101:30]** costar, va a costar un poquito de trabajo y viendo cada referencia cambiando, pero si a lo mejor lo hacemos
+- **[101:36]** como gestor bibliográfico o un momento de ley por ejemplo o utilizamos laía para pedirle que nos cambia
+- **[101:44]** las referencias pues que bien que nos puede ayudar será alternativa para poder hacerlo, no confundir con lo que dice
+- **[101:56]** la profesora de documentos científicos es lo único que quiere ser, no. Si nos toca cambiar de referencias
+- **[102:06]** para acceder a esa revista que es gratuita, que es muy afinal tema, etcétera, y está en formato y triple
+- **[102:15]** de referencias pues las cambias, no hay problemas con eso. Esta referencia se han el formato que sea que pida la revista,
+- **[102:27]** garantiza entre la habilidad, crédito, deben ir en orden alfabetico si se enapa, las sangrías francesa,
+- **[102:35]** cursiva, coincidences de año, de autoraño y para prevenir el plan. Los annexos amplían la evidencia
+- **[102:50]** sin saturar el cuerpo del documento, como por ejemplo instrumentos casos de prueba, código, configuraciones,
+- **[102:59]** permite crear la réplica, no olvidar que si el data se destaca el gado en algún sitio web,
+- **[103:05]** mencionar el sitio web, y ahoritar el trabajo cuando se sitan y se protejan datos sensibles,
+- **[103:13]** especialmente de seres humanos. En conjunto, estas secciones reflejan, calidad, transparencia,
+- **[103:23]** ingeniería de software y documentan decisiones, reconocen aportes, facilitan verificación el de que sean
+- **[103:36]** prácticas de un trabajo científico responsable. Es decir, que con todas estas secciones y pasos,
+- **[103:44]** que hemos nombrado a lo largo de estas semanas, estamos facultados para decir nuestro trabajo
+- **[103:51]** original, nuestro trabajo no es creado por laía, nuestro trabajo no es inventado, los resultados no son inventados,
+- **[103:58]** las referencias, no son inventadas, todo real, todo existe hay trasabilidad y pues estamos presentando aquí
+- **[104:09]** nuestro hallazgo o los resultados de este proyecto. De esa manera, pues la reinista que me dice el trabajo que
+- **[104:18]** ha realizado, pues la mayor parte de los casos va a aceptar su artículo, a lo mejor con cambios,
+- **[104:32]** con cambios de forma de formato o directamente acepta ya el artículo para su publicación. Lo que, si no seguimos,
+- **[104:42]** si no seguimos estas secciones estos pasos, lo que no puede pasar, es de que nos rechazen y ni nos rechazen
+- **[104:51]** una, si no varias veces el artículo que se envía la revista, que al inicio cuando estamos empezando a redactar,
+- **[105:00]** es como un que eso pase, que nos rechazen los artículos científicos, ya sean en base regionales,
+- **[105:07]** son bases y pues internacionales. Entonces tampoco desanimarse con eso, tampoco echar todo a la boda,
+- **[105:21]** porque no porque me rechazaron el artículo, no al contrario, probaré en otra, probaré en otra, porque eso sí,
+- **[105:29]** existe ahí en internet, muchísimas revistas, indexadas, sabases, muchas bases de datos,
+- **[105:38]** que en alguna de ellas pues corrigiendo, limitificando, le siguiendo todo el proceso que hemos hablado,
+- **[105:44]** es muy seguro que le aprueben o le acepten el artículo científico. Y entonces llegamos ya a la
+- **[105:55]** tarea o tomoma de esta semana, la tarea o tomoma de esta semana dice pues a redactar el artículo completo,
+- **[106:04]** desde la abstract, pasando por la espalagra es clave, introducción, metodología,
+- **[106:12]** resuitados, conclusiones, discusión, recomendaciones,
+- **[106:19]** anexos, referencia de bibliográficas, anexos. En normas a pa, aquí si se pide en normas a pa,
+- **[106:33]** con base a los datos que ustedes tienen, porque para el proyecto de la aplicación móvil y demás,
+- **[106:40]** deberán de haber algún modo partir con datos datos, recopilados datos,
+- **[106:50]** data sets, lo que no sé, eso me contará cada grupo y también las fuentes de artículos científicos,
+- **[107:00]** sobre todo, que han sido utilizados para la redacción del informe del proyecto integrado.
+- **[107:08]** El resultado esperado, pues es un documento de la artículo completo y aquí le voy a agregar una palabra y
+- **[107:14]** le corrigo un borrado. Si, necesitamos que entren un borrado de la artículo completo,
+- **[107:23]** con todo lo que vamos a hablar, con todas las acciones, con todas las acciones,
+- **[107:27]** reírsel, sí, la o bueno, reírselas clases para quienes no han asistido a la asesión,
+- **[107:36]** sincrona, reírsel todo lo que hemos visto en el parcial uno y ahora en el parcial dos es lo que
+- **[107:44]** tiene que tener entregado. Obviamente que hay la entregando, ya les da la palabra, que hay la entregando y
+- **[107:51]** le van sumando, le van sumando. Paréntemente, hasta la semana anterior tenía ya las conclusiones,
+- **[107:58]** paréntemente, y a esto le falta agregar lo de hoy, recomindaciones, agradecimientos, referencias a nexos.
+- **[108:08]** Claro, pero hay una situación en la que ustedes aún no acaban el proyecto integrador.
+- **[108:15]** En muy probable, aún ni siquiera finaliza ni desarrollo del sistema o del app o del sistema
+- **[108:25]** móvil. Entonces, eso nos complica, nos complica y de hecho, complica el resultado final que
+- **[108:35]** es el artículo científico, porque para obtener el artículo, debimos haber pasado por todo el proyecto.
+- **[108:42]** Por todas las fases, por todas las secciones, y lo último, como quien diría, el aso
+- **[108:48]** de entrega del proyecto es el artículo científico. Y como ustedes ven, pues no, no estamos en esas
+- **[108:56]** circunstancias, no estamos en esa situación de que ya han finalizado el proyecto para hacer el artículo.
+- **[109:02]** Entonces, estas últimas partes, lo que es resultados, el que repito, lo que dije al inicio,
+- **[109:10]** resultados, conclusiones, recomendaciones,argadecimiento referencias, pues será una inferencia que
+- **[109:19]** van a ser, una alcance que van a ser, que no va a ser la realidad, pero va a ser una, una proyección
+- **[109:29]** de lo que ustedes ya tienen en introducción y en metodología, porque eso ya todos los grupos
+- **[109:34]** tener como van a ser o están haciendo y al desarrollo de su aplicación. Y las últimas partes que
+- **[109:40]** hemos hablado en estas dos últimas clases, ya es una extensión, una, como que extrapolan lo que va a
+- **[109:51]** suceder. Creemos que estas estos resultados van a darse, por lo tanto, concluymos esto,
+- **[109:58]** recomendamos esto, agradecemos a estas personas o instituciones, se agrega la bibliografía,
+- **[110:06]** se agregan estos anexos, que claro no van a aceptar las reales, pero sí puede ser, por ejemplo,
+- **[110:14]** la encuesta, la entrevista que yo soy o el data que yo soy, eso sí puede ser y me entrega a mi
+- **[110:21]** para poder lidar una nota de la simitatura, levantó la mano, Mateo me parece.
+- **[110:29]** Sí, en que le quería preguntar si entonces el deber lo realizaremos en grupal, bueno, de manera
+- **[110:39]** grupal. Sí, usted te trabajando solo? No, no, es lo que crea claro, porque tenía
+- **[110:46]** no, sí, este trabajo de entrega es de manera grupal, todo los de la grupa entrega, todos los
+- **[110:54]** del grupo entrega, todos los del grupo entrega, no solo uno, todos, todos los del grupo entrega,
+- **[111:02]** el mismo trabajo, de la vida.
+- **[111:07]** Disculpí en cheo de la osa, ahorita tenemos que añadirlos de conclusiones también, porque la se
+- **[111:13]** mana pasada lo que hicimos fueron ejercicios. Sí, aquí agregar lo de conclusiones,
+- **[111:20]** los documentaciones y todo lo que hemos visto ahí. Sí, y disculpí, o sea, le vuelva a ser el archivo,
+- **[111:26]** porque lo archivo que estábamos entregando fue con el tema que nos rechazaar, o sea, no sé,
+- **[111:32]** pasaron a concluir, prácticamente para la semana pasada, por eso es que usted nos dijo que le
+- **[111:36]** dejemos enviando al chast, que te más teníamos con cuál estábamos realizando el archivo.
+- **[111:43]** Pero ese le rechazaron. No, rechazaban el tema. Y aquí en Madrid rechazaron,
+- **[111:58]** ahí, ahí, y yo le ofrezco dos alternativas, una que cambia todo desde la primera clase
+- **[112:09]** del primer parcial al nuevo tema. Decitación que bueno, si le olvidaría porque, al final,
+- **[112:18]** su informe del proyecto va a ser sobre ese nuevo tema que regresa a probar. Pero sin embargo,
+- **[112:26]** usted ya hizo un trabajo con otro tema para mi clase. Entonces, la una sería cambiar todos desde
+- **[112:33]** el primer tema desde el primer día, o la otra continuar con mi tema que está para mi clase.
+- **[112:41]** Sí, si nos podría permitir, porque igual creo que tenemos, yo que nos dijo el tutorial es que
+- **[112:46]** tenemos que realizar otro proyecto a parte para lo deer, una integración curícula, no sé cómo
+- **[112:53]** es la otra material y que vamos a realizar la otra proyecto, y vamos a proponer el mismo,
+- **[112:58]** lo que nos retensar. Igual decirme, igual decirme. Sí, entonces, como digo, es una decisión de ustedes,
+- **[113:06]** pero si les doy la alternativa de que cambia en todo al primer día, o continuar con el tema que
+- **[113:14]** ya me presentara. Bien, la competencia de desarrollar aplica directrices de escritora científica
+- **[113:29]** para integrar las secciones finales de la artículo y este documento debe entregarlo en el
+- **[113:34]** lado habitual o en el blavo, eva que es el endorno virtual de aprendizaje, y claro, la retrolementación
+- **[113:41]** o calificación de dos. Perojo con esto, es el borrado, no es ya el documento final,
+- **[113:49]** como tal, como como el artículo para enviar, va a ser el borrado, que va a tener revisión,
+- **[113:55]** escorrecciones antes de enviarlo a una revista que se lija. Y obviamente la clase termina antes de enviar a la
+- **[114:03]** revista, la asignatura termina antes de enviar a la revista, porque ese es otro es otro tiempo más.
+- **[114:10]** As te enviada la revista y que la revista conteste y nos revisen, siquiera pasa una semana,
+- **[114:17]** dos semanas en el mejor de los casos y ese tiempo como ustedes ya no ya no existe, porque obviamente
+- **[114:24]** ya entran a la fase dos, como otras asignaturas, entonces pues bien creo que de la manera
+- **[114:33]** mejor posible se ha podido explicar que va en un artículo, en la tutoria se puedo revisar
+- **[114:41]** cómo está conformado en artículo. En cada clase hemos visto que lleva cada sección y no está mal
+- **[114:50]** hacer esta práctica pues con los temas de los proyectos integradores que ustedes tienen y les sirva
+- **[114:58]** con un ejercicio para poder tener al menos la idea de cómo se redacta un artículo científico.
+- **[115:07]** El levanto a la mano Mateo.
+- **[115:11]** Desculpe que con respecto al número de páginas, mantenemos lo de, bueno, solo hemos tenido un artículo
+- **[115:17]** una guía metodológica que dice que bueno, realizemos el archivo con veinte ojas de extensión,
+- **[115:26]** mantenemos eso o bueno, o un poco menos por que algunas cosas son, lo que se podría decir son
+- **[115:32]** inferencias, ¿no?
+- **[115:34]** Y si no, puede mantener eso, puede mantener eso, no hay problema, déjelo así.
+- **[115:40]** Pero la lista de por qué, porque cuando a futuro que no va a ser ahora, obviamente ya explique
+- **[115:46]** las razones, a futuro cuando elija un formato de una revista de esos veinte páginas,
+- **[115:52]** usted va a sacar lo que necesita para la revista. Entonces, ¿cómo se saca de ahí?
+- **[116:01]** ¿Qué tiene que estar bien escrito? Este informe original que me va a presentar, entonces,
+- **[116:08]** me usa para la assignatura, está bien esa ejercicio, esa práctica. ¿De acuerdo?
+- **[116:14]** ¿Y qué va a decir? Sí, David, es David, es un mínimo de páginas. No, y tampoco quiero darlo,
+- **[116:28]** porque si les digo mínimo, sí, un mínimo seis, seguro, me entregan ese mínimo, lo que no puede
+- **[116:33]** ser es que me entregue un borrador de dos páginas o sea, no solo con la introducción, no eso no puede
+- **[116:41]** pasar. ¿Y esa cosa tenemos que entregarlo todo? Hasta la fecha que les dí la,
+- **[116:55]** veamos le, a ver, realizándose aquí en el aula ritual, cuando les poseen,
+- **[117:13]** esto está en la sección de actividades. Actividades se mana siete,
+- **[117:23]** esto está para él, 13 de diciembre, aquí está para el 13 de diciembre,
+- **[117:57]** que es este domingo, alguna dificultad con la fecha, no,
+- **[118:19]** o sea, porque la verdad no es que van a ser desde el inicio todo, porque ya me han venido entregando cada
+- **[118:24]** semana, lo que sí, la parte está de conclusiones de resultados también y lo que vimos hoy,
+- **[118:33]** pues si va a ser como dije una proyección de sus, de sus, de sus objetivos, no, porque no va a ser real, no lo tiene,
+- **[118:41]** en la mayoría de los casos y no todos no lo tiene, va a ser una proyección,
+- **[118:46]** con las invicaciones de que va a en cada partar, porque porque hasta el 15,
+- **[119:00]** o sea, dos días después tengo para pasar las notas, entonces no, y tengo que realizarle,
+- **[119:05]** si no, no me va a dar más espacio ya, hasta el 13 está dentro, hasta el 13, 23 horas con 59,
+- **[119:14]** entregan todos los grupos todos, todos los de grupo y todos, más preguntas por favor,
+- **[119:29]** nos queda un minuto, la lectura guiada pues nada más que realizar de, bueno, los textos que
+- **[119:57]** se han compartido así como también por lo que se da en clase, esto realizaremos ya la última
+- **[120:04]** sección que es la siguiente semana y también dejo la bibliografía que se aunque diza,
+- **[120:12]** hasta ahí la clase de hoy, voy a detener este momento en la grabación y me quedo para preguntas
+- **[120:20]** si es que la subiera.

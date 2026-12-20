@@ -1,0 +1,413 @@
+# Transcripción: Semana_8_Clase_2_Edtiar_y_Eliminar_Registros_con_Web_Service_y_Mysql_App_Moviles-20261217_182507-Grabaci_n_de_la_reuni_n
+
+- **Duración:** 59.7 min
+
+---
+
+- **[00:07]** vamos a dar inicio a la clase número 2 de la semana 8 para la cual les voy a compartir la
+- **[00:16]** presentación, pero antes de eso vamos a empezar con el tema, el tema de la semana es
+- **[00:24]** de digital y de registros con el servicio mesico, obviamente desde el proyecto y unix
+- **[00:29]** estamos desarrollando, el objetivo va a ser implementó una aplicación y que unix, la
+- **[00:33]** modificación y eliminación de registros de una base a dos más y secueles, mediante
+- **[00:39]** o se les vea chaper, solicitando el información rosario antes de borrar, para esto
+- **[00:44]** se ha establecido una pacerita colaborativa, la cual en el ases encuentra en el aula virtual,
+- **[00:53]** para que ustedes lo puedan desarrollar, entonces ahora sí vamos a empezar con la presentación,
+- **[01:02]** bueno, la clase anterior ya desarrollamos el ejercicio y dejamos y reando el consultar de
+- **[01:10]** los registros y el nuevo registro y el insertar, era el objetivo de la clase anterior, en
+- **[01:18]** esta clase vamos a incluir ese proyecto haciendo la parte de la edición y eliminación
+- **[01:25]** de los registros, para eso nosotros debemos tener en cuenta y que vamos a trabajar con
+- **[01:35]** el tres ventanitas todavía, sí básicamente que la que ya les creamos con anterior, el
+- **[01:41]** del actualizar contacto que es en la contacto y el eliminar contacto que es en la contacto,
+- **[01:46]** esta forma nosotros vamos a poder cargar la información para actualizar la uel eliminar,
+- **[01:56]** ahora en este actualizar como un eliminar vamos nosotros a cargar toda la información del
+- **[02:03]** contacto que vamos a tratar de modificar, por lo cual utilizaremos un de contacto, una función
+- **[02:09]** una acción, para que me traiga toda la información y un contacto en específico, así
+- **[02:13]** a del contacto del cual se leccionó, entonces nosotros teníamos ya hecho el for donde
+- **[02:21]** se cargaba la información, como les dije en la clase anterior nosotros vamos a modificar esa
+- **[02:26]** lista, una lista normal a una lista con sliding para que me permita mostrar opciones
+- **[02:35]** de botones ocultos por cada item y de esa manera nosotros gestionar la opción del editar y
+- **[02:47]** la opción del eliminar en los diferentes registros que tenemos ahí, entonces aquí vamos nosotros
+- **[02:57]** a aumentar el item slide que esto va dentro de la lista y el item slide en lo que me va a dar
+- **[03:05]** es item options y estos options me van a permitir a mi colocar un botón y editar y un botón
+- **[03:11]** eliminar que va a estar ocultos y que se van a aparecer únicamente cuando se deslice con
+- **[03:16]** el dedo, para eso nosotros vamos a hacer una función que se llama editor la cual va a recibir
+- **[03:23]** el código del elemento en el cual yo clic, eso lo vamos a nosotros crear en una sesión
+- **[03:30]** y vamos a trasladarnos al m contacto, al modificar contacto en el cual se cargará la información
+- **[03:36]** del contacto en el cual se seleccionó. Lo mismo, haremos con el eliminar contacto, nosotros
+- **[03:46]** en estas creencias y en el que se señal las tenemos creadas, solamente lo vamos a utilizar
+- **[03:51]** para poder generar la variable que va a permitir el modificar contacto, obtener ese valor
+- **[04:01]** a través del get session, armar lo que yo necesito enviar y cargar los datos, para que
+- **[04:08]** se me asame en los datos que van a estar visibles para su modificación, posteriormente
+- **[04:16]** tenemos el editor con todos los elementos de sesarios y igual formamos el método para actualizar
+- **[04:23]** enviando la información necesaria al PHP y recibiendo la confirmación o el error de ser
+- **[04:30]** en caso, entonces eso sería, a ver, es lo que nosotros vamos a hacer dentro del proyecto,
+- **[04:39]** entonces vamos a la práctica, porque eso es lo que nos competen, entonces vamos a decir
+- **[04:56]** vamos a listar contactos, a contactos, page HTML, que lo que teníamos de hecho nosotros
+- **[05:02]** anteriormente, en este vamos a utilizar un, hace, un como es un item sliding, eso
+- **[05:17]** nosotros lo podemos visualizar en la página del yónic, del yónic framework, si nos vamos
+- **[05:24]** a hacer el yónic framework, en los componentes de dentro de los items y aquí tenemos
+- **[05:42]** el slide, entonces esto es lo que va a permitir, no, yo estoy arrastando como que estoy
+- **[05:47]** haciendo con mi mano, hacia la izquierda, para que se basó en estos botos, voy a poner
+- **[05:53]** hacia la izquierda, o puedo poner hacia la derecha, ya depende cómo yo los voy a utilizar, entonces
+- **[05:58]** simplemente yo no estoy a agregar en vez de el yón y tengo normal, colocar el slide y agregar
+- **[06:04]** el sliding options, al final, para que me permita agregar los botos, sitos como tal,
+- **[06:12]** entonces vamos a hacer eso, entonces del yón y tengo, vamos a cambiar el sliding,
+- **[06:19]** el yón y tengo sliding, dentro del yón y tengo el sliding, yo voy a generar el yón
+- **[06:28]** y tengo items, entonces tengo el yón y tengo el yón y dentro del yón y tengo el
+- **[06:43]** sliding by o un yónic, hasta ahí, comestamos hecho, lo único que aumenté es el yón
+- **[06:49]** y tengo es la hora, después de cada yón y tengo, yo voy a agregar el yón y tengo
+- **[06:58]** options, entonces el yón las opciones que van a aparecer cuando yo deslice con el
+- **[07:05]** yón, entonces aquí en este yón y tengo options voy a generar un yón y tengo option,
+- **[07:13]** voy a hablarlo, voy a poner un arning, voy a hacer que va a tener un evento click,
+- **[07:25]** es que este va a llamar el yminar y le voy a llamar aquí el yminar, ahorita va
+- **[07:41]** a la deredoria, ¿no? Diva el manera voy a hacer otro yón y tengo option, pero ese va a
+- **[07:47]** ser el yita, este es un anón y vamos a poner en el libro, no vamos a poner un dc, pero
+- **[07:55]** es el yminar y lo dice el guard, ya quiere que voy a llamar a un el yita, ya con eso,
+- **[08:09]** que me aplicación si te voy a refrescarle mas es que te quedo parada o que pasó
+- **[08:19]** vamos a hacer que sea por esca el íon y tengo el sliding el íon y tengo el
+- **[08:34]** label el íon y el íon y el íon y el íon y el íon y el íon y el íon y el íon y el íon
+- **[08:43]** adh siendo el ambiente al PARA O no está hecho el ediminario ni lot entonces me voy al contacts
+- **[08:49]** 5.7m. En el contacto 5.8m, vamos a crear los eventos. Vamos a crear un editar y
+- **[09:03]** vamos a crear el eliminar. Eso lo único que quería es redireccionar, ¿no? Se dice,
+- **[09:11]** además, son a los otros sitos, como pueden ver, el eliminar y tengo el editar.
+- **[09:16]** Voy a implementar el dislike. Ahora, yo necesito pasarle al rato que dé clic,
+- **[09:29]** en contactos en una de estos. Y yo necesito pasarle el código. Y la punto es contacto.
+- **[09:40]** Y en el editar lo mismo. Y la punto es contacto. Y no. Y la. Y la. Y la. Y la.
+- **[10:16]** Oye. Y en eliminar, no le puses. Estoy recibiendo un paraymetro, entonces,
+- **[10:21]** va a tener la carque. Vamos a recibir el código. Sí,
+- **[10:27]** es dream. La primera vez, y la en alignmenta, es dream.
+- **[10:39]** Ya con eso, ya se hace el full error de ca. Entonces,
+- **[10:44]** he dependido en la fila de la quede, va a pasarme el código de que le
+- **[10:48]** lo clic ahora vamos a llamar al servicio y vamos a crear una sesión esta sesión
+- **[10:59]** vamos a llamar con tacto y le voy a enviar el código lo mismo voy a hacer en
+- **[11:11]** los datos y voy a hacer que se envía y es punto nada control en la vida y por
+- **[11:25]** word y nos vamos a me he creado el m contacto de falta la página del m contacto y
+- **[11:54]** lo mismo voy a ir al m contacto en el editor m contacto en el eliminar me voy a ir al
+- **[12:14]** e contacto ahora vamos a hacer el página diferente podría haber hecho una sola página pero
+- **[12:22]** vamos a hacer en dos páginas diferentes entonces ahí yo ya debería poder redireccionar
+- **[12:28]** la eliminación en el mal ok a ver qué fue el word editar en el m contacto
+- **[13:01]** como estás en el m contacto si está bien y he contacto también está bien
+- **[13:11]** vamos a ver por qué está yendo para allá ahora yo necesito y generar el m contacto
+- **[13:20]** esto es el m contacto lo que voy a recibir entonces aquí primero y te voy a recibir el código
+- **[13:30]** del contacto con contacto pero voy a mandar el m contacto y igual manera voy a tener
+- **[13:40]** aquí para modificar que campos quiero modificar y yo permitirle modificar mejor dicho
+- **[13:47]** no vamos a ver en los datos que no nos tenemos y que no más le vamos a permitir modificar
+- **[14:01]** contacto nombre apellido teléfono y mail esos necesitamos bueno el contacto que va a ser
+- **[14:09]** solo solo oculto te voy a tener un tequiste y anda con nombre los puntos de stream va
+- **[14:19]** a ser igual a comida comilla voy a tener un tequiste y anda a jugar a perdido
+- **[14:28]** usted tiene igual a comida comilla voy a tener un te voy a tener un tequiste o reo
+- **[14:47]** y igual a comida comilla es eso vamos básicos que voy a tener no ahora y voy a
+- **[14:55]** m contacto pitch va a ser igualito al crear un contacto nuevo entonces me voy a coper
+- **[15:03]** aquí y lo voy a poner en el m contacto pitch en el contacto aquí lo vamos a poner en
+- **[15:13]** internet contacto no me ha pedido aquí está poniendo con vio un barajo para no
+- **[15:19]** cambiar de no ver al peligro tener el fom no y mai me ha estado y mai quien no va a ser guardar
+- **[15:34]** si no va a ser actualizar para mí actualizar entonces con eso le estoy diciendo que voy a actualizar
+- **[15:48]** esa información entonces voy a generar y voy a dejar generado el coricho aquí el actualizar
+- **[16:01]** para que no me logró nada más ahora cuando secare este me contacto se dedemos
+- **[16:12]** a la información de la persona que de click en cierto entonces aquí vamos a utilizar el
+- **[16:18]** en g on in it aquí lo va a poner 10 puntos contacto va a ser igual a white
+- **[16:28]** y como es si 10 puntos servicio a no tengo creada aquí el servicio me toca importar el
+- **[16:40]** acceso si esos servicios de la vez en la controla es aquí un constructor o ese public
+- **[16:53]** y ser el silo de los puntos
+- **[17:01]** si esos servicios y public
+- **[17:04]** no se treme dos puntos
+- **[17:08]** no comprola
+- **[17:10]** los di puntos servicio a white is punto servicio punto
+- **[17:20]** y se le dice yo, obtener sesión, y aquí le digo que yo quiero el de contacto que
+- **[17:32]** fue el que generamos con... Exacto, ya, ahora es si aguay, aquí capaz que me está dando
+- **[17:56]** porque dice que me puede venir un moldo, vamos de repente, por si viene un no que le
+- **[18:05]** por mi blanco, pero es lo muy, sí me lo voy a medejar, a ver, aquí me pasó lo
+- **[18:36]** mi doctor de día, no es así nada, a un tipo de aprendiz, a los contactos, lo voy a
+- **[18:56]** ver, lo voy a poner y lo voy a poner y lo voy a poner y lo voy a módolón, a
+- **[19:48]** comprebar, a acceso, para que después me voy a poner cosas, lista, ahora yo necesito en
+- **[20:05]** bien, se le dice un punto post, para que me consulte, en base a los datos, que me olvides de
+- **[20:14]** conforme a los datos, vamos de datos lo hace igual, a decir un dos puntos de contacto,
+- **[20:28]** datos del contacto es, ¿no? Los contacto, los puntos de dispunto, los puntos
+- **[20:42]** contactos, hasta ahí estamos ok, entonces ahora sí en vio datos, este va a la tabla
+- **[20:51]** contacto, puntos, suscríbete, si repana antes, si es, dos puntos de dispunto, ahí estamos
+- **[21:08]** perfecto, pero vamos a decir que no es punto estado, igual a tru, el cep, mandaremos
+- **[21:22]** un ensaje, no es punto servicio, punto nuestra, mensaje, este va a desrescunto, mensaje,
+- **[21:32]** hasta contrario, cargaremos la información, dispuntote, que este nombre va a tener lo que viene
+- **[21:42]** en rees punto datos, nombre y es punto tip, este va a haber ido a ser bueno, reescunto,
+- **[22:13]** datos, punto tip, es punto tip, este, teléfono, no es igual a la reespunto, datos punto,
+- **[22:32]** el reespunto, es punto tip, el reespunto, datos punto,
+- **[22:48]** el reesfunto, y ahí esta es cuenta definder, tenemosunder Bigوجa Van Gogh.
+- **[23:02]** Ha estado n判 silenceado y se les decía que no es forma簡單, tenemos una trena en
+- **[23:17]** Entonces, estamos en el email. Ahora, no sé si voy a mandarle con los nombres de la
+- **[23:27]** base de datos, o levarmo allá. Bueno, ya ve, le de paz y para ver si es que lo armaría,
+- **[23:30]** ¿no? Con los nombres que voy a enviar acá. Si no, ya lo cambiamos.
+- **[23:36]** Entonces, como en el email contacto ya lo tenía, creo, de lo que traje desde allá, no
+- **[23:44]** tendría mayor inconveniente, ¿no? Lo que me trocaría será que se la actualiza y me
+- **[23:50]** tocaría con un botón de cáncer a los por ya caso. Me arrepiento.
+- **[23:56]** Sim, entonces, aquí, acá, se la le vamos a poner guarmin y vamos a ponerle aquí un método
+- **[24:05]** que se llama el ar. Y ese me olvidó de crear acá. Entonces, ese cáncer, lo único que
+- **[24:18]** va a hacer es redirecionar, ¿no? Una vez que todavía no hacemos ni el acto, se
+- **[24:22]** reciba, vamos a hacer la consulta de este. Ya. Entonces, ¿qué vamos a hacer? Vamos a dejar
+- **[24:32]** así en el actualizar también. Ya, para después irme a irme a coger los peches. Entonces,
+- **[24:39]** aquí, el actualizar, bueno, necesito los datos que voy a enviar, acción, los puntos
+- **[24:51]** de aquí le vamos a mandar a contacto de actualizar, o sea, actualizar más. Actualizar,
+- **[25:02]** acción de actualizar, como voy a enviar varios, voy a mandar en la niña, voy a enviar el
+- **[25:12]** contacto, y es punto a, aquí, me asitó el 10 punto a contacto, y aquí, me estoy en contacto,
+- **[25:26]** el que lo red, y aquí voy a hacer de un 10 punto para contacto. Entonces, le voy a
+- **[26:05]** tocar, y aquí, también tienes puntos para contacto, y acá se me sirve a dices punto
+- **[26:16]** a contacto. Aís necesito enviar el nombre, que va a estar en disk.txt en nombre, estoy en diala
+- **[26:30]** pero el liquido, el termis punto a te que esté a preligado, necesito enviar el teleponedor,
+- **[26:40]** y en ese sitio enviar el email y restar en un tequistem y es punto de
+- **[26:54]** quistem y estaría conformando el cuerpo de lo que voy a ver,
+- **[27:04]** entonces, de y es punto servicio, punto polda tan, en mi dolor de datos en
+- **[27:15]** suscribo, abro, si es lo paréntesis, si lo paréntesis, es lo de los puntos de
+- **[27:28]** y ni, abro, ya es, aquí en falta de la, en este caso va a ser como un parco.
+- **[27:43]** Entonces, hay al rato que no hay suscribo, el único que voy a tener es
+- **[27:48]** va a tener un mensaje, es punto servicio, punto motorar mensaje, que va a venir desde
+- **[27:54]** un mensaje, y es que es correcto, es punto de estado, es que es correcto, no vamos a
+- **[28:10]** adireccionar, no, es punto, napcontroler punto, nap gigate, napigate,
+- **[28:18]** justo con nuestra ponele y le vamos a mandar a contacto, a vistado de los contactos,
+- **[28:26]** ahí estaríamos con el ponizar ya ahí estaríamos con el actualizar ahora vamos a
+- **[28:52]** generar que lo vista y estaban vamos a generar el pHP pues que es lo que necesito
+- **[29:04]** entonces en contacto necesito el cargar dato que se le voy a sacar de persona
+- **[29:13]** del oigio para no demorarme mucho, a no pues que aquí vuelta a goo. Uno solo es
+- **[29:26]** el sitio no es que me devuelva uno uno uno uno no hay ningún problema, un contacto de
+- **[29:36]** el contacto es este gran dato contacto, es un tardato y el consultar dato estamos mandando con
+- **[29:58]** contacto, de contacto es, si de contacto, de contacto, de contacto, suelter dato, no, no,
+- **[30:22]** estoy en el equipo, donde veremos directo acá, y me andré muy datos, como agray, ahí
+- **[30:30]** estaremos con suelter dato, me falté con suelter dato, pero en la base, en la, en la, en
+- **[30:35]** madalo, copiar este de que, y voy a generar el consultar dato, sería cos, contacto,
+- **[30:53]** es, se lo no va a dar, ver, lo va a dar, o, se igual a, o contacto, el doctor muy
+- **[31:12]** ingresa, pero cosa lo me va a dar, pero no tengo problema, a que hacer ese, lo leo,
+- **[31:18]** podría returno en un rubo directo, pero no ya dejo así, y me devolvería, no
+- **[31:25]** cierto, entonces, y vamos a probar, primero, voy a ver este error que me está dando en el contacto,
+- **[31:50]** contacto dos puntos, vamos a decir que va a aceptar string y va a aceptar no, para que no me
+- **[32:01]** error, y por defecto, que vamos a dar bien, y ahí si, del contacto, en la white, me estaría
+- **[32:19]** bien, el error que en la white, es contacto, que me aceptes string, que me acepte un
+- **[32:38]** uniformo, perfecto, le mando un mole, lo mismo, lo mismo, lo acepto, le dis, bueno, vamos
+- **[32:54]** viendo, ese es los dedos, pero es lo mejor que me da bien contacto, se cuerdad, eh, de
+- **[33:34]** llamer como esto en contacto, sí, a apres que estuve, que le pase cada intrócért Between,
+- **[33:44]** no me lo dastele la fácil ahorita, lo digo, es, es, es punto, punto, punto, punto es
+- **[34:00]** punto y porque por qué no me deja, y no te narse, si, a mí estaría dando, bueno aquí está
+- **[34:24]** o tipo código código.
+- **[34:26]** Vamos a dejar haciendo el eliminar contactos te ver, por qué me decelos.
+- **[34:34]** Eén eliminar contactos, va a ser asparicidísimo al contacto.
+- **[34:39]** A la actualizar contactos, así que no estaré el persona ya no necesito.
+- **[34:44]** Persona necesito.
+- **[34:47]** El lemicontacto PS, el mecontacto, este mene va a un poco pialen.
+- **[34:52]** Y me vamos a hacer el eliminar contacto.
+- **[34:56]** aquí vamos a llamar el eliminar y al cancelar. Ahora deleme contacto a paste y vamos a copiar
+- **[35:09]** los estén, el engio en init, vamos a poner el contacto a paste el engio en init y vamos a copiar
+- **[35:25]** los también las declaraciones. En falta los importantes, bueno, es decir, vamos a hacer la
+- **[35:43]** una no servicción, acceso a servicio y en la controller, y me toque importar public,
+- **[35:59]** el edición, acceso a servicio, public, no se aterele dos puntos, no ha encontrado el contacto
+- **[36:28]** este creo que le voy a cambiar, de me un minuto, sí me voy a crear una metodo a 5, y un video
+- **[37:04]** de enter, ah, se me goro, vamos a ver que sí, en un minuto, de enter,
+- **[37:18]** el punto del contacto
+- **[37:31]** al right
+- **[37:34]** aquí se me dijo
+- **[37:35]** listo
+- **[37:38]** se me voy a mandar en el día envío y didenter
+- **[37:44]** en el m contacto
+- **[37:56]** en el mj en el mj en el mj en el mj
+- **[38:01]** lo distante hacer en el mj contacto, esto es el eliminario y el cancelar
+- **[38:05]** entonces el mj contacto, vamos a hacer el eliminador
+- **[38:14]** y vamos a hacer el cancelar
+- **[38:20]** en el eliminar
+- **[38:22]** voy a generar el cost de datos
+- **[38:26]** para poder enviar la información
+- **[38:33]** para este es en si llito, no voy a cantar el témvio la acción
+- **[38:40]** en este caso va a ser el eliminar
+- **[38:44]** y envío también el post contacto
+- **[38:49]** post contacto que va a ser el lén
+- **[38:52]** dispuntó con contacto
+- **[38:57]** ya, pero en la cds punto servicio
+- **[39:00]** un tropo de datos
+- **[39:07]** como contacto
+- **[39:11]** punto asuscribe
+- **[39:13]** vamos a ir para el tém
+- **[39:15]** rara el dos puntos
+- **[39:16]** eh, eh, eh, eh, eh, eh, eh, y estaríamos entonces
+- **[39:22]** ¿qué va a ser eh, eh, eh, perdón?
+- **[39:26]** ¿qué va a ser este el eliminar?
+- **[39:32]** este eliminar lo que vamos a hacer es que me permita
+- **[39:36]** y no que me permita
+- **[39:39]** que mande el código de la persona y lo elimine
+- **[39:44]** básicamente, entonces aquí, en el servicio lo que voy a demostrar el mensaje
+- **[39:56]** esto es mensaje lo que viene en red espuntó de mensaje
+- **[40:01]** y si es que es correcto, si es que de red espuntó estado
+- **[40:07]** es igual a true
+- **[40:09]** voy a hacer que me dirección, en la dispuntó una contraler
+- **[40:13]** punto, una brigade root
+- **[40:18]** y de mando a contacto
+- **[40:22]** ahí estaría el eliminar
+- **[40:24]** y el cancelar simplemente les mando la misma
+- **[40:33]** ahí estaríamos eliminar contacto y el eliminar contacto
+- **[40:36]** y el cancelar me fronto esto
+- **[40:41]** creo que ahí estamos ok
+- **[40:45]** a mi falta en el patchpef
+- **[40:48]** en el patchpef
+- **[40:51]** estaba haciendo el consultar por persona
+- **[40:54]** me falta el actualizar y el eliminar
+- **[40:57]** entonces voy a hacer el actualizar
+- **[41:09]** no me ha pedido teléfono correo
+- **[41:12]** y bien río aquí el contacto
+- **[41:17]** pues la que iría el update contacto
+- **[41:25]** contacto es igualar porcentaje
+- **[41:30]** el PSM
+- **[41:32]** el es el eliminar escula
+- **[41:36]** no me ha pedido teléfono
+- **[41:42]** y me he provado contacto
+- **[41:53]** pero todos, actos, se igual al contacto
+- **[42:00]** se igual a porcentaje se noto
+- **[42:04]** esto devaluese a la
+- **[42:07]** iría en el orden o no me ha pedido teléfono
+- **[42:12]** y me he cortado contacto
+- **[42:21]** y algo parecido iría para el eliminar
+- **[42:23]** pero más sencillito
+- **[42:30]** un nada
+- **[42:31]** y este se va a necesito el código de contacto
+- **[42:36]** iría del letter el contacto
+- **[42:50]** rico contacto
+- **[42:54]** igual al contacto
+- **[42:59]** listo, tengo el actualizar y tengo el eliminar
+- **[43:05]** ahora vamos nosotros a
+- **[43:10]** aproar
+- **[43:15]** pero me falta el metodoca
+- **[43:17]** datos contacto
+- **[43:19]** tengo el nuevo me falta el actualizar
+- **[43:22]** o alizar
+- **[43:31]** sal, que voy a mirar
+- **[43:42]** podéis ver esto, sea el que hay sal
+- **[43:48]** podéis ver
+- **[43:50]** no me he pedido teléfono correo
+- **[43:53]** y aquí viene el code contacto
+- **[43:56]** que no me corte como le enviaba desde el contacto
+- **[44:01]** y no lo estoy enviando, a ver esto lo que cargas
+- **[44:03]** el actualizar
+- **[44:05]** colco contacto
+- **[44:09]** nombre ha pedido teléfono y me
+- **[44:13]** está colco contacto, nombre ha pedido teléfono
+- **[44:15]** y me he listo enviando el eliminar
+- **[44:21]** y ahora les ha citado también el eliminar
+- **[44:32]** y voy a mirar el eliminar
+- **[44:35]** y aquí sobre el envió el contacto
+- **[44:42]** acto el eliminado satisfactoriamente
+- **[44:48]** es lo relado
+- **[44:51]** el eliminar
+- **[44:53]** contacto
+- **[44:54]** al tubular el instalado satisfactoriamente el rel actualizar
+- **[45:04]** tengo el actualizar, tengo el eliminar
+- **[45:06]** tengo el actualizar, tengo el eliminar, tengo el consultar de acto
+- **[45:11]** y creo que estaríamos ok
+- **[45:12]** este eramos de ver por qué me está redireccionando a el actual
+- **[45:30]** me vamos con el ionic serve para ver qué sucede
+- **[45:34]** por ser, era parado en vez de
+- **[45:41]** ionic serve, y vamos haciendo la prueba respectiva
+- **[45:58]** intentando iniciar sesión
+- **[46:06]** estamos ok
+- **[46:08]** el último vamos a deditar
+- **[46:11]** editar y no se me está cargando la información
+- **[46:13]** veamos por qué?
+- **[46:16]** veamos, veamos, veamos, veamos cancelar
+- **[46:20]** aquí voy a ver que está pasando en el
+- **[46:22]** editar
+- **[46:24]** si me está llamando, estoy solgitando de contacto
+- **[46:28]** y el contacto será el 5
+- **[46:33]** si me está devolviendo
+- **[46:39]** no sé, parece que tengo algún problema
+- **[46:43]** y no se me está actualizando la lista
+- **[46:48]** esto tenía en la lista también
+- **[46:52]** entonces vamos a este
+- **[46:55]** y no se me contacto Spanish
+- **[47:04]** tenía aquí
+- **[47:18]** es que veo que me funciona, es por eso justo en el
+- **[47:22]** porque el HP me está devolviendo todo perfectamente
+- **[47:27]** entonces, no sé, ¿por qué?
+- **[47:57]** ver que haban bien volvido y cambian y cambian, ¿eh?
+- **[48:08]** fíjense que el HP
+- **[48:11]** y me devuelve toda la información de ese contacto que se leccioné
+- **[48:16]** un contacto me han recontado, no contacto
+- **[48:20]** mira eso, se acuerdan que yo dije aquí va a
+- **[48:24]** para metrizar
+- **[48:25]** o si no, aquí va a coger direct
+- **[48:27]** entonces aquí estoy cogiendo direct
+- **[48:29]** entonces, no es nombre, es un contacto
+- **[48:34]** y es HP contacto
+- **[48:38]** en ver con un contacto
+- **[48:41]** y aquí no va a coger el email, o era correo
+- **[48:44]** esto es email contacto
+- **[48:54]** email contacto
+- **[48:55]** esto exactamente tengo que cambiar
+- **[49:03]** y en eliminar contacto también
+- **[49:08]** a algo pasay, vieron que ya se cargó
+- **[49:33]** ahora dije a ver si no la freguía con lo que puse
+- **[49:47]** anteriormente
+- **[49:50]** y me he contacto
+- **[49:52]** entonces no, él está
+- **[50:02]** y hace carga
+- **[50:05]** pero se desaparece
+- **[50:20]** me parece desaparece
+- **[50:23]** no, es algo que me estoy fachando
+- **[50:33]** por aquí
+- **[51:00]** algo esta prêt, algo esto
+- **[51:20]** eso era prenuctrest
+- **[51:28]** toquense un refresco a la vista dos veces
+- **[52:07]** generally me vieron aquí, en el carrer voy a sacar un log
+- **[52:10]** porque me parece es terjes que faltan dos veces
+- **[52:19]** esto no, una solar, no esto está carregando
+- **[53:09]** voy a mandar actualizar
+- **[53:11]** a ver que me da
+- **[53:18]** me la actualizaría me imagina que dio algún error de pet chipm.
+- **[53:23]** ¿Ah? Yo javos de receta ese no le gustó.
+- **[53:27]** Contacto 3 y me.
+- **[53:30]** Ni lo dey contacto dice que tengo un error.
+- **[53:36]** Pero está funcionando.
+- **[53:39]** Se me ven en lo de la actualizar.
+- **[53:43]** No me he pecido el teléfono y me he post contacto.
+- **[53:49]** Cuando en vivo es hombre pecido teléfono en mi contacto y me la actualizar.
+- **[54:01]** ¿Sara?
+- **[54:02]** Me he pecido teléfono en el contacto y me he actualizado.
+- **[54:06]** Actualizar con exconicción con exconicción con exconicción de contacto en execencia.
+- **[54:12]** O de contacta.
+- **[54:14]** Me encoluncut.
+- **[54:30]** Recoluna tengo a cut.
+- **[54:33]** Aquí está malpes.
+- **[54:35]** aquí es coz contacto entonces vamos viendo el listo y actualizó se vea aquí está
+- **[54:48]** era era tía era tía que era el que estaba anteriormente ahora veamos el eliminar
+- **[54:55]** a esta con el control y se resulta perdón en el eliminado aquí va a
+- **[55:02]** otro tener el eliminado este no va a ser supses va a ser Daniel y vamos a llamar
+- **[55:13]** en el eliminar entonces vamos a eliminar este a ese de que lo me dio un
+- **[55:24]** no colunco acá también que poste el corto con el más bien haciéndolo en el
+- **[55:30]** eliminado así no mis mitras contacto eliminado satisfariamente y a la lista se
+- **[55:42]** refresco entonces está funcionando el actualizar y el
+- **[55:48]** no va a actualizar nuevamente este era te y voy a ponerle todo voy a ponerle
+- **[55:55]** y a ese actualiza ya todo con un poco entonces con eso estaría he hecho la
+- **[56:07]** parte del actualizar y el eliminar que era lo de la clase que faltaba lo
+- **[56:15]** haciendo la evaluación jornativa va a ser unas preguntas simples nada más que
+- **[56:20]** componente más que el italiano y el mismo era el deslizar ese es el sliding o el
+- **[56:25]** lighting es el que me muestra el actualizar o el eliminar cuando yo lo coloco
+- **[56:32]** lo otra es que acción cargar los datos de un contacto en este caso era el
+- **[56:37]** de contacto que hicimos porque se usa guayas al guardar un contacto porque el código
+- **[56:42]** está guardando antes de abrir la página de destino para que sirve el guío
+- **[56:49]** alert antes del final bueno es en el caso de poner pero es para confirmar una
+- **[56:52]** acción que no se puede deshacer y que data necesita el servidor para actualizar
+- **[56:58]** ir a una obviamente el código del contacto o el código del registro que
+- **[57:03]** nosotros estemos eliminando para que pueda realizar esa acción del
+- **[57:08]** eliminar con eso estaría terminado el proyecto de la agenda con las operaciones
+- **[57:27]** básicas de insertar consultar hicimos dos consultar en el consultar un
+- **[57:33]** registro y el consultar varios registros el registro hicimos tanto en el oye como
+- **[57:40]** en el datos del contacto y el de varios registros hicimos en el
+- **[57:48]** será en el listar contactos pero en la lista de los contactos se hizo también
+- **[57:56]** el autorizar y eliminar para el contacto para que este se pueda cambiar sus
+- **[58:04]** valores desde la aplicación o en el caso que se requiera eliminar dicha aplicación
+- **[58:08]** considerando que el eliminar por lo general no está tan bien visto se podría
+- **[58:14]** decir dentro de lo que es la gestión de las bases de datos y nos simplemente
+- **[58:17]** cambiar el estado parte del listo y el pero siempre es importante tener esa acción
+- **[58:25]** el caso de que se lo requiere entonces con esto estaríamos listo para la
+- **[58:32]** evaluación del social que ya se les va a habilitar para que este habilitado desde el
+- **[58:37]** día de mañana para que esto es un tiempo de la grabación desde el día de mañana
+- **[58:43]** desde la 6 y media hasta el sabado 6 y media de la tarde igual manera considerar que
+- **[58:49]** van a tener ustedes tres horas para la desarrollar evaluación porque dentro de la
+- **[58:55]** evaluación ustedes tienen preguntas teóricas pero también van a tener preguntas
+- **[59:00]** prácticas en donde van a tener que programar más el que probar por ahí les da
+- **[59:04]** errores a veces entonces se les ha habilitado un tiempo procedente de tres horas
+- **[59:09]** para que ustedes puedan desarrollar con tranquilidad y con facilidad la aplicación
+- **[59:13]** con esto me despido esta sería el última clase formal de la signatura igual manera
+- **[59:22]** deciándoles una feliz Navidad un próspero año nuevo y Dios mediante nos estaré
+- **[59:28]** hemos viendo el próximo año elisis fiestas contados una buena tarde noche

@@ -1,0 +1,736 @@
+# Transcripción: Semana_6_-_CLase_2_Variables_de_Sesi_n_Ionic_Capacitor_App_Moviles-20261204_182943-Grabaci_n_de_la_reuni_n
+
+- **Duración:** 120.8 min
+
+---
+
+- **[00:58]** Bueno, en la noche, bueno, en la noche es, o bueno, en la noche es como les va a dar.
+- **[02:40]** Bueno, en la noche es en que, ¿qué tal? Bueno, en la noche es, tenemos un minutito de
+- **[02:56]** ese corrector de una, si no ya empezamos, por favor.
+- **[02:58]** ¿Y esto? Bueno, en la noche vamos a empezar, experimenten, voy a compartir, la venta ni
+- **[04:53]** tan, bueno, estamos en la clase en número dos, a las semanas 6, en el tema que nos corres
+- **[05:00]** pón de desvario de esa sesión y única pasitura, con la acción el objetivo de la clase del
+- **[05:06]** día de hoy, recuperar datos de la sesión de los suarios y una aplicación y un imediatur
+- **[05:11]** projépreferes de la capacidad, para mantener la sesión iniciada, aunque se si es la aplicación.
+- **[05:18]** Bueno, eso se ha planteado una pregunta y tal como actividad de ingreso. Si ustedes entienden que es
+- **[05:33]** una variable de sesión, entonces, en vivo, por el chat, por favor, en el enlace para
+- **[05:42]** que no puedan ayudar con sus deportes y estamos viendo, nos indican que son un dato que
+- **[10:36]** la aplicación guarda temporalmente, son variables que almacen a información de la
+- **[10:41]** usuaria durante una sesión activa y se hace una variable que fuera la instancia de
+- **[10:46]** los suarios, mientras se mantenga activa la sesión, se mantendrá, nos dice, la variable
+- **[10:53]** de sesión es que permite mantener el usuario activo durante la negación del sistema.
+- **[10:57]** Bueno, en cierto sentido, si no, pero no necesariamente el usuario del pete de la
+- **[11:04]** variable de sesión, si no, que los datos que están cargados, lo instalamos de empezar,
+- **[11:09]** entonces, ya, se me permite, me haya compartido la presentación de vidio, vamos a hablar sobre
+- **[11:18]** los de sesión, que vamos a ver allí, vamos a ver tipos de almacenamiento en guionic, en lo
+- **[11:24]** calo, obviamente, capasitor, preferens, servicio para hacer realizar la variable de sesión,
+- **[11:31]** crearemos un servicio como el servicio que creamos antes de ir, también haremos la parte del
+- **[11:39]** restaurar, proteger y cerrar una sesión, haremos una práctica y, finalmente, hablaremos de
+- **[11:45]** el resumen y la evaluación formativa y la tarea y la semana. Bueno, el objetivo ya se menciona,
+- **[11:51]** entonces, vamos a empezar con tipos de almacenamiento, dentro de una aplicación guionic, nosotros
+- **[11:59]** tenemos varios tipos de almacenamiento que nos permiten guardar información de forma persistente o no,
+- **[12:08]** ya, cuáles son estos, primero, un servicio que en este caso viene a la memoria, que
+- **[12:19]** esté bien hacer un servicio temporal, aquí como bien los dicen, no es persistente, eso
+- **[12:26]** quiere decir que se decirle a la aplicación y todo lo que está abordado en el se pierde, por
+- **[12:33]** lo que lo tenemos en el capasitor preferens, que es si es persistente, y me va a permitir
+- **[12:41]** almacenar datos simples, no siempre, no datos complejos, datos simples como el idea de
+- **[12:49]** los usuarios con el cual se logió, el tema que tenga ya pre definido cuando está lo la aplicación,
+- **[12:56]** las preferencias dirió, en otras cosas que yo puedo leer las, desde esas, desde
+- **[13:03]** el almacenamiento y no necesariamente guardarlo en la base de datos, sino a tener a parte
+- **[13:08]** esa parte cita, tengo también el guion agistora, que viene con ese cuel el light, esto
+- **[13:18]** sienta permite el almacenar datos y objetos complejos, tenemos el local de storage que esto
+- **[13:23]** se utilizaba bastante en la web, este también es persistente pero el sistema en sí lo puede
+- **[13:30]** borrar, y ojo, este son le está aplicado para web, y para las PWM, no para cuando yo creo
+- **[13:37]** una pecan, ahí ya no me serviría mucho en lo que el storage, que recomendación
+- **[13:46]** se da, utilizar preferens para datos simples, de guardar de parametrización del usuario,
+- **[13:55]** por ejemplo, y un servicio para poder compartir en un relapepen y que esa servicio me permita
+- **[14:01]** utilizar ese almacenamiento en todas las partes de la aplicación, ahora, ¿cómo daríamos
+- **[14:16]** un servicio? ¿cómo les ha indicado la clase anterior y ahí hicimos un servicio? En este
+- **[14:25]** caso, nosotros, por ejemplo, podemos estar haciendo un servicio para está lo compartiendo
+- **[14:31]** entre páginas mientras la aplicación esté abierta, igual que el servicio que sí nos
+- **[14:35]** da anteriormente, servicios en este caso se se ha dado servis.tz, en el cual yo tengo
+- **[14:43]** simplemente una instancia que está lo voy a utilizar para toda la PPM, por ejemplo,
+- **[14:49]** tema, nombre y contactos, como una raí, tengo un método que es de limpiar y o lo utilizaría
+- **[14:59]** a través de una inyección a través del servicio, utilizaría el estado, ya sea el tema,
+- **[15:06]** los contactos lo del método del limpiar computada, entonces, a nosotros, lo utilizará
+- **[15:13]** si en un servicio, la variable va a ser accesible desde cualquier página del proyecto,
+- **[15:19]** ¿qué va a pasar con esta variable? ¿Qué es este es voláctino? ¿Se pierde a hacer la aplicación?
+- **[15:26]** Ahora, nosotros tenemos un estado reactivo, con dejable super, en el cual me permite
+- **[15:42]** guardar un valor y ese valor enviarla a la persona que lo guardó, que nos suscribió en este
+- **[15:55]** caso dentro de Yonik, con la ayuda de un elemento que me perdió, a que este el vieja
+- **[16:10]** razón chelta, con la ayuda de ese elemento me va a permitir ir guardando la información y
+- **[16:19]** guardando la información actual como tal, este va a tener algunas propiedades que,
+- **[16:26]** primero, va a ser observables sólo de lectura para las páginas, voy a permitir y
+- **[16:31]** recorrer el valor con el nex, si es que Yonik se estará el más tardar y es valores, y va
+- **[16:37]** a ser un método sin crónico, ahora dentro del capacitor preferencia también yo tengo la forma
+- **[16:46]** o por tu una para poder guardar la información, para eso yo necesito instalar el capacitor preferencia
+- **[16:58]** en mi aplicación, como le instalo, con esta línea de comando en la terminal, NPM instalo,
+- **[17:06]** arroba capacitor es las preferencias, con esto yo instalo y lo agrego al proyecto y yo puedo
+- **[17:21]** empezar a utilizar, en el caso que yo ya tenga creado por ejemplo el proyecto, eso no hemos hecho
+- **[17:31]** todavía, pero hay un comando de agregar una plataforma para que el proyecto ya se vaya generando en
+- **[17:37]** andro y agrega la plataforma de ellos para que se vaya generan niños, en el caso de que yo ya
+- **[17:42]** he hecho eso con anterioridad antes de agregar el capacitor preferencia y en ese sitio sin crónizar
+- **[17:48]** para que ese sin crónice con las plataformas que ya tengo y agregada del proyecto,
+- **[17:53]** entonces para eso utilizo el NPM CupSync y esta en edad primitivo sin cronizar y que se actualice
+- **[17:59]** pero básicamente, y una vez que yo tengo instalado yo nada más tengo que importarlo en el lugar donde
+- **[18:07]** lo vaya a utilizar, pues como bien me al menciona que abajo así es que no hay todavía instalada la plataforma
+- **[18:15]** a andro y hoy os dentro del proyecto que yo estoy generando, va a estar simplemente con instalar,
+- **[18:20]** esa epitiden algunos de los métodos para trabajar, tenemos el set que me va a guardar en el estructura
+- **[18:36]** clave valor, el get que me devuelve valor guardado a través de la clave, el remudo que también
+- **[18:44]** elimina un valor a través de la clave, el clave que elimina todo lo que esté guardado y el que es
+- **[18:52]** que debe volver todas las claves, aquí hay que aclarar que el preferencia lo único que guarda es texto,
+- **[19:01]** no siempre va a guardar como estrés, ahora aquí tenemos un un ejemplo de cómo yo creen a
+- **[19:16]** genera la idea, perdón un servicio y trabajaría para guardar diferentes valor, todo aquí tengo un servicio
+- **[19:25]** que se llama almacen services, en este almacen services tengo varios métodos, guardar, leer, borrar y limpio,
+- **[19:33]** y hoy a trabajar con el preferencia, no, si se fijan que está el preferencia,
+- **[19:38]** los como dijimos yo tengo el set del get, el remudo del clave que es lo que estoy utilizando aquí,
+- **[19:44]** el set, el preferencia es punto 7, me va a permitir agregar un nuevo valor, en el formato clave valor,
+- **[19:52]** el reme va a recorrer todos los que yo tengo guardados, el borrar me va a borrar un registro en especifico
+- **[19:59]** y el limpiar me va a borrar todo lo que yo tenga guardad en el preferencia, entonces,
+- **[20:13]** por ejemplo aquí tengo un ejemplo de guardar un objeto y este se va a convertir en texto,
+- **[20:21]** guardar perfil, creo una constante que se llama perfil, con las valores en nombre va a Ana y en rol va a estudiante,
+- **[20:31]** en almacen le pongo guardar, creo, la clave perfil y en esa clave perfil crea un Jason a partir del perfil que estaba
+- **[20:41]** carrima, entonces, esta forma estoy guardando un objeto que se convierte en texto y lo guardo en almacen que la
+- **[20:51]** almacen era un preferir, no, que estaba generado ya, esta de la mano del ejemplo anterior, no, aquí
+- **[20:58]** es el guardar, ahora leer, aquí tengo el cargar perfil, tengo el texto, tengo en almacen,
+- **[21:14]** mando llamar a leer, busca perfil que es la clave que yo guardé, los de todas las claras que tenga guardadas,
+- **[21:23]** busque el perfil y me va a devolver, no hombre Ana a rol estudiante, entonces, yo extraigo de Jason
+- **[21:31]** y la convierto a texto y ya puedo accederio a perfil, punto nombre a través del atributo que se guardó de
+- **[21:41]** emojet, ahora yo puedo ver esa información, todos los datos que voy guardando en el formato del preferir en
+- **[21:55]** escón clave valor, yo puedo verlos en el navegador, vamos a estar guardando, y en la navegador nosotros tenemos
+- **[22:06]** las herramientas de desarrollador las que podemos nosotros habilitar y ahí podemos entre
+- **[22:12]** aplica y yo en al local storage y ahí vamos a ver todas las claves valores que se están guardando,
+- **[22:22]** ahora otro de los que tenemos es en local storage, yo ni que estoy respeto,
+- **[22:31]** entonces, como dijemos, el preferir es datos simples, no, datos simples, solo me guarda texto como tal,
+- **[22:38]** y yo ni que estoy ahora y me va a permitir guardar listas y objetos grandes,
+- **[22:43]** este tiene una especie de ese cual el light, dentro de su estructura, por lo cual me permite guardar una grania,
+- **[22:53]** una mayor cantidad de información, no, una gran, una mayor cantidad de información,
+- **[22:57]** dentro de eso estructura, también puede usted el podría, yo mejor dicho, si les arresse
+- **[23:03]** cuera el lineativo, eso no le vamos a ver todavía, y también utilizar la parte de almacenamiento
+- **[23:11]** seguro a través de tokens, por qué? ¿Por qué preferens que es el que se utiliza como un mente no tiene
+- **[23:18]** un cifrado? Entonces, en ese preferens la información como había mencionado, se guarda en formato de texto,
+- **[23:28]** no está cifrado, entonces cualquiera que pueda tener acceso o interceptar va a poder ver
+- **[23:35]** dicha información, que no les estaba viendo y ahora sí, ¿qué es lo a veces nosotros cometamos
+- **[23:57]** precuentemente a utilizar estos elementos? Primero y todo, capacito al preferir es que no está instalado
+- **[24:03]** el plugin, si que no haya instalado y que quiera utilizarlo, cuatro errores que cuando el guía devuelve en un
+- **[24:12]** cuando yo mando a buscar algo, pero ese algo que mande a buscar no existen, entonces me va a ver no,
+- **[24:19]** ya hizo un punto parse fallan, se guarda sin el Jason, es 30 veces no se lo convirtió, entonces
+- **[24:25]** ahí me va a ver no, igual forma, por otro también puede ser que yo mande a leer,
+- **[24:31]** esa información antes ya me la guarda, ya me lo ves que parecen inocentes pero que algunas ocasiones
+- **[24:39]** si pueden suceder, ahora vamos a hablar de las variables de sesión, dentro de estos variables de sesión,
+- **[24:49]** yo tengo el sesión service que me va a guardar información de forma temporal,
+- **[24:59]** entonces en este, yo puedo guarnar, puedo leer la información que yo voy almacenando,
+- **[25:04]** y aquí tenemos un eje, entonces tengo creado un servicio de igual forma sesión service.tse,
+- **[25:12]** en este servicio tengo un almacen, inyecto es el almacen,
+- **[25:20]** y guardo yo la información, lo da guardar yo la información, yo activo esa sesión,
+- **[25:28]** al iniciar, yo estoy generando el código de como el cual ha iniciado sesión en usuario digamos,
+- **[25:41]** y el activo la sesión le pongo en Trump, aquí fíjese en que al crear el cual llamar la primera vez,
+- **[25:48]** va a estar en false, acá yo el activo le pongo en Trump, es que yo necesito obtener la información de una
+- **[25:58]** variable guardada, a través de código yo puedo retornar el valor que se almacenó en la variable,
+- **[26:05]** como tal, y en cerrar yo borro, o desactivo la variable de sesión, y borro el código
+- **[26:14]** almacenado, restaurant la sesión a la vila pp, en Engie, en Engie, ya hemos utilizado nosotros en
+- **[26:26]** Engie, en Engie, en la función que me permite a mi ejecutar cuando se abra, la pp, cuando se abra,
+- **[26:33]** el típico mortal, entonces aquí estoy diciendo, y dice yo un restaurar, entonces el restaurar,
+- **[26:41]** lo que va a hacer es leer la variable guardada, y me va a devolver la variable de sesión,
+- **[26:46]** si es que si, activo, entonces aquí tengo restaurar, le va el código y verifico,
+- **[26:53]** es que código está diferente de mi frente de nuevo, entonces eso quiere decir que está activa,
+- **[27:01]** y me daría paso de mal, ahora yo también puedo utilizar el guarda sin granón,
+- **[27:09]** con preferencia, aquí yo tengo una constante que se llama sesión guard, estoy creando un método activo, un
+- **[27:25]** mejor activo, un método sin granón, en donde yo estoy injectando y estoy llamando al más en service,
+- **[27:35]** entonces esta variable y yo puedo hacer todo lo que tenía creado en el más en service,
+- **[27:40]** era guardar, leer, borrar, entre 8, igual manera estoy injectando el router, si se acuerdan la clase anterior,
+- **[27:51]** router me permitía mi, redirex y en la router era de Angle, entonces aquí en la constante código estoy esperando,
+- **[28:00]** que al más enle, él me devuelve el valor que tiene almacenado en el que y código,
+- **[28:06]** si es que código tiene valor, me va a retornar, true y si no, me va a retornar,
+- **[28:11]** y me va a obligar a que vaya directamente a lo mismo, porque no ha encontronado, aquí hay una cosa importante,
+- **[28:27]** que están mencionando aquí el inject, cualquiera de los al más en service o del router,
+- **[28:35]** siempre devir lo primero y dentro del método, antes de yo llamar a cualquier método de espera,
+- **[28:43]** a cualquier white, si este es más en injecto, el router ingé en lo pongo después de la white
+- **[28:51]** y ya no me lo va a funcionar, eso hay que tener en cuenta al momento de establecer la programación,
+- **[28:58]** entonces aquí yo puedo hacer la protección en base al white, en el guard, si se acuerdan la clase anterior,
+- **[29:09]** habíamos indicado que es como un policía que me va a permitir a mi decir, si es que tiene,
+- **[29:15]** o no tiene acceso para ingresar a ciertas páginas, entonces aquí estoy diciendo que en
+- **[29:24]** jamh estar es guardado por el sesión war, el logio no está riguardado, no hay poder entrar, cualquiera,
+- **[29:34]** pero en jamh si estar es guardado por el sesión war, entonces el jamh me va a iniciar a jamh
+- **[29:41]** pero siempre cuando le de paso el sesión war, si es que no le da paso el sesión war me devolvi a
+- **[29:49]** logio, no, aquí está, me devolvi a logio, ahora como haríamos nosotros el iniciar sesión para que
+- **[30:05]** los datos se vayan guardando, bueno aquí tengo el acuetepem que esto utilizaremos ya para gestionar
+- **[30:12]** y base datos, pues el web service tengo el sesión, que es el sesión service que creamos en esta sesión,
+- **[30:23]** el nap controller, ahí se acuerda para que el nap controller,
+- **[30:26]** alguien tal vez el nap controller, para redireccionar el usuario,
+- **[30:46]** y propio de dónde eran nap controller en este nada antonitecuerdas tal vez,
+- **[30:54]** el time escrito, el unicerca, por ahí por ahí dijo a alguien,
+- **[31:02]** y a alguien, desde el unico mediante, código o type escrito, gracias manpar,
+- **[31:07]** si el nap controller es propio de ioni, no, el router decueñera propio, se acuerda, el router era de ángula,
+- **[31:24]** no, entonces aquí tengo y enyectado en nap controller, tengo declarado una variable que
+- **[31:30]** donde me está disindicando, donde va a ir el servicio, en este caso ya cuando se trabaje con web service,
+- **[31:38]** usuario vacío, clave vacío y roor va vacío, tengo un método entre,
+- **[31:45]** tengo una colega raíz donde estoy despediendo, acción, lo ayo, usuario,
+- **[31:53]** disusura, clave, disclave, que es lo que voy a enviario a web service,
+- **[32:00]** estoy utilizando la HTML, esto le veremos más adelante, no sólo estamos viendo la secuencia,
+- **[32:06]** estoy diciendo que va a devolver, que voy a ver por pues hasta ahora en los datos que voy a enviar,
+- **[32:13]** y yo siempre debo suscribirme para esperar una respuesta, esa respuesta va a recibir la R,
+- **[32:20]** aquí pregunta, si es que R punto estado, que es lo que me devuelve PHP, es true,
+- **[32:26]** entonces hay me guarda, a través de a White, crear la sesión,
+- **[32:32]** voy a iniciar, le transforme string y manda el código a guardar, a mi va a guardar ese código de la sesión,
+- **[32:41]** y me manda con la control de Navigueso, que era Navigueso, se cuera ante el ves, alguien se
+- **[32:54]** cuera que era Navigueso, que cuando jane la página y límite el historiario,
+- **[33:04]** o recto, me permite redriccionar una página, pero esa página en la que llevo con la
+- **[33:10]** ruta se convierte en la principal y ya no me y me borre la historia, pero eso la funciona en el
+- **[33:15]** dispositivo, no hay el explorador cuando estamos haciendo para la casa, también la, como la Sierra
+- **[33:27]** de la sesión y eliminó los datos, igual tengo que importar el sesión, tengo que importar en la control,
+- **[33:33]** tengo que importar en la control, tengo un método de la sesión donde llama a través de sesión service,
+- **[33:39]** al método cerrar y en la control de mi redrición al doy, ahora sí vamos a la práctica y
+- **[33:48]** de esto ya lo hacemos directamente en la computadora, no, pero les queda de responde a esta paso a paso,
+- **[33:55]** cómo se va a desarrollar, entonces me permite envoyor y visual estudiante,
+- **[34:04]** y vamos a crear un proyecto, llevan a la par comigo, sería interesante para ir haciendo,
+- **[34:16]** y entonces estoy en proyecto diónico y voy a poner el diónico,
+- **[34:38]** es Start, vamos a llamarle a esta sesión, poco, sesión,
+- **[34:53]** si es sesión, y a ni que está sesión, vamos a empezar, a trabajar con gongular en blanco en gimodos
+- **[35:12]** y ahí es pero un ratito hasta que se me engenere el proyecto, listo nos creía, nos creó el proyecto,
+- **[37:38]** aquí tengo el proyecto, sesión, vamos a abrir el proyecto, en la consola,
+- **[37:43]** también voy a ingresar el proyecto, y dice, sesión, listo, entonces vamos a leserse a la pp,
+- **[37:56]** y aquí tengo el juego, no, entonces vamos a generar y dos páginas más,
+- **[38:02]** entonces me pongo dentro del proyecto, estoy en la introdesición, y aquí voy a ir a mi
+- **[38:09]** repreix, y voy a aprender a la página de login, y voy a generar una página de pruebas,
+- **[38:28]** login y pruebas, y unige page, login y unige page pruebas,
+- **[38:37]** entonces mi proyecto va a estar con gong, login y pruebas, entonces,
+- **[38:50]** cuál vamos a hacer, qué vamos a hacer primero, vamos nosotros primero,
+- **[38:57]** a generar, pero, que sea ranque desde la página pruebas, ahorita, si escribes que
+- **[39:05]** cuto la aplicación la primera que va o el activite que se va a sonar, va a ser el gong,
+- **[39:11]** pero yo quiero que arranque desde pruebas, entonces que vamos a hacer, nos vamos a ir a la pp
+- **[39:18]** routing model, ya, y fíjese en que aquí tengo el pad para pruebas, el pad para login,
+- **[39:27]** y el pad para el gong, pero aquí tengo dos a gong, tengo este y tengo este,
+- **[39:40]** si se fijan este de aquí, es parecido a los de cabajos, pat, gong lo ha chile, pat login lo ha chile,
+- **[39:48]** pat, pruebas lo ha chile, entonces este es el que me da el que viene por defecto,
+- **[39:54]** este es cuando pongan o redireccionen a gong, de este es cuando recién arranca la aplicación,
+- **[40:01]** ahí el pad va a estar vacío, entonces aquí yo le voy a decir que no se vaya a gong,
+- **[40:07]** si no que se vaya antes pruebas, y antes de esta forma yo aquí puedo definir cuál va a ser
+- **[40:18]** en la primera ventana que quiero que se muestra cuando arranque el proyecto,
+- **[40:24]** entonces estoy diciendo que quiero que arranque en pruebas, y antes vamos viendo el gesto en
+- **[40:31]** y lo dice surf, y debería arrancar en pruebas, si como pueden ver aquí, arranca por defecto en la pagina
+- **[40:59]** pruebas, igual me van comentando si es que estamos a la par o necesitan que yo les espero por
+- **[41:12]** la vida estoy creando de esta página sin genio, y a perfectar les espero un ratito entonces,
+- **[42:18]** y enge una consulta,
+- **[42:22]** tengo el apepero de locting el modo dentro de cada uno de jom de login pruebas, ¿cuál es la diferencia por favor?
+- **[42:29]** Este de aquí, si por favor ingres,
+- **[42:42]** bueno, este es el que se genera cuando yo creo el proyecto con en jimodul,
+- **[42:47]** me genera un modo no para cada página, se fijan modo el para la ruta y el modo no del tese,
+- **[42:56]** entonces, este en prácticamente no se lo utiliza,
+- **[43:01]** algo que yo vaya a generar y contenedores, que eso no vemos alcanzar a ver,
+- **[43:09]** pero en sí, no sé lo que dice, el que va a mandar aquí es el apepero último de el proyecto,
+- **[43:19]** ok, y gracias,
+- **[43:22]** además, listo a mi estimado,
+- **[43:59]** Antónico que estaba generando las páginas, me confirmas, por favor,
+- **[44:04]** y estoy en genio, perfecto,
+- **[44:08]** entonces, voy a para la ejecución, porque ahora voy a crear el servicio,
+- **[44:16]** vamos a ir a generar un servicio, y yo, Nick,
+- **[44:21]** el Servicio, Servicio es Dash Estado, y o en el Servicio es la insta de igualito,
+- **[44:37]** como hicimos la clase anterior, no, pero este me va a generar un directorio y dentro de
+- **[44:41]** ese directorio va a estar el estado que va a ser el servicio cómodo,
+- **[44:45]** entonces aquí está el estado.tese, en este Servicio,
+- **[44:55]** yo voy a empezar a generar, voy a borrar todo, y voy a empezar. Primero,
+- **[45:04]** yo necesito, inyectar,
+- **[45:10]** eso sí, se me quedó, la venida va a gohidia, y por,
+- **[45:30]** enyectar, bueno, pero va a engular,
+- **[45:42]** pero esto es ponenyectables, debería darle directamente, no,
+- **[45:50]** este caso no me dio,
+- **[45:53]** entonces voy a inyectar, no quiero, vamos a llamar hoy, la ayuda,
+- **[46:12]** y que, tal vez es porque no está como ayúsculas el inyectable, la primera mayúscula,
+- **[46:19]** o sea, ojalá se es, gracias por esa corte, no, no es por eso, ya no lo hayan,
+- **[46:36]** rupto, vamos a hacer un esport, va a generar la clase,
+- **[46:45]** está a los Servis, y este estado a Servis me va a servir para toda la aplicación,
+- **[46:57]** los digamos que va a ser un tema,
+- **[47:00]** vamos a utilizar el light, vamos a dejar el estableciendo,
+- **[47:08]** de mal light,
+- **[47:08]** un hombre de la persona, vamos a dejar el blanco,
+- **[47:14]** y vamos a generar un método que se va a llamar limpiar,
+- **[47:19]** y este método limpiar va a ser que dispunto, un hombre,
+- **[47:26]** va a ser igual a la comía, comía, y nada más,
+- **[47:33]** sólo es vamos a hacer, y entonces esto hacemos una sola vez,
+- **[47:53]** y a que de establecido para ella poderlo y lo utilizan,
+- **[47:57]** y ahora vamos a modificar después, no, ahorita sólo vamos a dejar ellos,
+- **[48:04]** ahora nos vamos al pruebas,
+- **[48:09]** porque este era el que dijimos que va a arrancar, no es cierto,
+- **[48:11]** entonces, en pruebaspech.tece,
+- **[48:15]** yo voy a generar,
+- **[48:18]** y me elito voy a importar el estado, o ya he venido como,
+- **[48:27]** con varias y a mi computadora,
+- **[48:30]** como está, está a los sexes,
+- **[48:33]** vamos a querer troger,
+- **[48:40]** y import, no, algo de pasa en mi máquina,
+- **[48:47]** he estado, servis, he estado, servis,
+- **[48:56]** no,
+- **[48:58]** voy a Jesglash,
+- **[49:00]** servis, sios,
+- **[49:01]** el estado,
+- **[49:28]** todos que podría ser,
+- **[49:30]** me necesito importar, no,
+- **[49:35]** entonces aquí el constructor voy a generar uno que diga el estado,
+- **[49:42]** que va a ganar a hacer fe,
+- **[49:43]** estado, servis,
+- **[49:55]** como eso no sólo le voy a dejar en una sola vez,
+- **[50:04]** y entonces este lo está ahí,
+- **[50:09]** estamos en la clase prueba, en la prueba play,
+- **[50:13]** page personal y en el constructor inyecto de estado,
+- **[50:18]** está más de estado, servis,
+- **[50:20]** justo lo iba a decir,
+- **[50:21]** si ya me di cuenta gracias,
+- **[50:23]** mi estimado lo hice gracias por ayudarme,
+- **[50:27]** entonces tengo ya inyectado,
+- **[50:28]** y voy a generar aquí un método,
+- **[50:31]** que se llame,
+- **[50:33]** guardar, guardar,
+- **[50:38]** guardar,
+- **[50:42]** y este guardar me moría a lo único que voy a hacer es a través de 10 puntos de estado,
+- **[50:55]** 10 puntos de estado, va a ser igual, a punto de nombre perdón,
+- **[50:58]** punto de nombre va a ser igual,
+- **[51:01]** y vamos a poner el corte de pector,
+- **[51:05]** cualquier nombre,
+- **[51:06]** ya, entonces,
+- **[51:13]** cuando arranque me va a generar un,
+- **[51:16]** como que todo de estado,
+- **[51:18]** como en el método de guardarme moría,
+- **[51:20]** voy a asignar a nombre,
+- **[51:21]** le voy a poner,
+- **[51:24]** entonces como nombre está en un servicio,
+- **[51:28]** es un archibuto de esta clase de estado series,
+- **[51:30]** pero que este es un servicio entos,
+- **[51:31]** ya el nombre puede utilizarla en cual,
+- **[51:33]** que era de las páginas,
+- **[51:35]** y ese valor no se va a perder,
+- **[51:39]** entonces vamos a primerito demostrarle en el
+- **[51:41]** pruebas punto page HTML,
+- **[51:50]** vamos a cambiar el título,
+- **[51:52]** aquí ponamos pruebas,
+- **[51:56]** almance el mal,
+- **[52:01]** el mal minento, pruebas al más de momento,
+- **[52:07]** y aquí lo que voy a hacer es primerito de ponerle en
+- **[52:11]** hachidos, no lo le pasa bien,
+- **[52:16]** no hay que me están y completando las etiquetas,
+- **[52:21]** uno punto,
+- **[52:23]** una memoria,
+- **[52:25]** con servicio,
+- **[52:33]** va a poner un far agro,
+- **[52:38]** que aquí voy a mandar a mostrar el estado,
+- **[52:42]** nombre dos puntos,
+- **[52:44]** y es mejor dicho,
+- **[52:45]** es imprimo,
+- **[52:48]** he estado punto,
+- **[52:49]** no,
+- **[52:53]** ahí estoy,
+- **[52:55]** he estado punto,
+- **[52:56]** no,
+- **[52:57]** también voy a generar un punto,
+- **[53:10]** voy a conectar a punto de nombre,
+- **[53:12]** ya va a aparecer a algún recuenten,
+- **[53:14]** qué dicen ustedes,
+- **[53:20]** si voy a ejecutar ahorita,
+- **[53:21]** ya aparecerá,
+- **[53:22]** qué me dicen,
+- **[53:29]** con la lógica que tenemos hasta ahorita,
+- **[53:38]** alguien está convida por ahí,
+- **[53:42]** si estoy convida,
+- **[53:43]** pero me parece que de factas llamarle a,
+- **[53:47]** en que este caso ha le estado,
+- **[53:50]** aquí le estoy llevando el estado de nombre,
+- **[53:53]** acá ya creer el estado,
+- **[53:55]** aquí importe el estado de nombre,
+- **[53:57]** y aquí ya significa que el nombre se guarde Anna,
+- **[54:02]** a ver por lógica,
+- **[54:09]** acá tengo el pruebas,
+- **[54:14]** yo creo que ya le muestra,
+- **[54:23]** abajo,
+- **[54:23]** es con un yalic self,
+- **[54:24]** a ver qué pasa,
+- **[54:25]** que sucede que acontece,
+- **[54:58]** que pasa con un servidor,
+- **[55:03]** ¿vale?
+- **[55:12]** que tengo un error,
+- **[55:13]** un pruebas de HTML,
+- **[55:14]** ahí también,
+- **[55:15]** a ver en qué me quiero que,
+- **[55:18]** a che dos, a che dos,
+- **[55:19]** p,
+- **[55:20]** p,
+- **[55:20]** y al contenido content,
+- **[55:24]** nada.
+- **[55:25]** No se podríamos regresar unos 30 segundos a,
+- **[55:28]** veis,
+- **[55:29]** de ese,
+- **[55:31]** claro que sí,
+- **[55:33]** si me quedan y ver en qué me quiero que,
+- **[55:35]** aquí de me enviando,
+- **[55:43]** si estoy importando bien,
+- **[55:44]** como este le importe a mano,
+- **[55:45]** puede que me haya fallado la importación.
+- **[55:54]** Sí,
+- **[55:54]** si está bien ese,
+- **[55:57]** pero a mi en cambio me da un error en el,
+- **[55:59]** es,
+- **[55:59]** 10 punto estado,
+- **[56:00]** no sé por qué me da un error ahí.
+- **[56:03]** A mi me manda a ponerlo en el constructor,
+- **[56:06]** todo como privado,
+- **[56:09]** a quien aquí me lo.
+- **[56:11]** Yo no me dije,
+- **[56:12]** no muestra nada,
+- **[56:14]** tampoco.
+- **[56:16]** Y así,
+- **[56:17]** ha estado armado.
+- **[56:18]** Anto,
+- **[56:18]** ni da media de esta línea si estaría,
+- **[56:20]** para que esto es una yana
+- **[56:21]** ahorita,
+- **[56:22]** la mía si estaría.
+- **[56:25]** Estos,
+- **[56:26]** que sí está bien.
+- **[56:28]** Sí,
+- **[56:28]** está bien.
+- **[56:29]** Ni nada solamente,
+- **[56:30]** en estado nada más,
+- **[56:31]** y han,
+- **[56:37]** estado a dice dos,
+- **[56:38]** no,
+- **[56:39]** existen pruebas,
+- **[56:40]** peixe,
+- **[56:43]** o que no existen pruebas,
+- **[56:44]** peixe,
+- **[56:53]** y en por estado service,
+- **[57:09]** disponte estado,
+- **[57:10]** estado punto nombre.
+- **[57:12]** Si les he conocido aquí,
+- **[57:13]** disponte estado al grato que
+- **[57:15]** ponen puntos,
+- **[57:16]** les aparece para que
+- **[57:17]** seleccione en nombre,
+- **[57:18]** escriba aquí en esta media
+- **[57:19]** loc,
+- **[57:23]** la que la ayuda
+- **[57:24]** ponen estado a ponen
+- **[57:25]** puntos y debe de esa
+- **[57:26]** maledad,
+- **[57:26]** las opciones de nombre.
+- **[57:33]** Sí,
+- **[57:33]** pero se me queda armarcado
+- **[57:35]** que está.
+- **[57:37]** Si le pusiste aquí en
+- **[57:38]** constructor.
+- **[57:40]** Sí.
+- **[57:42]** Ah,
+- **[57:44]** pongamos el público.
+- **[57:52]** Ese ha sido,
+- **[57:53]** me olvido de poner
+- **[57:53]** el tipo de visibilidad
+- **[57:54]** perdón.
+- **[58:00]** ¿Por qué no me muestra?
+- **[58:01]** ¿Por qué?
+- **[58:05]** Estado,
+- **[58:05]** yo la signo a una
+- **[58:07]** a nombre en un método
+- **[58:08]** que se llama guardar
+- **[58:09]** memoria.
+- **[58:10]** Por en ningún momento
+- **[58:11]** llamé este método guardar.
+- **[58:13]** Memoria.
+- **[58:14]** Ya.
+- **[58:15]** Por eso dije,
+- **[58:16]** yo aquí no me voy a poner
+- **[58:18]** un botóncito.
+- **[58:21]** Pero va a poner un
+- **[58:22]** y un botón.
+- **[58:25]** Pero vamos a poner
+- **[58:26]** de aquí.
+- **[58:29]** Guardar en
+- **[58:30]** una memoria.
+- **[58:35]** Y un botón.
+- **[58:42]** Este va a ser
+- **[58:43]** un clic.
+- **[58:49]** Y como en el método,
+- **[58:54]** le dame.
+- **[58:57]** Le dame.
+- **[58:58]** Le dame.
+- **[58:58]** Le dame.
+- **[59:04]** Entonces,
+- **[59:04]** si releva esto a la aplicación,
+- **[59:06]** una mente
+- **[59:06]** con lo guardarme.
+- **[59:07]** Le dame.
+- **[59:07]** Le dame.
+- **[59:07]** Y ahí sigue guarda.
+- **[59:08]** Y automáticamente
+- **[59:11]** a su mala.
+- **[59:11]** No,
+- **[59:11]** en ningún momento,
+- **[59:12]** mandé imprimir.
+- **[59:15]** Eso es lo que es reactivo.
+- **[59:16]** Este,
+- **[59:16]** este,
+- **[59:16]** este,
+- **[59:17]** yo.
+- **[59:21]** Si no sería poner el botón,
+- **[59:22]** donde hubiese llamado guardarme,
+- **[59:24]** ¿Moriam?
+- **[59:24]** Si no quería,
+- **[59:24]** yo colocar el botón.
+- **[59:27]** ¿Cuál hubiese sido la solución?
+- **[59:46]** alguien alguien alguien alguien.
+- **[59:48]** Si no quería poner el botón,
+- **[59:50]** guardarme,
+- **[59:50]** ¿Moriam?
+- **[59:51]** ¿Cuál hubiese sido la solución
+- **[59:52]** para que se ha sido
+- **[59:53]** en el estado?
+- **[59:54]** O no,
+- **[59:55]** mejor dicho,
+- **[59:55]** Ana,
+- **[59:56]** a nombre.
+- **[60:02]** Pero,
+- **[60:02]** parece decir,
+- **[60:03]** en vez de ponerme a ti,
+- **[60:09]** le ponía en el engenit.
+- **[60:13]** No agrole pasal y me quedo.
+- **[60:15]** Ni siquiera copia.
+- **[60:16]** Dispunto.
+- **[60:20]** Estado.
+- **[60:21]** Un nombre.
+- **[60:23]** No.
+- **[60:24]** ¿Qué viene?
+- **[60:24]** Un igual a?
+- **[60:27]** ¿Cuál me le iba a poner aquí?
+- **[60:31]** Estos te vas a saber
+- **[60:34]** que es que refresco.
+- **[60:35]** Juan.
+- **[60:37]** Acueres en que el método enillot,
+- **[60:40]** enillot,
+- **[60:40]** es el que se ejecuta cuando
+- **[60:41]** ya vamos,
+- **[60:42]** yo hago a la
+- **[60:43]** a la ventana en este caso,
+- **[60:45]** preguntos,
+- **[60:45]** cada vez que ya me se les ejecuta.
+- **[60:46]** Esto es automaticamente yo,
+- **[60:48]** que con ese ejecute,
+- **[60:50]** en nombre se llama.
+- **[60:51]** Si guarde Juan.
+- **[60:53]** Y ahora este guardarme,
+- **[60:54]** Muriam,
+- **[60:54]** que le estoy llamando.
+- **[60:55]** de un betón, va a ser que se cambia ese Juan por Ana, estamos o no estamos, si algo
+- **[61:08]** no entiende, me avisan por favor. Engeón, se londitó en la chateméle por.
+- **[61:29]** Claro que sí, está más ahí, me confirman si podemos avançar.
+- **[63:37]** De mi parte sí, Jere, tengo dos pulgares de arriba, estamos ahí, entonces avancemos. Ahora
+- **[64:00]** vamos a tojar con el preferenz del capacitor, los primeritos vamos a parar la ejecución
+- **[64:11]** y vamos a instalar en este proyecto, entonces deba estar dentro del proyecto, aquí estoy
+- **[64:16]** dentro de sesión, que es mi proyecto, entonces aquí podemos NPM, install a roba capacitor,
+- **[64:26]** preferences, preferences, en la PMS, install a roba capacitor, preferences y le voy a enter,
+- **[64:50]** entonces ahí a mi instalo, tu, tu, tu, tu, tu, tu, tu, ya, si es que tu bien vamos a llegar
+- **[65:05]** regado, a un sistema operativo, a la aplicación que no tenemos, todavía debería mandar
+- **[65:12]** a parte, un NPM, un NPM, XCAP, 5, que es el que va sin promisear, ahorita le temando,
+- **[65:18]** pero no va a hacer mayor cosa. Y ahora vamos a ver si es que no dan ningún nuevo, voy
+- **[65:29]** a mandar el unixer, para ver si no pasa nada, no está todo bien, no ha pasado nada,
+- **[65:47]** no está ok, como verificos si es que se instalo o no se instalo, el preferences es mi
+- **[65:57]** voy a, a, a, a, a, a, a, a, a, no está aquí, a estar chivo que se llama,
+- **[66:05]** pake, jota són o pake, Jason está fuera de la carpeta, él se es, no está en la
+- **[66:15]** en la reis de nada, del sesión, ahí tengo el pack Jason, voy a
+- **[66:21]** dar clic ahí y voy a buscar una línea que diga roba capacitor preferencia
+- **[66:27]** dentro de las dependencias, aquí están las dependencias y aquí tengo la
+- **[66:35]** roba capacitor preferencia, eso quiere decir que ya está ok, está instalado,
+- **[66:47]** estamos hasta ahí, chévere, entonces no os regresamos al prevaspech.tc, aquí
+- **[67:05]** el prevaspech.tc voy a crear y yo los metodos para guardar y le herla información,
+- **[67:11]** los primerito y primerito necesito importar el preferencia, importe, ahí me
+- **[67:20]** arra corrigiendo por favor, porque era que estoy haciendo ahí una preferencia,
+- **[67:26]** pronto, al guardar al pacito, el dash preferencia, lo que hasta ahí, preferencia,
+- **[67:42]** la pacitor preferencia, dos vamos acá, todo aquí voy a crear un método para guardar,
+- **[67:59]** al 5, guardar, guardar que será, guardar el preferencia, al 5,
+- **[68:25]** guardar el preferencia, a white, perferencia es 1, 2, 7, para empe si llaves y aquí voy a
+- **[68:40]** generar y ok, vamos a mandar el valor del prueba y el valor va a lo que va a hacer,
+- **[68:52]** hola, eso no va a dar, con eso me va a guardar, me da miendas y estar bien, si no les
+- **[69:14]** erro, porque después del color de mis, no falto un punto como dije, no necesariamente,
+- **[69:25]** así que le preferencias, haciendo el preferencia y vamos a crear una constante,
+- **[69:45]** va a ir un rev, va a esperar a white, preferencias del dos puntos, y lo digo que me sabe que el
+- **[70:12]** valor que tenga el machinado es en prueba, y ya debería, y es que nada, ahora más falta
+- **[70:34]** simplemente llamar, ahora verificar que se está guardando, vamos a mandar un mensajito sin consola,
+- **[70:50]** sino no lo vamos a hacer esto, un sole, un tolock, aquí voy a ponerle guardado, y aquí
+- **[71:03]** me mandaron con sole, un tolock, y aquí voy a mandar el, leído, como más, valúen, ya tengo
+- **[71:24]** el guardar, que me va a crear el preferencia y tengo el error, que me va a leer la información
+- **[71:29]** que se guardada en prueba, ahora vamos a generar los botones sitos para probar, y a mi
+- **[71:49]** se ha insistado de esta hip, y esto entonces vamos a sacar al pregas punto HPTmen, por aquí voy
+- **[72:45]** a generar un HP2 igual, para indicar ahora que estamos haciendo con preferencia, dos, no va
+- **[72:56]** a poner un número sin nada después se vaya a acomodir que tiene que ver algo ese nombre,
+- **[73:01]** preferencia, preferencia, preferencia, ochetras, ochetras, ochetras, ochetras, ochetras, ochetras, y voy a generar
+- **[73:12]** dos botones, y un botón, y click, y un botón, no deja copiar, ella se reclua, se reclua, se
+- **[73:58]** reclua la máquina, vale, se, y ahora lo que no me cuáles tampoco se los metos, que era
+- **[74:06]** guardar preferencias, y esto vamos a leer, y voy a probar leer preferencias, que esto
+- **[74:20]** le conoce de yo no la clara, va a poner el guardar, y esto va a poner el error, ahí les
+- **[74:35]** esper, y vamos a ver qué estás, a no, para creo, por el ejecución, pero me está dando
+- **[75:17]** error acá, preferencias, preferencias, y voy a escrito mal perdón, entonces, ejecuto
+- **[75:30]** guardar mi memoria, me poniana, en preferencia voy a sacar las herramientas de desarrollador,
+- **[75:40]** para poder ver la consola, guardar, se ha le guardado, con goler, y sale le guide, me sale
+- **[75:54]** null, ya la pregamos, vamos viendo en que me equivocé, a ver, ah, cuál es el error, qué
+- **[76:11]** me dice, un error de novatos, se podría decir, no estoy recibiendo nada en la función
+- **[76:30]** igualdad de leer, pero ahí estoy mostrando, cuál es el error que cometí yo, yo como estoy
+- **[76:36]** me lo ley, alguien se da cuenta de mi error, el error, el error en este, yo creé el que
+- **[77:05]** o la variable prueba, y en esta variable prueba es más en Eola, pero prueba la creé con
+- **[77:11]** P, mayúscula, y acá vamos a buscar una variable que se llama prueba, pero prueba con P, mi
+- **[77:19]** múscula, guardar, ahí te has de guardado, leer y amizar el ol, como que guardar en
+- **[77:34]** memoria, se guardar, no, pero, qué pasa si actualizo la página, y que hacen que actualizar
+- **[77:45]** los páginas se perdió, ah, ah, sí, pero si pongo leer, sigue apareciendo el ol, ya,
+- **[77:57]** entonces esa y la diferencia en que guardar en una variable de un servicio, y guardar con
+- **[78:02]** el preferes, no voy a perder la información, sí, sí me decí me entendieron ahí,
+- **[78:09]** estamos hasta ahí, y dono ahí, confirmarán, y fíjese aquí, en la almacenamiento del
+- **[79:05]** explorador, en el almacenimiento local, yo tengo aquí el capa si, pero esto las me dice que estoy
+- **[79:09]** almacenando prueba, y que el valor almacenado es, hola, es que también queremos comprobar
+- **[79:17]** si realmente se está, ya, estamos ahí para seguir avanzando parte, ya como decían
+- **[79:33]** por ahí, y entonces avancemos patch, vamos ahora nosotros a crear un almacencito, vamos
+- **[79:47]** a crear otros servicios, yo no ni, eh, eh, service, ya teníamos una carpeta que va a
+- **[79:58]** va a hacer mis yos, es la, y ahora voy a generar una ofigione al almacenio, al almacenio,
+- **[80:09]** este almacenio es donde yo voy a ir generando varios almacenamientos, ahorita solo creé uno,
+- **[80:14]** no quiera prueba y hola, en la variable prueba, el almacenio hola, ahora que este almacenio
+- **[80:21]** voy a hacer para que me genere, o me permite a generar dinámicamente varios, ya, entonces
+- **[80:30]** donde estás, donde estás, donde estás, servicio, ya tengo almacen y tengo estas, eh,
+- **[80:41]** entonces en almacen, vamos a ir generando, aquí en almacenio es donde yo voy a hacer
+- **[80:47]** el guardado, entonces aquí necesito y voy a cortar el preferencia, ya viene yo misma,
+- **[80:55]** aquí no, bueno, ahora sí, entonces estoy, eh, pedir el preferencia, este le vamos a
+- **[81:06]** agroar, el servicio también, y voy a hacer un injectable, lo que hicimos anteriormente,
+- **[81:13]** y en injectable, ahora entonces ya ves, eh, el provide ing, vos puntos root, te cuento
+- **[81:31]** en para que era esto, export, class, y vamos a poner el almacen, service, cuando hay
+- **[81:47]** el injectable, pero en root es que cuando la nivel se le gusta la aplicación si os hiciste la ejecutar,
+- **[81:52]** siempre va a estar disponible, todos los dejen a generar un asing, que va a ser guardar, y en este
+- **[82:01]** guardar, yo voy a recibir, hay una variable cae, no, que se va a llamar el string y voy a recibir
+- **[82:12]** una variable que se llama el valor, que va a ser también el string, en vez de que pongamos
+- **[82:19]** el clave, la variable, ya, a white, el preferencia.set, a los irruparentes, y el que esto, lo que
+- **[82:39]** voy a guardar, es que voy a guardar, la clave, y en esa clave voy a guardar el valor que
+- **[82:45]** venga, vamos a estar, aquí creo que no me va a dejar ponerle clave, si me va a pedirle
+- **[83:06]** el layer cake, la vida de ese pequeña detalle, y de igual el valor, ya, el pello volvo,
+- **[83:24]** todavía me va a generar, que me va a guardar, igualito, voy a ser para obtener la información
+- **[83:33]** a singular, entonces aquí igual manera ya necesito hacer cuales el cake es necesito leer, para
+- **[83:43]** devolver el valor, pero esto es una serie de promis, porque va a estar esperando, es string,
+- **[84:02]** esto está me estoy diciendo que pueda venir, un string o puede ver null, porque me da
+- **[84:14]** error porque estoy diciendo que va a devolver, pero no estoy devolviendo nada todavía,
+- **[84:19]** aquí va a retornar, ahí se va a hospital, pero me está dando el error del retuo, porque
+- **[84:28]** todavía no sé qué voy a retornar, entonces ponds, valúen, si se dan cuenta, es parecido
+- **[84:35]** lo que hicimos anteriormente, ¿no? ponds valúen, a white, preferen es punto get, y en
+- **[84:53]** vídeo la clave, te quiero que me devuelvo, y retorno a valúen, y ahí está ya, tengo el
+- **[85:00]** guardar, tengo el error, y ahora necesito el borrar, cosa 5, borrar, igual necesito el play string,
+- **[85:19]** como este no va a devolver nada, aquí no el pondo nada, ¿no? Este no va a devolver nada,
+- **[85:30]** simplemente va a ejecutar una x y una white, preferen es punto rimo, y le mando el cake y
+- **[85:40]** quiero que se borra, ya y está bien, y en el último sería el impier, este no necesito
+- **[85:53]** recibir nada, ni va a devolver nada, simplemente voy a hacer que se borre todo lo que hay en
+- **[86:00]** el preferencia, todas las claves que hay ha generado, punto clear, y con eso se borra todo
+- **[86:10]** solutamente todo, y entonces tengo el guardar, tengo el error, tengo el guardar, y tengo el impier,
+- **[86:27]** o el diferencia de leer, el error la única diferencia es que esta función o este me todo leer va
+- **[86:37]** devolver, por eso tiene un promise, pero y estoy asegurando que va a devolver un string, y si no
+- **[86:43]** viene un string puede devolver null, ya, pues ya caso hay un null y me devuelvo a vacío, y entonces
+- **[86:49]** acá no va a comprar mis, porque no devuelve nada, hay les espero pues están copiando, ya
+- **[87:23]** dicen si estamos ya, para poderaban, ahora nos regresamos a pruebas paye, punto
+- **[90:00]** tetez, nosotros aquí estamos haciendo el guardar preferen, leer preferen, pero la síamos con
+- **[90:09]** una sola, ¿no? y por eso importábamos aquí directamente, preferen, entonces ahora vamos a utilizar
+- **[90:16]** el almacen que creamos ahorita, entonces vamos a importar el almacen service, voy a injectar
+- **[90:26]** public, almacen, es menos por las public almacen, los puntos de almacen service, y ahora voy a generarme
+- **[90:41]** todos para gestionar el almacen, no nos acabo dejo, y voy a empezar, a sync guardad, almacen
+- **[90:58]** ponamos, guardad almacen, a quiet, 10 puntos almacen, punto guardad, y ahí me va a pedir que
+- **[91:15]** envía la clave, y el valor va a poner el prueba, voy a enviar el valor de, hola, la misma
+- **[91:26]** opción va a poner, prueba iba, punto como, igual manera le voy a decir que me saquen
+- **[91:35]** a consola para saber si es que esta guardad, consola, punto log, guardad, voy a hacer el
+- **[91:52]** almacen, es el almacen, voy a pintar quiet, tienes punto almacen, punto, leer, y me digo
+- **[92:27]** que le da lo que está guardado, voy a ir, voy a arreglar el almacen, le dica, le dica, le dico,
+- **[92:50]** le dico, también, y voy a generar el Pracink, voy a cerborrar al almacen, porra al almacen,
+- **[93:10]** tienes que volver a almacen, igual a quiet, del 10 puntos almacen, punto, limpiar, anabos
+- **[93:22]** dades, el almacen, punto, borrar, y le dico que borre prueba, un solo, punto log, borrar, ya es el
+- **[93:49]** almacen, punto log, no voy a agregar, y otros botones, vamos a probar el chitemene, voy a
+- **[94:03]** copiar esto, prepele al almacen, y voy a guardar al almacen, voy a guardar al almacen y borrar al
+- **[94:38]** prueba al almacen, borrar al almacen, la la vemos, es que funciona el almacen y anexerf,
+- **[95:06]** si necesitan que me pome en una página específico para que ustedes pueden copiar, si es que se
+- **[95:10]** trazaron en algo por favor, si me falta de borrar al almacen y unio, ya, solo vemos bien
+- **[95:20]** esta parte, sí, ya, solo vamos a guardar, y me debería salir aquí guardada, vamos a leer, leído, vamos
+- **[95:33]** a verificar si es que es verdad, me voy a almacenamiento, lo calo, ya que tengo prueba, y tengo prueba,
+- **[95:42]** porque no son de ya me pruebas, no, entonces está funcionando en las masen, se pongo borrar, se me
+- **[95:51]** borren un prueba, y si pongo borrar, ya no me borranas, porque este prueba vuelta es del de acá, no, ya,
+- **[95:58]** trobe está funcionando desde el almacen, que es lo que yo debería hacer desde el almacen,
+- **[96:06]** mandar con datos dinámicos, sí, porque aquí en el almacen, yo puedo crear las que yo necesito,
+- **[96:14]** a ver cuál me decía es Anthony, él es de borrar al almacen, él es de espera, al inicio usted le
+- **[97:37]** puso algo, no, no, no lo gré ver, al inicio justo de esta pantalla, ahí importa el almacen,
+- **[97:45]** es el almacen ser, si es uno, y más abajo cuál le puso, ingenuose cuál es, este, generé
+- **[97:53]** los geto a través de al almacen ser, ahí ya, gracias dije que se me faltaba, ya, camada está
+- **[98:39]** ahí, voy a hacer que se haga dinámicamente guardado de la información, de aquí en el almacen
+- **[99:28]** y yo podría poner un input, y yo en input, no cierto, ahí está ahí, y yo necesitaría
+- **[99:51]** darle un nombre, no cierto, ni un input, en el mismo demo, pongamos la abre, pero voy a poner
+- **[100:18]** un item, sí, no lo hace más el listo de la montadrilla, un item, poner un item, un variable,
+- **[100:42]** y digo, código, y aquí se ve la, el variable input, y lo mismo, un otro para meter la
+- **[100:57]** abre, y es código, código clave, la más type, el item que está en ese nombre, ya, entonces
+- **[101:55]** en el pruebaspej.tl, voy a declarar, código, y voy a declarar clave, con eso ya se debería
+- **[102:08]** ver y ver el error de cam, debería ver si de los errors de cam, claro, creo que escribimos
+- **[102:16]** en clave, si escribimos en clave, entonces, cada moría, en vez de mandar aquí directamente
+- **[102:28]** prueba, y hola, aquí mandaria del listo.tl, y aquí mandaria del listo.tl, y veamos que
+- **[102:43]** sucedió, ahí, me va a cacó, digo, pongo uno de los tres, valor, hola, por dar, como
+- **[102:54]** otro código, 4, 5, 6, ponga el valor, chado, poco verde, y en almacenamiento, ese
+- **[103:09]** me guardó, no me fijé, guardado el uno de los tres, portado, 4, 5, 6, aquí a no me
+- **[103:46]** quiere guardar, el almacenamiento local es, pues sí, es también, se aquí se crea de
+- **[104:01]** uno de los tres, aquí está creado el 4, 5, 6, entonces sí me está generando, no, si genera
+- **[104:05]** otro, pongamos uno que diga, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, y la clave, se me crea, la clave
+- **[104:20]** 5, 5, 5, 5, 5, 5, 5, en el cual está guardado el sío, entonces esa sería realmente la
+- **[104:25]** función y vida del almacen, que yo podéis guardando varias, varias, varias, varias, claves,
+- **[104:30]** valores, en el almacen, a través del preflex, no sé si me entendieron la idea, diga que sí,
+- **[104:46]** o diga que no, manito arriba, manito abajo, pero alguien convido, y a me abandonaron,
+- **[105:09]** es lo que estoy copiendo el código ingenio, aquí estamos y ver, me avisan, si en esta que les
+- **[105:29]** ponga alguno específico, en las pruebas de sí, justamente por favor, ah, y está, si no estoy
+- **[105:45]** chicando los espacios para acceder a todas las mas, va a ser la tremina, ah, y está absolutamente
+- **[106:01]** toda, el hachete me ele, enjepor, claro que sí, ahí estamos, ya estamos hasta híxicos,
+- **[111:44]** ingenio, perfect, entonces hasta bien, tenemos el almacen que permito gestionar ya varias,
+- **[112:07]** valores que van a ser permanentes a través del prefens, no, y si hemos un estado, primero
+- **[112:15]** que almacen nada, vamos a través de un servicio que como podemos ver si recargamos la página,
+- **[112:22]** los valores se pierden, después hicimos unas pruebas, un servicio, no, está en estado
+- **[112:41]** hicimos a través del, del preferens para ir guardando los diferentes valores y en pruebas
+- **[112:49]** y vamos generando un solo clave valor, y posteriormente hicimos a través del html,
+- **[112:58]** que en usuario en un ingreso en la clave y el valor que quiere generar, y de esta forma
+- **[113:03]** y vamos generando dinámicamente varios claves, valores según las necesidades que tengamos,
+- **[113:10]** igual pudimos verificar que en el, en el, en el almacenamiento local, si va generando los elementos,
+- **[113:21]** y si es que yo quería borrar, sí, va borrando el que yo iba identificando, no, en este caso
+- **[113:28]** el borrar, almacen prueba, este sí lo tenemos puesto únicamente con, pijo, no, no, no está
+- **[113:36]** recordar lo más en el que es de prueba, entonces igual manera de ver, yo generar una cajeta
+- **[113:40]** esto para poder ahí el código y en base ese código vamos a redstar, ahorita no se borra ninguno
+- **[113:46]** porque ninguno está generado como el más en listo, entonces vamos finalizando la clase del día
+- **[114:05]** de hoy, en resumen, hemos generado nosotros un servicio que guarda datos de memoria y que
+- **[114:48]** como dije eso se va a niñer volando, son volátiles a medida que se vaya actualizando
+- **[114:53]** el explorador, también hicimos con preferes, que se puede construir los conserven en dispositivos,
+- **[114:59]** vimos que preferes usar el CD del guerra en Mobile Clear para crear un clave valor para obtener
+- **[115:10]** el valor para eliminar el valor específico o para limpiar todas las claves y valores que
+- **[115:16]** se ha generado, ya me pese que está la paga del micrófense, perdón, y esto siempre van a
+- **[115:28]** trabajar con una esperanza, con a White, pero también vimos que esto guarda solo en formato
+- **[115:33]** de texto, después hicimos un servicio que le llamamos almacen donde se centralizamos todo el
+- **[115:38]** acceso y al través del más tempo, debemos generando diferentes acciones, valores dentro de
+- **[115:46]** este el más tempo, y a través de ese podemos decirlo en la sesión eliminando las variables y limpiando
+- **[115:51]** el historia a la otra vez del clave, para que no se quede en memoria como tal, vamos finalizando
+- **[115:59]** también después de resumen, vamos a hacer la evaluación formativa, pero esto es igual
+- **[116:04]** formal, les voy a pedir a ver si es que me pueden ayudar, ya sea de ferna oral o de forma
+- **[116:10]** escrita, qué diferencias, el te voy a no guardar en un servicio y un preferencia,
+- **[116:29]** en el servicio guarda temporalmente y en preferencia guarda de tus reforma, ya en el dispositivo,
+- **[116:37]** o rector, muchas gracias, Juan Pablo, el servicio guarda de memoria y se pierda el será la aplicación
+- **[116:45]** y el preferencia guarda en el dispositivo y es persistente, qué tipo de valor de valor guarda
+- **[116:56]** preferencia, puede guardar cualquier tipo de valor o qué tipo de valor es específico guarda, creo que
+- **[117:05]** sería un texto se stream, solo texto, los objetos se convierten en Jason con mi stream
+- **[117:17]** para guardar las informato de texto, pero solo guarda texto, no puedo guardar objeto como tal,
+- **[117:23]** puedo convertir el objeto a texto sí y lo guarda, qué devuelve que es si la clave no existe,
+- **[117:34]** se acuerdan cuando hice el promis, que devuelve el geto, si la clave que está buscando
+- **[117:43]** correcto a mi estimado, Juan Pablo gracias, devuelve un valor nulo, que me todo borra una variable
+- **[117:55]** específico y que me todo borra todas las variables en especifico, en un preferencia, en el
+- **[118:03]** remove y el clave sería para todo secrir, correcto a un toni perfecto muy amable, precisa la
+- **[118:12]** respuesta, el remove rauna y el clave orra todas, absolutamente todas, porque no sería recomendable
+- **[118:27]** guardar clave señal preferencia, contra señas por ejemplo, si por qué no sería recomendable guardar clave
+- **[118:40]** o contra señas, porque una contas señal puede ser en el domingo número de signos especiales,
+- **[118:48]** y a pero eso sí lo podría guardar en el preferencia, transformándoles stream, o sea, por qué
+- **[118:53]** hacerlo no sería guardar clave, porque no están cifrados y podrían ser exportados,
+- **[118:58]** o correcto, no muy bien, acá estaba la respuesta en la parte de arriba, dijimos nosotros que
+- **[119:07]** solo guarden texto, entonces el preferencia es no cifra, entonces si alguien tiene acceso a eso ya
+- **[119:13]** tranquilamente de la clave y nos va a la información, porque no está cifrada, los datos son sensibles en este
+- **[119:20]** sentido, listo, lo de eso hemos terminado el día de hoy, yo sé que es viernes y el cuerpo lo sabe,
+- **[119:33]** les agradezco por su presencia, y Dios mediante nos estaremos viendo la próxima clase,
+- **[119:41]** y engan todos los runa muy buena noche, una consulta, una no es la consulta de la clase, pero es una consulta de
+- **[119:49]** yo podré, todo un inconveniente medio complicado, la semana pasada, bueno, si quince días en realidad,
+- **[119:56]** y no puede presentar el de ver de la semana pasada, hay alguna posibilidad o que tendría que hacer para
+- **[120:01]** yo poder presentar ese de venir por favor, despesito, me contactas ya, narita solo de la clase,
+- **[120:07]** ya saben de ver las normas dentro de la gracia,
+- **[120:10]** ok, ok, y ahí, bueno, esto es la exigenio,
+- **[120:19]** bueno, noche es cuidez en porte, se en bien, nos estamos viendo la próxima clase,
+- **[120:24]** no se olviden a hacer el de ver, por favor,

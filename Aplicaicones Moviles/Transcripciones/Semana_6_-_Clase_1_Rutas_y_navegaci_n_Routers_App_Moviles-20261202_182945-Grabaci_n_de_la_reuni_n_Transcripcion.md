@@ -1,0 +1,585 @@
+# Transcripción: Semana_6_-_Clase_1_Rutas_y_navegaci_n_Routers_App_Moviles-20261202_182945-Grabaci_n_de_la_reuni_n
+
+- **Duración:** 120.8 min
+
+---
+
+- **[00:44]** Buenas noches, buenas noches, buenas noches, me confirma si me escucha un por favor, y buenas noches.
+- **[00:58]** Gracias, buenas noches, tenemos unos minutitos a ver si se conecta ni mal, si no bien pesados.
+- **[04:44]** Visto, buenas noches, vamos a empezar.
+- **[04:47]** Uno bienvenidos a la clase correspondiente de la semana, número 6.
+- **[04:53]** Para la cual, voy a permitirme compartir la pantajita para mostrar.
+- **[05:14]** Perdón, entonces, estamos en la parte de rutas y navegación.
+- **[05:22]** La clase anterior estábamos desarrollando, vimos como en la parte de los estructuras
+- **[05:26]** los proyectos, como crean proyectos y un ejemplo sencillo utilizando algunos elementos,
+- **[05:32]** como botones, cajes de texto para hacer operaciones básicas.
+- **[05:37]** Dentro de lo que es el ioni de framework, hoy día vamos a ir sobre la temática de rutas y navegación.
+- **[05:45]** ¿Cuál va a ser el objetivo de esta clase va a ser el implementar la negación entre páginas,
+- **[05:49]** de una aplicación ioni con angular mediante, que el sistema de rutas enviando y recibiendo para
+- **[05:57]** metrules o datos entre pantallas y protegiendo el acceso a las páginas, como tal?
+- **[06:04]** Dejo para iniciar, vamos a empezar con una pizarrita colaborativa, no lo les voy a pedir
+- **[06:10]** que pongan sus aportes sobre, si ustedes entienden a conocen sobre que es una ruta en una aplicación
+- **[06:20]** obil o en una aplicación web que también se la utiliza, les acabo de pasar por el chat en la video
+- **[06:27]** llamada y el enlace para que me ayuden ustedes colocando sus aportes. Sí, por favor, entonces
+- **[06:44]** después se le enlace, ahora que por favor me ayuden colocando sus aportes, listo perfecto. Entonces
+- **[14:14]** vemos que las rutas son direcciones que permiten navegar en muchas las diferentes pantallas,
+- **[14:19]** todas acciones y una aplicación, las mencionas por acá, la dirección que dice la pepe que pantalla
+- **[14:24]** mostrar es la forma en que se conecta, una dirección y se agorele a una vista, pantalla o acción
+- **[14:32]** en ese maté o enlace para ver el modo de la aplicación. Sí, bueno, estamos bien cerca de lo que es,
+- **[14:38]** o bien preciso, mejor dicho, digamos, de lo que es el las rutas como tal. Entonces voy a proyectar,
+- **[14:48]** es por favor la presentación. Vamos a ver la parte de rutas y navegación. Ahí estamos.
+- **[15:02]** Entonces, que vamos a ver hoy en el rudo y rutas básicas para meto de rutas, navegación, programática,
+- **[15:09]** cómo pasar datos entre páginas en la isilodding, los guar y rutas de nidades,
+- **[15:16]** vamos a hacer una práctica de guiada a paso y en resumen en la población normativa y la parte de la
+- **[15:22]** dirección, como parte de la presentación. El objetivo y ya lo habíamos dicho anteriormente,
+- **[15:27]** es fundamentos y rutas básicas. En angular, nosotros tenemos un elemento que es el angular router,
+- **[15:36]** sí, esa angular router es algo que viene o que usan, mejor dicho, y yónic para poder gestionar
+- **[15:47]** la pila de páginas que tiene una aplicación, tenemos diferentes elementos, el rut,
+- **[15:59]** también puntero, el rut que viene a ser un arreglo donde va a estar el mapa de rutas y dentro de
+- **[16:08]** ese mapa de rutas, vamos a tener diferentes pates que apuntan a una página o a otra.
+- **[16:16]** Y bueno, en la verdad, tenemos el ión router, aulet, que es un etiqueta que sirve para indicar el lugar donde
+- **[16:24]** se va a dibujar la página de la ruta activa y vamos a veres. También tenemos el router link,
+- **[16:32]** que este es un tipo directiva que me va a permitir una begar desde el HTML directamente.
+- **[16:38]** Y tenemos el router que va a estar una como un servicio, en el cual navega desde el time screen.
+- **[16:46]** Se yo lo programo desde el time screen, el router link lo programo desde el HTML.
+- **[16:52]** Tenemos el Activate Rout, que igual es un servicio que lee los parámetros de la ruta activa,
+- **[16:59]** y el not controller que es bastante utilizado para navegar con animaciones nativas dentro de lo que
+- **[17:07]** es ión, para entrar la darme de una página otra dentro de lo que es la estructura de ión y
+- **[17:15]** como tal. Entonces, ¿cómo se define las rutas? La ruta se define en el archivo app.rout.tc.
+- **[17:36]** Tentre de ese, nosotros vamos a tener la reglo Rout, que habíamos mencionado aquí tengo Routs
+- **[17:44]** y abro, corchete a casi lo corchete. Dentro de estos corchetes tengo diferentes pat.
+- **[17:51]** Aquí tengo un pat, donde voy a decir yo, hacia donde va a ir, la buena elecomo tal.
+- **[18:01]** Por eso ya que aquí tengo un pat vacío, que me dice que redirexione al home,
+- **[18:07]** tengo un pat home, que dice que cariere el componente el home page, y tengo un pat que dice
+- **[18:15]** detalle es las dos puntos y de, que dice que me redirexione al detalle page.
+- **[18:22]** ¿A qué cada uno tiene algunas diferencias? Primero, bueno, primero las, en lo que concuerdan
+- **[18:30]** las coincidencias dentro de los tres es que todos tienen el pat, ¿no? El pat le va a decir
+- **[18:34]** hacia donde deber. Luego tenemos el oponente, en el cual carga la página solo cuando se visita,
+- **[18:47]** solo cuando yo lo activo. Tengo un elemento en la en el primero pat con esta vacío que es el
+- **[18:55]** redirecto, este funciona únicamente cuando el pat está vacío, o cuando tiene
+- **[19:04]** con. Y acá abajo tenemos otro pat, otra dirección, pero aquí tenemos como un cambio.
+- **[19:12]** Tengo que cuando ya me ha detalle, vayan a detalle page, pero aquí tengo mis las dos puntos y de,
+- **[19:19]** ¿qué haces las dos puntos y de? Este es el dash, me va a decir que ese y de es una variable
+- **[19:30]** que va a pasar como parámetro de la url, entonces nosotros cuando veamos vamos a ver así,
+- **[19:37]** las detalles las 42, digamos que en el y de, le pasó el valor de 42, y ahora hay que remontar algo,
+- **[19:49]** esto está enfocado a un proyecto hecho con el gimodos. Si nosotros no hacemos un proyecto en
+- **[19:58]** standalone, no vamos a tener algo parecido a esto y ya lo vamos a ver más adelante. Ahora nosotros
+- **[20:06]** tenemos algunas propiedades que se utilizan dentro de las rutas. El pat, como ya habíamos dicho,
+- **[20:13]** que es la horele donde va a ir la página cuando se lo llame, el redirecto que lleva automáticamente
+- **[20:20]** otra ruta cuando esté vacío, cuando tenga el valor de home, y tenemos otro que no estaba puesto en
+- **[20:26]** nadie, pues si tío anterior que es el pat asterisco asterisco. Este hace un redirecto, pero a una
+- **[20:35]** pacuando busca o llama el pat a una página que no encuentro, que no existe. Entonces este pat,
+- **[20:47]** este cómodín, como se lo conoce, siempre va a ser el último que va a estar dentro de la estructura de
+- **[20:53]** las rutas. También tengo el router dirección, que en este puedo utilizar el fogo, el banking route,
+- **[21:02]** para poder dar la dirección de la animación que yo quiero dar cuando estoy navegando,
+- **[21:07]** y cuando puso el botón atrás del teléfono hacia donde quiero que vayos y mando para elante,
+- **[21:13]** de esa donde quiero que vayos. A lo que denotarlo a lo que recalcar aquí es que el cómodín,
+- **[21:18]** siempre el pat del cómodín es del último de la lista o del arreglo del route.
+- **[21:29]** Aquí tenemos como navegar desde html utilizando el router link, en la depositiva anterior,
+- **[21:37]** estaba indicado que router link se puede utilizar para navegar y llamar una página directamente desde
+- **[21:43]** la html. Por ejemplo, aquí tenemos un botón y pongo router link y pongo es las contactes,
+- **[21:53]** este me va a buscar una página en donde encuentre contactos y me va a dirección directamente ya.
+- **[22:03]** Tengo acá, por ejemplo, también otra, donde tengo un item, esta venría ser una lista que se va generando,
+- **[22:14]** tengo el router link, perfil y me va a ir a recargar el perfil como tal. Ahora, acá abajo tengo
+- **[22:28]** otro donde me va a volver a la reicing historia y debuto router link login y acá tengo un parámetro
+- **[22:39]** que se llama router dirección route. Esto quiere decir que cuando due a atrás después de visitar el login
+- **[22:48]** no va a ver un back, un historial como tal, sino que directamente me va a mandar el route,
+- **[22:57]** en este caso sería el home. En la página donde yo vaya a colocar cualquiera de estos botones en
+- **[23:06]** las que estoy utilizando router link en el type script, en el punto de ese yo de lo importar router link
+- **[23:16]** para que se puede utilizar y que no me de error conta. Ahora, dentro de los parámetros y la navegación
+- **[23:25]** tenemos algunos otros que se llama navegación programática. Primero, los parámetros de la ruta,
+- **[23:33]** yo puedo utilizar el parámetro a través de este ejemplo,
+- **[23:39]** como parámetro en la horele,
+- **[23:41]** puede utilizar también query paráms para enviar esa información,
+- **[23:52]** puede enviar desde html, o mi router link es la es detalle y se puntide considerando que se es un
+- **[24:01]** arreglo y que y de es una propiedad de cR. O puedo hacerlo también desde html perdón con query paráms
+- **[24:10]** y enviando laboriable con tal, entonces puedo hacerlo con parámetro con muy den,
+- **[24:17]** como parámetro perdón o puedo suele como query paráms. Cuando yo envió o recibo un parámetro,
+- **[24:35]** ejemplo, aquí tengo un for que me está creando una lista con varios items y cada
+- **[24:43]** items de ese digo que voy a hacer un router link, o sea, voy a direccionar desde html,
+- **[24:49]** a la página detalle, pero voy a pasar un parámetro que va a ser el idea.
+- **[24:57]** En cada item, en cada fila que yo generé de esa lista, voy a poder hacer click y que me va a ir a detalle
+- **[25:05]** y va a pasar directamente el idea del item y el value click, ahora como recibo esto,
+- **[25:14]** sí, yo estoy enviando a detalle, en la página detalle yo y en el detalle.tml,
+- **[25:21]** yo debo recibir este parámetro que me mando el item, en entonces, aquí
+- **[25:29]** yo a través del privé route, algo un inject,
+- **[25:36]** un injecto, el active route y en el on init, que era un parámetro que se ejecuta cuando
+- **[25:46]** se inicia la aplicación, un método perdón, un parámetro. Yo pongo, dice de,
+- **[25:52]** este idea es una variable de este contexto, ¿no? Lo es de este idea de acá,
+- **[25:58]** esto es en una página y esto es en otro página, esto es en la página que envía,
+- **[26:03]** y esto es en la página que recibe, entonces en esta idea yo digo que va a recibir
+- **[26:09]** de route.snapshot.paranmap.get
+- **[26:14]** y pongo la variable que me enviaron, sí, si aquí estaba a, a capón gua
+- **[26:21]** y esto va a ser que me va a transformar al número el parámetro que me envía y la va a
+- **[26:25]** almacenar en el id o lo general, no, por lo general, siempre mejor dicho, el route.snapshot.paran.get
+- **[26:37]** así venga un número, siempre lo recibe como texto, sí, entonces por eso que aquí
+- **[26:43]** nosotros colocamos el number para transformarlo y que se almacene como un número en el
+- **[26:50]** idea de esta página. Entonces, ya después vamos a hacer estos ejercicios, ¿no? Ahora,
+- **[26:59]** si te asoles estamos haciendo la explicación. También otro método que tengo es haciendo
+- **[27:05]** los traves de nap control. El nap control me va a dar la navegación con animaciones podríamos
+- **[27:12]** decir para poder llamar a diferentes páginas. nap control es algo propio de ioni, no como
+- **[27:24]** las rutas que son propias de angler, sí, entonces en ioni siempre va a ser preferible utilizar
+- **[27:29]** nap control, porque en cierta medida me respeta la animación que tiene la propia plataforma
+- **[27:36]** y manija la pila de páginas en base a lo que maneja el ioni como tal. Entonces, con nap control,
+- **[27:44]** yo puedo hacer navegación, por ejemplo, navegé por guard y aquí yo pongo hacia donde quiero ir.
+- **[27:54]** Entonces, es como que hace adelante, ¿no? En navegé el back, igual pongo hacia donde quiero ir y
+- **[28:02]** eso es como que navega hacia atrás? ¿Por qué es como que navega hacia adelante? Porque en el teléfono
+- **[28:08]** si yo deslizo con el mano hacia el izquierdo voy hacia adelante y si division hacia la derecha,
+- **[28:15]** voy hacia atrás, nosotros el derecho al anterior. También te pueden dar y hay ruto. Este lo que hace es
+- **[28:24]** me manda la página que yo indique en la URL, pero me limpio el historial. Entonces, ya no podría
+- **[28:30]** ser hacia atrás, ni podría ser hacia adelante, en el historial que da limpio y esa sería como
+- **[28:37]** la pantalla de inicia. Y tengo el back que lo que me hace es regresarme automáticamente a la página
+- **[28:45]** anterior. Entonces, cuando yo hago un login, si utilizaran nap controles, cuál de estos utilizaría
+- **[28:55]** ustedes para mandar y al menos? El forward, el back, el rut. ¿Cuál de estos utilizaremos
+- **[29:15]** para mandar a menú después de hacer un login? A alguien tal vez está por ahí con vida.
+- **[29:24]** Yo utilizaría una bigate rut. Por reto, gracias, Juan Pablo. Sí, no está de lo perfecto
+- **[29:33]** con Pablo. Sí, no, una bigate rut porque me limpio el historial. Como ya estoy en el menu y ha
+- **[29:37]** pasado el login, ya no necesito que hay un back que pueda hacer un back como tal. Si no,
+- **[29:43]** que el, el menu que daría como el raíz podríamos decirlo, y desde ahí podríamos dar un
+- **[29:48]** fogo a un back, pero a otras páginas completamente diferentes. Entonces, claro, voy a tener
+- **[29:56]** una control. Debebemos de hacer primero y toda la importación, ¿no? Y impor una control
+- **[30:02]** que esto es de ángulo. Y voy a generar funciones. Por ejemplo, ir a contactos. Entonces,
+- **[30:14]** a esta ir a contactos yo lo llamaría, lo debería llamar, ¿no? Con un clic en algún botó
+- **[30:19]** en HTML. Entonces, aquí con ir a contactos, pongo a un 10.0 control en la vida del forward
+- **[30:25]** es de a contactos. Y la detalle, por ejemplo, aquí recibo un ideia. Entonces, ir a control
+- **[30:34]** en el forward detalle y en view. Y de regresar, lo único que hago es una control
+- **[30:41]** de punto back, que me regresa a la página anterior. Y, por ejemplo, para hacer la
+- **[30:46]** orsacción también podríamos utilizar el navigate route en el cual me manda directamente
+- **[30:52]** a lo hoy en el limpia todo el historia. Entonces, este, el map control, es uno de los métodos
+- **[31:00]** más utilizados, podríamos decirlo dentro de Yónic como tal. Eso no quiere decir que
+- **[31:06]** no puedo utilizar los sols de ángula, no puedo hacer con cualquiera, no puedo hacer yo. Ahora,
+- **[31:19]** ¿Dóra un navigate? De igual manera me permite hacer ese tipo de nivel de navegación. Pero
+- **[31:26]** el router, como habíamos dicho, es de ángula, no es propio de Yónic, pero igual puede
+- **[31:33]** digo. Entonces, en este, yo también debo importar el router y comar un igual a una función
+- **[31:44]** que está función, igual manera debe ser llamada desde áctitemela y desde un evento.
+- **[31:50]** Un clic puede ser. Entonces, 10.Router.navgate y pongo es las contatos. Pero aquí va
+- **[31:58]** en el 3, corchets y igual. Si quiero pasar un parámetro, 10.Router.navgate, en el 3, corchets
+- **[32:07]** es la detalle con la yelide. Si yo quiero mandar a través de que hay parámos en el parámetro
+- **[32:19]** como tal con router, yo hago navgate, congo hacia donde quiero ir y mando cuyer y parámos en la
+- **[32:28]** variable que hubo el texto que yo quiero que me llama para lo clav. Y a elegir sin
+- **[32:35]** esto, y altas, no puedo hacer. Para que haga como en la vigue y route, puedo hacer el
+- **[32:41]** 10.Router, un navigate, le digo un mandelgo, pero le mando un replay sobre el que le
+- **[32:45]** pongo a router para que ya no me permita tener el historial como tal. Otra una vigueite,
+- **[32:56]** no agrega las animaciones de yónic. Sí, las animaciones básicas de yónic. Y este
+- **[33:05]** por lo general, si utiliza cuando se necesitan enviar un cuerpo de parámos, por ejemplo,
+- **[33:13]** o cuando se quieras hacer un replay suele para limpiar algo, ahí por lo general utilizo
+- **[33:18]** el router, o al quiera de los dos y yo puedo utilizar sin ningún inconveniente. Ahora, yo también
+- **[33:30]** puedo hacer un paso de un objeto completo como tal. Por ejemplo, se contacto espés.tc,
+- **[33:37]** tengo un eventon, un método que se llama verde tall, este verde tall estoy mandando un
+- **[33:45]** sen, y este sen es un contacto, considerando que contacto es un objeto como tal. Entonces,
+- **[33:54]** 10.Router controlé el punto navigate y formar detalle, yo el idea de ese objeto de ese contacto
+- **[34:02]** contacto. Y también puedo mandar a través de state, toda del ejemplo, todo el objeto completo.
+- **[34:12]** ¿Cuál es la diferencia? Que con el state no aparece el objeto en la url como lo pongo
+- **[34:23]** a cano, y en la vez el favor de tall es large más se puntide, este si va a sonar detalles
+- **[34:29]** las 40 o detalles las 50 depende del valor de líder. Sí, entonces con el state, esto no
+- **[34:35]** es una zona en aguréle, pero hay un problema que si es que bueno, más que toda constamos
+- **[34:44]** en desarrollo, que si es que yo recargo la página se puede perder los valores está en el
+- **[34:50]** state. Por eso no es tan seguro el manejo del state, pero me permite enviar información
+- **[34:59]** de manera no visible en la url y pueden viaro un objeto completo. Por eso, en este caso estoy
+- **[35:08]** enviando el idea y estoy mandando todo el objeto, porque alguien me va a decir, pero sí
+- **[35:13]** amando el objeto porque mando el idea, porque si por ahora me falla el state, y yo tengo
+- **[35:19]** el idea para poder hacer la consulta base así de no, obviamente. Entonces en el detalle,
+- **[35:27]** a donde yo estoy enviando yo creo un objeto contacto y en el constructor recibo, bueno, en
+- **[35:34]** el proyecto primero, el router y recibo ese, a través del router.getcore en navigation,
+- **[35:41]** extras, state y el nombre del objeto que se envió. Entonces, a forma yo recibo todo el
+- **[35:50]** objeto y acá, a través de contacto, ya podría ir accediendo a los diferentes atributos
+- **[35:56]** de este objeto o a los diferentes métodos de ese objeto. Siempre el state se debe leer
+- **[36:04]** en el constructor, hasta ahora no hemos hecho nada de coprogramación en el constructor,
+- **[36:09]** no podemos hecho aparte, en función es aparte, o en el enge in it. En el constructor, hasta
+- **[36:14]** momento el único que hemos hecho es importar y enyectar ahí, pero adentro del constructor
+- **[36:19]** no hemos hecho nada. En este caso, el state sí se debe leer el constructor, y como les había
+- **[36:26]** indicado, si se recarga la página, ese valor del state se puede perder. Ojo con eso.
+- **[36:35]** Vamos a leer de la iloidin del guard y de las rutas anidad. ¿Qué es el lacing liding?
+- **[36:44]** Es la carga diferida que se da entre las páginas, el lacing liding es el que permiten
+- **[36:54]** que la página se carga y solo la primera vez, alguien me tiene abierto el micrófono,
+- **[37:04]** me el por favor, le va a silenciar ya. Entonces, como les decía, no. El lacing liding lo que
+- **[37:24]** va a permitir es que me va a cargar una página, solo la primera vez que se visita,
+- **[37:37]** de esta manera la HPP, y ni se llama rápido, porque no van a cargarse todas las páginas
+- **[37:42]** de la vez. Entonces, el lacing no son otros hacemos que se carga únicamente el
+- **[37:49]** jam. Ahora, aquí tenemos una diferencia, aquí tengo un puesto con stand-alone,
+- **[37:57]** y acá puedo esto con modos, con ingenios modos. Si se vijan, no hay mario variación, lo que
+- **[38:07]** cambios que en esta zona lo trabaja con componentes, y acá obviamente como si no
+- **[38:12]** le le dice trabaja con modoles, como tal, el componente lo que carga es el jampey y el
+- **[38:20]** módulo, lo que cambra es el módulo de la página, como tal, esa básicamente vendría
+- **[38:28]** a la diferencia en esencia, porque si varió un poquito más, en el trabajo del jampey
+- **[38:35]** y el stand-alone. Ahora, ¿qué es el guard? El guard es el que le side, quien pueden
+- **[38:45]** traer a una ruta y quien no pueden traer a una ruta. Este guard se ejecuta antes de mostrar la
+- **[38:54]** página, y me va a devrever un tru para mi tío, o un o un urele, o una, a hacer fue el nombre,
+- **[39:05]** porque esto es una variable urele tree, urele tree, es el que me va a dirigir a otra
+- **[39:18]** página, si es que no le del paso, es como un guardián, guarda, mismo, su nombre. Entonces,
+- **[39:25]** aquí tengo un page que se llama session guard, entonces, entonces, esa session guard lo que
+- **[39:36]** me va a hacer es cómo hacer unas variables, es decir, aunque se hace muy común en las
+- **[39:41]** páginas web, que dependía de la variable de sesión, si es que está llena, la variable, me
+- **[39:45]** permite ingresar, y si no, me expliqueciona, o me vota a los. Entonces, este guarda
+- **[39:49]** mi me va a ser exactamente algo parecido, en el cual me va a preguntar si es que la sesión
+- **[39:55]** está activa, me va a permitir entrar, y si es que no me va a mandar directamente al
+- **[40:00]** a los, ¿sí? Este va a ser un archivo solito, como pueden ver aquí, en este caso, se llama
+- **[40:10]** session.guar.ts, en el cual sólo va a ser esa función, entonces, voy a tener que
+- **[40:16]** llamar este archivo, en las páginas para poder validar el ingreso dentro de ellas. Ahora,
+- **[40:29]** ¿Qué tan en, en, factible o viable, se podría decir dentro de una aplicación cuando
+- **[40:35]** y este hecho en la peca, les preguntó usted, hay forma de que en una peca ya generada y que se
+- **[40:48]** descarga a través de la play store y que el instale en mi teléfono se pueda saltar un, el
+- **[40:54]** oye, por ejemplo, no debería. No, no, si esto, como está en paquetado y está creado en la
+- **[41:05]** peca, no debería saltar el oye, pero siempre no está además en una seguridad extra, ¿no? Entonces,
+- **[41:15]** como aplico el guarda y las votas, como les dije, esto es un archivo aparte que se genera y
+- **[41:21]** va a aplicar. En las rutas, yo voy a decir aquí, canactivate, canactivate, el oye no tengo, no tengo
+- **[41:35]** normalita la ruta, el pad vacío también tengo normalita la ruta, pero en el hon que sería y
+- **[41:40]** al menú, podríamos decirlo, yo le activo el session guard, el session guard. Entonces, con eso le digo
+- **[41:55]** que para entrar al hon debe ser valida. Entonces, cada activate, session guard, vale el session guard
+- **[42:06]** el de acá. Ya, con eso me va a validar, si es que puede o no pueden entrar a hon, si es que
+- **[42:16]** no pueden entrar a hon, me de dirección hará a la aloye instala. Entonces, de esta forma,
+- **[42:22]** yo puedo hacer esa valida, si oye, con el guard, para que me delimite quién puede y quién
+- **[42:28]** no puede entrar a las diferentes rutas. Ahora, yo puedo generar rutas, anidades, con
+- **[42:36]** ni un taps, con los taps. En los taps, yo puedo generar diferentes tipos de rutas, anidades
+- **[42:47]** y cada pestaña es una hija, o es una ruta hija mejor dicho, tanto de hon o de contactos dependiendo
+- **[42:57]** de donde yo listo llaman. Por ejemplo, vamos, aquí tengo, tengo un viento con varias
+- **[43:07]** acciones, y ni es si yo me llamo al hon, si contactos me llama a taps, contactos y dependiendo
+- **[43:18]** de esto, eso se me va a cargar dentro del taps, del componente, del taps, pero en un
+- **[43:24]** ratito. Entonces, estábamos en que aquí yo tengo el taps, ¿no? Un tabulador, yo
+- **[43:56]** ustedes saben que el tabulador son las pestañas de arriba, que yo eclía, y en
+- **[44:00]** contenedor del taps se me va cargar en la información. Entonces, en el rout, en la peperruz,
+- **[44:06]** punto TSA, la ruta va a cambiar un poquito, aquí tengo una ruta azanida, si se fija aquí
+- **[44:14]** tengo un pat, que es taps, pero aquí en el componente me poni un taps, peixe y me genera
+- **[44:20]** hijos. Estos hijos van a hacer estos de acá, el hon y el contacto. Porque este hon y contacto
+- **[44:29]** se debe cargar dentro de la página taps en la parte cita específica, que es, del contenedor
+- **[44:37]** del taps. Entonces, los hijos va a hacer, que cuando planejón me llame el componente
+- **[44:42]** con peixe, cuando planejón me contacto, me llame el componente contacto, peixe. Y
+- **[44:48]** si es que viene un vacío, me es redireccione al hon, como tal? Aquí estoy haciendo las
+- **[44:55]** rutas anidadas. La ruta principal viene a ser taps y dentro de taps estoy generando hijos para
+- **[45:04]** hon, para contactos y para vacío. Y estos únicamente funcionarían cuando entré o este dentro
+- **[45:11]** de la ruta de taps. Entonces, vamos a hacer un, un flujo completo de navegación. Vamos a
+- **[45:23]** hacer un login, el login va a tener un jom, el jom va a tener taps y va a tener taps para
+- **[45:34]** a jom y taps para contactos. Vamos a tener un detalle y vamos a tener un regresa.
+- **[45:41]** Al login, vamos a utilizar el navegé y ruta que me va a limpiar el listo de ar. Al jom y
+- **[45:50]** contactos, vamos a protegerlas con el guard y a contactos, vamos a enviar a detalle con
+- **[46:00]** navegé y for guard con unide y también mandaremos el state. Y dentro de detalle,
+- **[46:07]** íremos también a contactos con un backbuton y una controller back. Para hacer un retroceso
+- **[46:15]** o más y atrás. Entonces, vamos a ir, vamos a hacer. Vamos a crear el jom, vamos a crear contactos,
+- **[46:24]** detalle y volver. Vamos a crear las páginas, vamos a ajustar las rutas, vamos a crear el servicio
+- **[46:30]** para los datos. Vamos a bajar la página del detalle con los parámetros y el botón
+- **[46:36]** de trados y la navegación. Entonces, en una idea positiva está igual manera, paso a paso,
+- **[46:41]** con todo lo que vamos y recién para que ustedes lo tengan también de respaldo. Ya,
+- **[46:46]** la ahorita ya me voy a hacer la parte práctica, como tal. Entonces, voy a abrir la visión
+- **[47:04]** de esto de copo, aquí estamos a perderme bien eso, a peon folder y nosotros teníamos,
+- **[47:32]** yo creo, una página, una página, un archivo que se llamaba proyectos de jomic. Entonces,
+- **[47:53]** aquí en proyectos, jomic voy a generar un nuevo proyecto, jomic, esta art, vamos a ponerle
+- **[48:04]** la navegación. Si yo ni que estar en navegación, y con eso voy a generar el proyecto.
+- **[48:11]** A veces, con un poco el trabajar, angular, red o boom, no me despertar con angular, me dice,
+- **[48:23]** si quiere un blanco voy a generar el blanco y me dice, si quieres estar en la lón o en gimodes.
+- **[48:29]** Ahora, todo va a ser la en gimodes. Entonces, me va a generar el, el como es el proyecto,
+- **[48:40]** me dedanos un ratito. Injuno consulta, me da una opción más que me dice en sí menos potabes.
+- **[48:55]** Y en blanco, allá, ok, no te esperamos un ratito por favor hasta que se genera el proyecto,
+- **[49:22]** nada más, ni entonces, me genero el proyecto, nos vamos a navegación, ese de sem a pepe, y vamos
+- **[50:52]** a los definiendo. Aquí tengo el app perroter, no, como ya habíamos dicho, tenemos únicamente
+- **[50:58]** dos rutas, la del jom, y la que cuando estaba así, ahorita voy a ingresar el proyecto,
+- **[51:06]** pero estoy en la en la carpeta de proyectos, jomic. Entonces, aquí va a poner el CD y se llama
+- **[51:11]** una regasión. Bien, simplemente estoy entrando el directorio del proyecto, ya, en el directorio
+- **[51:18]** del proyecto, voy a mandar un ionic ser para ver que se esté ejecutando normalmente y que
+- **[51:26]** no tengan ningún inconveniente antes de empezar. Y entonces, el proyecto está generando normalmente,
+- **[52:01]** entonces ahora sí, continuo. ¿Qué voy a hacer? Voy a generar, voy a tener la ejecución
+- **[52:07]** primeramente, controlse para ejecución, y voy a generar las páginas que vamos a ir a dormir,
+- **[52:15]** el pepe, sí, contactos, las que dijimos que vamos a salir, yo ni jepe es contactos, voy a
+- **[52:27]** generar otra, no no quiero nada de eso, y yo ni jepe es detalle, era la otra página, y
+- **[52:43]** una jepe lo jim, y yo ni jepe es no encontrada. Entonces, acabo de generar algunas páginas,
+- **[53:03]** contactos, detalle, lo jim, y no encontrada. Entonces, la hora, fíjese en que mi rots, mi ruta, y a cambio,
+- **[53:13]** ya tengo algunas rutas más. En base a lo que fui generando, voy a mandar un ionic ser para
+- **[53:25]** ser generando nuevamente de que no tengan ningún inconveniente al momento de ejecutar la aplicación.
+- **[53:34]** ¿Esta oca? Listo, hemos generado todas las páginas para el ejemplo que vamos a hacer,
+- **[53:50]** ya acabamos de revisar las rutas, se generaron las rutas completamente, ahora vamos a hacer,
+- **[53:56]** vamos a cambiar mejor dicho, la ruta de detalle, por ya cuáles en que esta ruta dijimos que
+- **[54:03]** vamos a pasar un parán, todos aquí en detalle en el pat, en detalle, le voy a poner es dash
+- **[54:10]** 2 puntos y de, con eso, en la estoy diciendo que voy a ponder una hora, después, voy a generar
+- **[54:30]** aquí el cómodín, se puede ver que hablamos del cómodín, y ese no se me generaron normalmente,
+- **[54:38]** los puntos entre comillas, siempre, hasta el disco hasta el disco, coma, redirecto, y le digo que me
+- **[54:51]** predilecione a no, no, en contra de la, si no, en pombrada, ya, el sistema alguien pone en la ruta,
+- **[55:06]** ahorita que vamos a probar en navegador más que todo, y una página que no existe,
+- **[55:10]** es que el peque le corto, que pagina, es no más de la que generó, aquí la tengo mi estimado
+- **[55:17]** Diego, contactos, detalle, no llen y no, en contra. Muchas gracias.
+- **[55:30]** Ok, vamos a, en este es que te esperen, Diego, si es que es posible, para generar las páginas que se
+- **[55:50]** me demoró un poquito en crear el mal proyecto. Ya, espero, espero. Ya, ahorita, ahorita le hago, ya
+- **[57:46]** y después de seguir nomás. Ya, entonces, ya generamos el, el cómodín al final de las rutas,
+- **[57:54]** como les había indicado, y ahora vamos a primerito a la página no he encontrado, en la página
+- **[58:00]** no he encontrado, vamos a, pés, a HTML para poner un mensaje, no, primerito que salga
+- **[58:09]** en el, en el título página, no he encontrado, ya cañé el contento único que voy
+- **[58:18]** hacer es por ahora esto y le vamos a colocar... a alguien es que le interna
+- **[58:30]** bien listo, le vamos a colocar, perdón, un mensajito, ha hecho dos, ponemos
+- **[58:44]** aquí en los 4x4, para decir que estamos haciendo algo ahí por ahí,
+- **[58:51]** vamos a poder un paraglop y vamos a poner aquí la dirección,
+- **[59:00]** hay que exister, vamos, si la dirección no existe, simplemente para que asomes,
+- **[59:16]** entonces cuando alguien ponga una página que no encuentra el cómodín, le va a abrir
+- **[59:19]** dirección, mira acá, y acaba a mostrar esto, vamos a ver si es que funcione,
+- **[59:30]** unixerve y tenemos contactos de esta hpx2, todas esas tenéis, perdón,
+- **[59:44]** hacer a los que ya no utilizamos, no utilizamos, no utilizamos, y es el ultimo,
+- **[59:48]** entonces aquí John está bien, cierto, tenemos contactos en la exacta contactos,
+- **[59:58]** pero pongamos, digamos, es que quiero irme a una que no exista, a veces, entonces
+- **[60:08]** ya me manda a página no encontrar, entonces como podemos ver, es que toman
+- **[60:12]** dirección la dirección esta, como podemos ver, me está funcionando, el cómodín,
+- **[60:19]** entonces cómodín yo podía mandarlo, a la que yo necesite, ya,
+- **[60:27]** entonces hasta ahí, estamos ok, con el cómodín, ahora vamos a hacer la navegación,
+- **[60:34]** vamos a hacer con router la primera vez, para poder hacerlo directamente desde html,
+- **[60:46]** vamos a crear un servicio para eso, este servicio también lo vamos a crear nosotros
+- **[60:52]** ya cuando entremos a gestionar en la base, entonces vamos a crear un archivo que se va a
+- **[60:59]** llamar un service, un servicio, ya, de ogni je, service, este servicio no le voy a poner al
+- **[61:08]** mismo nivel de las páginas, y lo voy a que me voy a generar un subdirectorio que se
+- **[61:12]** va a llamar, servicios es las tats, no estoy diciendo que me genera un servicio, pero
+- **[61:23]** que me genera un directorio de servicios y dentro de ese directorio de servicio me
+- **[61:27]** crea el servicio dats, me voy a entrar, ya, entonces aquí tengo un directorio de servicios
+- **[61:39]** y aquí adentro tengo dats, sí, en dats, vamos a generar, ando me voy a ver y puedo perdonar,
+- **[62:16]** vamos a generar un cobez, un objeto donde vamos nosotros vamos a colocar los dats,
+- **[62:27]** ya, entonces que vamos a hacer, en este je, datos.tc que acabamos de generar, vamos a nosotros
+- **[62:38]** a primerito importar, en este importar el intectable, y octable vamos a generar, pero
+- **[62:53]** vamos a quitar este export, listo, ahora sí, aquí me voy a poner un export, pero
+- **[63:02]** hoy voy a hacer un interface, es que va a llevar contact, se acuerdan que era un interface
+- **[63:09]** de una programación de internet o que dos, a bien, no me vamos a hacer el stream y va a
+- **[63:24]** ponerle el terreno, es que os voy a ponerle streaming, los estoy creando un interface que
+- **[63:36]** os llame contactos, es interface como un contrato, no, que cuando yo utilice este y
+- **[63:42]** contrato contactos, sí, yo sí, debo cumplir con estos barámetros que está aquí, bueno, ando
+- **[63:48]** me he llegado y escuelparan, voy a hacer un inyectable, a roba enjectable, y aquí va a generar
+- **[64:01]** un beat in, a las voy a separando para que voy a quedar mejor, ya, export, voy a generar
+- **[64:21]** una clase que se llama datos service, estoy creando una clase que se llama datos service, en esta
+- **[64:37]** clase voy a generar contactos, contactos, dos puntos, contacto, y voy a generar un arroy y
+- **[64:55]** lo voy a generar contactos, ya, entonces aquí voy a generar, es con corchets, está donde
+- **[65:22]** yo soy, voy a generar la estructura que dije que debe tener idea de nombre y teléfono,
+- **[65:28]** entonces voy a poner idea, dos puntos, uno, coma, nombre, dos puntos an, entre comillas,
+- **[65:36]** coma, el teléfono, dos puntos, uno, dos tres, vamos a poner las y ese estructuras
+- **[65:47]** afiritanas, tras elementos no más voy a mandar, o sea, tres, cuatro, cinco, seis, siete,
+- **[66:04]** ocho me, entonces ahí estaría generando un arreglo de contactos, vamos a hacer un
+- **[66:23]** buscar, porque en detalle yo necesito mediante el idea, buscar la información, entonces voy
+- **[66:35]** a hacer que me retorne, y es punto contactos que es el objeto aquí está con todos los elementos
+- **[66:43]** y el dentro find, y que me busquía ahí adentro, por cada contacto, por cada fila, se puntuede,
+- **[66:54]** será igual al idea que mando de cara, a esta idea de carbio, voy a coger este y de uno,
+- **[67:05]** hay este y de uno, este y de dos, este y de tres, y lo va a comparar y me va a retornar todo
+- **[67:10]** el objeto contactos con otra, ya, eso vamos a hacer algo rápido, si quieren el espacio
+- **[67:21]** esto por el chat, para que no nos demoremos mucho, esa carrera de pasar por el chat, ya, entonces
+- **[67:38]** esto ya tenemos, no hay el datos, punto tese, ahora me voy a ir al jom, el jom va a hacer el que
+- **[67:50]** navegue a contactos, entonces en el jom me voy al jom page a HTML, y aquí voy a quitar todo esto que
+- **[67:58]** está, que es código basura, y aquí pongamos el título navegas, sí, yo voy, y al canal y
+- **[68:08]** un contacto en lo único que voy a hacer es un botón para que me vaya a los contactos, y un botón,
+- **[68:18]** ya, pues me voy a ir expand, vamos de blog, y aquí voy a poner y ver contactos contactos,
+- **[68:35]** entonces que voy a hacer que cuando declidien ver contactos me lance a la página de contactos,
+- **[68:40]** donde voy a listar todos los contacts, entonces como dije, vamos a hacerle con el router, router link,
+- **[68:49]** y lo digo, y me voy a contactos, y no es clar, ya, y voy a poner aquí el router direchemos,
+- **[69:11]** que me permite hacer el forwa, entonces ahí tengo el botón, si te, que me va a permitir
+- **[69:33]** haber contactos, a los contactos como tan, veamos de Einstein, si es que no me da ningún error,
+- **[69:42]** entonces ahí tengo haber contacto, le de clic, y me ya va contactos, hasta ahí estamos,
+- **[70:02]** ok, entonces el jom page link está funcionando, no, directamente en esta mandando a contactos,
+- **[70:08]** me avisan por favor si es que están igualos, me están que les espero un ratito, un minutito
+- **[70:21]** ingé por favor, lo haro que sí, en contactos ahora vamos a contactos, porque aquí en
+- **[71:12]** el contacto no estamos toladando la página contactos, entonces en contactos vamos a un
+- **[71:19]** primerito al peistés, aquí yo necesito traer todos los contactos, donde tengo los datos
+- **[71:26]** de los contactos, en este servicio que se llama datos, acá está, entonces aquí yo necesito
+- **[71:34]** llamar ese servicio, si, datos service, es importante, datos service, no, ahí me importa
+- **[71:46]** el servicio datos, el archivo ciudad se llama datos.TC, pero yo le voy a llamar a la clase
+- **[71:56]** que es datos service, los importos, con la importación, yo ya puedo trabajar, entonces en el
+- **[72:11]** constructor, yo voy a definir, voy a crear un objeto a partir de datos service, voy
+- **[72:15]** a aprender el servicio, prácticamente, los ves públic, datos, los puntos datos service,
+- **[72:27]** entonces en datos, y automáticamente, yo estoy traiendo toda la información, porque datos
+- **[72:38]** service, estoy creando un objeto datos que sale de datos service, en datos, fíjese que
+- **[72:46]** aquí en datos service ya, armo, todo el, como es todo el objeto con todos los valores,
+- **[72:58]** ya me habéis existado hasta ahí, ahí, entonces, ahora que va, ya se va a mostrar los datos
+- **[73:18]** de una otra día, ya se me agalistar los contactos, no, no, ciertos hombres tengo en TSM, tengo
+- **[73:23]** ahí, la información, pero no, la estoy mostrando, entonces nos vamos a contactos 5.8m,
+- **[73:32]** y aquí lo que vamos a hacer es, primero y tom, vamos a cambiar el título y vamos a poner,
+- **[73:38]** ahí está el contacto, pues no, contactos, aquí, todo esto, eso no voy a dejar el
+- **[73:48]** dinero content, y aquí voy a generar un ion list, y dentro de esto, yo mismo voy a generar un
+- **[73:56]** ion i10, para que se generé un i10 por cada contacto, ya, ahora, en este item, pero en este
+- **[74:19]** item, yo voy a generar para que se muestre los datos del contacto, entonces en el i10, yo voy a hacer que
+- **[74:57]** se, ese item se va a ir repitiendo, a través de datos contactos que yo tengo generado, dentro
+- **[75:06]** de ese item, yo voy a generar un ion ion ion ion, que me va a permitir a mi mostrar el nombre,
+- **[75:20]** de la persona, solamente voy a mostrar el nombre de la persona, como te, no voy a hacer nada más,
+- **[75:28]** esto que me llevo, entonces, como va a ver, yo necesito traer este datos, hoy de nuevo, mi
+- **[75:56]** mutuo, ya, perdón, creo que ya, entonces, ah, necesito mostrar estos datos acá, yo necesito que
+- **[76:36]** este item se repita, porque tengo tres, los datos que vienen tienen que repetir, entonces, para
+- **[76:44]** se voy a utilizar un 4, ya, cómo genera el 4, perdón, 4, y entre paréntesis pongo,
+- **[77:01]** c, o datos, punto contactos, ya, conticama, drag, c, punto y de, arollable, tiene arollable,
+- **[77:26]** de esa forma yo hago que se repita el i10, estoy ordenando nada, ya, entonces, en c, cada vez
+- **[77:38]** que encuentro una fila, se va a cargar, en c, por eso pongo a c, punto y de que va a hacer la guía,
+- **[77:43]** podemos decir, entonces, en el label, lo que yo voy a hacer es imprimir, c, punto, nombre, c, punto
+- **[77:56]** no, nada más, con eso debería funcionar, y fíjese en que ya está, Ana Juan José, pero eso
+- **[78:08]** por lo ver contactos, ya más, Ana Juan José, si yo quisiera podría imprimir al lado,
+- **[78:17]** c, punto, teléfono, y a más, a más, el teléfono, el adito, qué fácilito, ¿no? ¿Qué
+- **[78:27]** es super sencillito? Yo le vamos a mandar el nombre, ya vizan si estamos está ahí o necesitan
+- **[78:41]** que les espera, estamos está ahí, todavía estoy mostrando la información completo, ahora
+- **[79:22]** yo necesito que cuando decligue en uno de los items se vaya detalle y me muestro toda la
+- **[79:27]** información de ese item, es por eso que aquí solamente nuestro nombre, ya, entonces vamos
+- **[79:34]** a pasar el parámetro, porque acá en el router dijimos que vamos a pasar en detalle y va
+- **[79:39]** a recibir un idea, entonces eso vamos a hacer un item, vamos a pasar, entonces donde pasó
+- **[79:45]** es, en el item, porque en el item es donde va a dar la click, yo voy a generar un router link,
+- **[80:02]** router, router link, router link, y le digo que vaya a, es, la es, está aquí, así se llama
+- **[80:17]** la página y que envié el idea, sí, veamos de la información, entonces aquí a la
+- **[80:35]** click en este, ya me pasa detalle y me manda el uno, si se fijan, acá va a cococuanes en dos,
+- **[80:44]** manda detalle y me envía en dos, entonces está funcionando esta parte, router link, detalle y estoy
+- **[80:54]** mandando el idea, me confirma si estamos está ahí, por favor, y veis me dice que ok, llevo,
+- **[81:23]** si sigue spray, si estamos bien hasta bien todos, entonces ya estoy en el idea, ahora me voy
+- **[81:42]** a detalle para recibir ese item, entonces primerita me voy a detalle page.s y aquí voy a recibir,
+- **[81:51]** acuerdo es en que en la teoría dijimos que para recibir y yo necesito tener importado el
+- **[81:58]** activate route, activate route, ya y aquí yo también voy a necesitar dos cosas, el contacto si el contacto
+- **[82:17]** de datos el contacto y aquí mismo yo necesito el datos service, esos dos o necesitaros, en el
+- **[82:40]** init, después del init voy a declarar la variable en la cual voy a recibir el y de que estoy
+- **[82:45]** llevando deja camo y de, es igual a 0 y va a generar un objeto que se llama el contacto, los puntos
+- **[82:58]** contactos, contactos, contactos, contactos dos puntos contactos, estamos ahí, es que yo creo que
+- **[83:25]** yo no estoy de definir una variable que llama contacto, y le digo que va a recibir contacto, y este
+- **[83:30]** signo de pregunta también me da la opción de que puedes recibir contacto o que puede recibir nada,
+- **[83:36]** que puede quedar similar, entonces el constructor voy a tener dos cosas, private route, es una variable
+- **[83:49]** que yo genero, los dos puntos del activate route, y también voy a necesitar private, datos
+- **[84:02]** igual una variable que va a salir de datos service, esos dos necesitos, ahora en un init o sea cuando
+- **[84:13]** se arranque la página, yo voy a decir dis punto y de, dis punto y de hacer referencia a este
+- **[84:21]** de aquí, no, dis punto y de, me hacer igual a, ya creo que pusimos el nombre, y voy a transformar
+- **[84:31]** lo que me viene en el drop, punto es la shot, punto para aran map, punto que, y es nombre
+- **[84:43]** de la variable que viene desde Barcelona, en este caso igual le puse, y de, y ahí en
+- **[84:51]** un idea, ya estaría recibiendo, en idea, ya tenría el idea de cómo está, vamos a saber si
+- **[85:06]** es que no tengo no tengo el idea, vamos a hacer algo sencillito, en el hctml, aquí en el
+- **[85:13]** día en content, voy a poner un tío en un label, y voy a mandar, imprimir el idre,
+- **[85:28]** voy a morir, no tengo aquí, no, los contactos, le doy en ganar, le doy en ganar, le doy en la
+- **[85:38]** digo, y viene acá a detalle y de, ya me hemos hecho el item, entonces aquí estoy imprimendo
+- **[85:42]** y el uno, que este es el uno que, estoy mandando en primer que ya recibe el paramento
+- **[85:49]** cómodel, esto es a la hasta mientras, eh, me confirma si estamos hasta ahí, lo está
+- **[85:56]** encontrasados, ya pasamos, estamos en detalle ahorita, la hicista como estoy recibiendo,
+- **[86:09]** no, en el servicio de datos, yo tenía un buscar, porque la dije yo solo voy a recibir el
+- **[86:26]** idea y yo necesito tener toda la información, entonces voy a utilizar ese buscar justamente
+- **[86:31]** ahora, en el detalle pey, entonces aquí va a ser dis, punto contacto, que es la variable
+- **[86:38]** que declara carri, va a ser igual a 10 puntos datos, punto buscar por el idea, y ya
+- **[86:54]** nos hay manda buscar por el idea y en contacto, ya tensía todos los datos de ese contacto,
+- **[87:10]** voy a hacer ahora, voy a mostrar ya de forma media correcta, la información de ese contacto,
+- **[87:15]** porque aquí en contacto ya tengo todo, entonces en detalle pey, es punto HTML, aquí
+- **[87:21]** en el detalle, yo voy a generar en el title, voy a poner que salga un titulo dinámico,
+- **[87:30]** se va hacia lo que está llegando, probé poner un contacto, punto nombre, para que ven
+- **[87:38]** mucho en nombre del contacto, pero, ¿qué pasa si viene vacío, no encuentro en algún
+- **[87:44]** contacto, entonces lo va a poner el signo de pregunta, si es que tiene el nombre, bien,
+- **[87:49]** y si no, ¿qué es que deba si? Ya, es lo que tengo el idea en title, ahora cada
+- **[87:58]** junior content, y voy a poner, pongamos un par agra, ahora si pongamos dides recibido y pongamos
+- **[88:12]** el idea, ya cada vez voy a poner otro par agra, donde voy a poner en el hotel, o no,
+- **[88:22]** tacto, alguna, punto, teleco, ya estaría ya algunas de centes, aquí también me da
+- **[88:48]** poner idea directamente, podría poner el contacto, punto, un pide, ¿no?
+- **[89:10]** Ya, me confirme si estamos hasta ahí, o no, es que un pide, puede mostrar contacto,
+- **[89:20]** Spanish, puede un momento, ¿qué es que te me di? Está, está, y por favor, ya claro, me van
+- **[89:30]** diciendo, yo sé que vino un poquito en la pide, me van haciendo el practice, igual en
+- **[89:33]** un enemigo en términos, hija por favor, en el detalle pinch, luego por favor hija, no,
+- **[90:11]** que sí, no hay problema, que no, no tengo un equipo compañero.
+- **[90:22]** Y estoy en fin, yo, yo la, si cual me dijiste es, si está ya que es, si esta ya es creeran
+- **[90:31]** todo, sí, en el detalle esa, gracias, hija.
+- **[90:49]** Muy gente y pincha, gracias.
+- **[90:54]** Pero saberán que el estéfono, lleno de program, estamos hasta ahí me confirme el
+- **[92:09]** preparador.
+- **[92:18]** Mi un momento en datos.t se podría mostrar bien, he tenido, lo haro que sí, de
+- **[94:11]** mismo, mismo, todo por peorar. Y a perfecto, estamos hasta ahí, entonces sí. Entonces,
+- **[95:06]** va a ser rato de para que no confundirnos. ¿Qué va a ser rato? Ahora vamos a utilizar el
+- **[95:18]** otro componente que es nada control. Nada control, como les decía, es el servicio de
+- **[95:22]** yón y el servicio propio de yón y para no derar. Entonces, vamos a hacer, vamos a utilizar
+- **[95:29]** en la vieja foto, igual el bag, el route. Ya, entonces, vamos al home y en el home,
+- **[95:35]** pés punto a tese, vamos a generar las funciones a los métodos, con los que vamos
+- **[95:40]** y llamando. Para eso, necesito importar una control. Importa una control, hay inyecto,
+- **[95:53]** creo, un objeto aquí en el map en el control, perdón. Primero hay 9c3, 2 puntos, nada control.
+- **[96:07]** Este naves setreles, cualquier variable que ustedes le quiera poner, mc, mb, mm, mm, mm, mm, mm,
+- **[96:15]** y ahora que esto no va a poner nada en el map y setreles del control, es la brillación
+- **[96:21]** de la manera. Ya depende de ustedes como lo ponen, ¿no? Entonces, aquí vamos a hacer, y
+- **[96:28]** contactos con la manera, vamos a hacer una de ir contactos, vamos a hacer otra de ir
+- **[96:38]** detalle y vamos a hacer otra de cerrar sesión. En checo misas, ¿no? Esos tres vamos a hacer
+- **[96:54]** ir contactos y retaje y cerrar sesión. Ya, entonces, en ir contactos, vamos a utilizar
+- **[97:02]** esta variable en el map control. Dispunto una control, punto nave, punto nave, gay, port,
+- **[97:15]** port y lo digo que vaya a contactos, ya, veamos si funciona, me voy a ver al fondo,
+- **[97:37]** hay coba por frenar si no ya no te alias, solo creen el conmés del método, entonces, en
+- **[97:47]** el home, en el home page.html, vamos a generar es, vamos a generar el evento.
+- **[98:00]** Aquí, bueno, esto es lo que tenemos a tener, es ver contactos que estamos utilizando
+- **[98:06]** el router link. Acá voy a generar otro, pero vamos a utilizar el map control, ya.
+- **[98:16]** Entonces, voy a generar un y un botón, expand, block, y aquí voy a generar el evento click.
+- **[98:33]** Y me le digo que ya me alme todo, ir contactos, ir contactos, ir contactos.
+- **[98:43]** Ahora lo siero para antes. Y aquí, pongo, esto es, eh, contactos, este es lo que vamos
+- **[98:53]** a leer, pongo nave, pongo un troll, esto es ver contactos con router link, para ir diferenciando
+- **[99:10]** el uno de los, entonces, aquí tengo ver contactos con router link, funciona. Ver contactos con
+- **[99:19]** el control en función, ya. Entonces, ver copitrando, creé un método que llama ir contactos,
+- **[99:36]** y utiliza el nave control en 10.0, nave control en la vigue de fuego contactos. A este
+- **[99:43]** método ir contactos lo llamé desde un botón, al hacer click, lo llamé al ir contactos.
+- **[99:49]** Ahora vamos a hacer el lock, ir a detalle, de este punto nave control en punto, eh, nave
+- **[100:10]** vigue de fuego, ya aquí va a cambiar, nave go el forma, es dash, detalle, ah, y aquí
+- **[100:25]** me vede el dash, pero igual funciona, pero de vigue el dash, detalle, pero aquí
+- **[100:34]** va a montar un dash porque a coerse en que yo mandaba un paramento, más tide, ya, más
+- **[100:44]** tide. Ahora y también dice que está dando el rol en el lide, porque no hay el
+- **[100:53]** lide. Entonces, me voy a alachitemelen y genero un botón y un botón, expandlo, y
+- **[101:19]** va a manera voy a generar el click y detalle, esto va a poner y, en detalle, el contacto
+- **[101:43]** 3, vamos, entonces aquí en ir a detalle y yo le envío, eh, tres, vamos, está donde
+- **[101:54]** rom, el lide, él le declara el lide arriba, no os conocer, pues veamos si funciona, eh,
+- **[102:18]** cosa, ya, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no,
+- **[102:32]** no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no
+- **[103:37]** Este y de yo le va a poner que es de tipo nombre, eso también me voy a ver, y ahí
+- **[103:48]** sí estamos. En todas las ideas en Jompe, aquí también estoy haciendo que voy a vivir
+- **[103:52]** de talle, estoy enviando el tres, y en el método recibe ese tres en y de, y ese tres
+- **[103:59]** la pasa a detalle. Obvio que ahora estamos haciendo con código que más del tres, no, pero
+- **[104:06]** la idea es que vean el funcionamiento de que también vale con el Nav control, pues con Nav
+- **[104:11]** control, es también me enviacan, vamos a hacer el serarse siempre, 10 punto, Nav control
+- **[104:32]** el punto Navigate, RUT, y aquí le vamos a mandar al logic, Navigate, RUT y le mandamos al
+- **[104:49]** logic. Entonces, ¿qué va a pasar aquí en la Jompe? Voy a poner un botón, expand, block,
+- **[105:06]** click, cerrar el sesión, aquí le pongo, cerrar el sesión, y vea lo que pasa ahí, el
+- **[105:28]** reverse al jompe pongo cerrar sesión, sesión, cerrar me mandarlo a Jompe, y no debería dejar
+- **[105:39]** cerrar atrás, que se supone que estoy poniendo el fórmula, ahí, pero en el explorador
+- **[105:52]** en el Nav funcionar, pero si ustedes demandan a correr en el dispositivo, con el botón de atrás
+- **[105:56]** del dispositivo o con el gesto de ir hacia atrás, no les va a dejar, ese pequeño detalle
+- **[106:02]** me arideme, pero aquí en el explorador sí, porque el explorador no tiene, no hay diversidad
+- **[106:09]** y no hay como tal, ahí les es, vamos la lastima, voy a aprender a traer el detalle,
+- **[107:52]** pero en que este voy a enviar dos parámetros, no me ariguamos de enviar otro que ya me prueba
+- **[107:58]** de tipo string, sí string, ver el detalle de la esponada, aquí tengo dos porgas,
+- **[108:08]** con el Nav control, aquí le pongo más, comilla comilla, comilla digo, otra es la as, más prueba,
+- **[108:25]** y ahí estaría pasando los dos parámetros, o puedo mandar el un parámetro con el un parámetro
+- **[108:36]** con el azuta, y el otro parámetro puedo mandarle como, como cuériparan, y todo el un parámetro
+- **[108:45]** le mando en la ruta, y el otro genera un cubaripar, aquí yo lo único que pongo es cuériparams,
+- **[108:55]** los puntos, aquí mando el nombre, arriba, dos puntos, y le digo lo que envió, en este caso
+- **[109:15]** voy a enviarse el programa, aquí no lo veremos, vamos a ponerle pruebas, vamos a ponerle
+- **[109:20]** varios, entonces pueden viaar así, los dos parámetros, o pueden viaar así, los dos parámetros,
+- **[109:37]** ahí no, pero no quiero ponerle, aquí ponemos le, pues, pruebas esta y p, bueno aquí cambiaría,
+- **[109:44]** y cómo recibo lo primero, simplemente algo dos veces lo mismo, esto lo vamos a detalle, en detalle,
+- **[109:53]** aquí a lo que he recibado, así recibo el uno, y el otro recibiría dándole en otro nombre,
+- **[110:03]** que era pruebas, aquí me estaría una que le da pruebas, es igual a, ya conmilla, y aquí
+- **[110:15]** pruebas, este es el nombre, paso, okey, hay, hay, hay, hay, hay, hay, hay, hay, hay, hay, hay, hay, hay,
+- **[110:52]** hay pongo que venga el blanco, una prueba de juz, esto, la de juz, la de juz, la de juz, es
+- **[111:31]** en el shot, para un toviet, pruebas, el mando como pronostante, ya está donde lo delpor, ahí
+- **[111:45]** estaría, esto siempre y cuando mande los dos, nos estás, de esta forma, de la primera forma,
+- **[111:52]** si mando de esta otra forma, ahí si sería el uno, si así, pero el otro ya no recibiría,
+- **[112:02]** así, porque no estoy mandando de como parámetro de la ruta, sino el otro ya debería yo recibirlo,
+- **[112:10]** voy a copiar, ¿no? Y aquí, en prueba, voy a poner aquí, en comentar este acá, y el prueba de aquí
+- **[112:21]** va a 10 puntos rudo, punto está, pero aquí ya no cambia, que paran, sí, sino es napshot.coer y params,
+- **[112:32]** un toviet y ahí si recibo, por allá, rudo, punto es napshot, coeripans, punto aquí no es coeripans,
+- **[112:53]** es coeripan, no es coeripan, no es coeripan, si mandan los dos parámetros, recibo cada un igualito,
+- **[113:06]** no, si mandan los dos parámetros por la ruta, si mandan en un parámetro por ruta y el otro por coeripans,
+- **[113:15]** entonces ya tendría que recibir el uno por ruta y el otro por coeripan para napa,
+- **[113:24]** sí, entonces, ahí varía, como yo envie, y como yo recibo, no sé si en lo entendieron
+- **[113:33]** esa parte, les confundía, alguien confida por ahí, ya me mandó nada, a no comparo esta
+- **[113:57]** problema, lista bien, lista bien, lista, lista, lista, entonces vamos cerrando la clase por favor,
+- **[114:23]** vamos con la evaluación formativa, entonces ahí les pido también que me ayuden por favor,
+- **[114:33]** si es que pueden con el audio y sino con el mensajito de texto, para que sirve el
+- **[114:46]** dión router o alerta, si, pero una página en específica, para dibujar la página de la ruta
+- **[115:11]** activa, la extractiva, no, gracias con Pablo, que hay diferenciamiento en router link y el
+- **[115:20]** nab control en ahorita que acabamos de ver esto, vamos a usaría, la diferencia sería en el
+- **[115:29]** met en la forma de usar, para la diferencia entre este router link y el nab control, el router link
+- **[115:38]** permitiría la navegación en html y el nab control el html, permitiría la control en la
+- **[115:45]** navegación mediante type script, si correcto, gracias Juan Pablo, la siguiente, como se define
+- **[115:59]** y se lee un parametro por idé, como se define y se lee un parametro que es enviado por ruta,
+- **[116:17]** en este caso se recibe, mejor dicho se define en el pat del router, cuando yo lindico que
+- **[116:40]** va a pasar un idé por ahí y lo leo a través de un asio para nab, con la propiedad que para
+- **[116:49]** recibir y leer esa información, que estoy enviado, vamos con la siguiente pregunta, ¿qué
+- **[117:05]** hace nabigate route? Hace como dejó, si permite eliminar el listo real, gracias de la
+- **[117:22]** funciona, en el explorador o solo en el dispositivo, que es una en el dispositivo, correcto, gracias,
+- **[117:33]** solo en el aspectivo muy bien Juan, muy bien, sí, un impel historial, me permite nabegar y como
+- **[117:40]** dijo con Pablo una buena terminología, sería como que le pone como ruta la página, y me limpia
+- **[117:45]** el historial para no hacer un back, este funciona únicamente y cuando yo lo reven en dispositivo,
+- **[117:56]** el otro, que me vuelve un guard para recibir, estaba una presentación que devuelve un guard
+- **[118:10]** para tradir, lo haré el tru, correcto, el url de la tru, no se acroes queremos que
+- **[118:24]** redinexione, si es que no pasa el guard, el guard como tal, y entonces gracias por participar
+- **[118:36]** en esta pequeña relación, sí, entonces en resumen nosotros hemos visto los HP Rots,
+- **[118:43]** hemos visto cómo se relacionan con las muereles de las páginas, hemos definido un
+- **[118:48]** idem para poder pasarlo por parámetro, hemos trabajado con joder link para navegar desde
+- **[118:55]** HTML, con abcontrole para navegar desde el tru, es correcto, hemos utilizado el activo
+- **[119:02]** tool para leer el parámetro, hemos hecho también el está y para enyer un objeto como tal
+- **[119:06]** en chapajinas, definimos que en la vigueiro libre en el historial y me lo pone como ruda la página
+- **[119:12]** que yo indique, y el iombad botón regresa a la página anterior, el guard me permite proteger como
+- **[119:20]** los variables de sesión prácticamente que se utilizan en las páginas web y me permite
+- **[119:26]** rederir como tal, entonces hemos cumplido como planteado para el día de hoy, espero que ha sido
+- **[119:35]** desogrado la clase interesante, si es que no lo conocí, hemos visto ya como gestión a la ruta,
+- **[119:42]** como pasar para metros entre las rutas, inclusive hicimos ya un servicio, este servicio donde creamos
+- **[119:50]** y no está lo servicio, donde creamos un objeto, creamos un interfaz para podermos a trabajar
+- **[119:57]** con datos que más, os obviamente, por el momento, pero este servicio algo aparecido,
+- **[120:03]** ahora hemos para ir a trabajar con la base a todos real próximamente, listo entonces si les agradezco
+- **[120:09]** por su presencia en día de hoy, y Dios mediante, nos destaremos viendo la próxima clase,
+- **[120:18]** una buena, una buena, una Scottos, pasen bien, Chau,
+- **[120:27]** la gente es aburro, ¿no?
+- **[120:30]** Bueno, noche.
+- **[120:38]** Bueno, noche con todos.

@@ -1,0 +1,812 @@
+# Transcripción: Tutor_a_sincr_nica_-_S8-20261215_203033-Grabaci_n_de_la_reuni_n
+
+- **Duración:** 60.0 min
+
+---
+
+- **[04:46]** Otra Juan de Banoche de Escuchan.
+- **[04:51]** Añaz Nacho.
+- **[04:52]** Añaz Nacho.
+- **[04:53]** Añaz Nacho.
+- **[04:54]** Añaz Nacho.
+- **[04:58]** Por supuesto, estaba en otra clase.
+- **[05:00]** Por su martes en poquito.
+- **[05:01]** Pero ya estamos por aquí.
+- **[05:06]** Algo.
+- **[07:31]** Mi misma no la pasa para pasar.
+- **[07:32]** No, después de comentar.
+- **[07:33]** Por que tenía que redivondar.
+- **[07:35]** Bueno, yo llevo una certificación.
+- **[07:37]** Quiere en martes.
+- **[07:39]** Me lo habían dicho un día antes.
+- **[07:42]** Entonces ya se me complico un poco de la
+- **[07:45]** de la tutoria como ustedes.
+- **[07:48]** Y quería trabajar en décor.
+- **[07:50]** Pero eso podía que las...
+- **[07:52]** La prueba de la mujer de la médico.
+- **[07:54]** Entonces, también sus pendientes.
+- **[07:55]** Y después, mentalmente tenía vinculación.
+- **[07:58]** Entonces, por eso no les...
+- **[08:00]** Tú y hemos pedremos que recuperar esto.
+- **[08:04]** No sé si tal vez mañana podríamos trabajar
+- **[08:07]** nuevamente.
+- **[08:08]** Para ver si cumple con esa tutoria.
+- **[08:10]** O ver que se puede hacer para complementar esa...
+- **[08:13]** esa actividad que no se puede hacer.
+- **[08:16]** Eso para que tenga una idea que no es que falté por un motivo
+- **[08:21]** particular.
+- **[08:22]** Si no era un tema...
+- **[08:23]** Y era un diversidad mismo que estábamos.
+- **[08:25]** Es decir, todas las certificaciones,
+- **[08:26]** pero que realmente hubo problema técnico.
+- **[08:29]** Yo esperé de la noche y me llegué a esta latía.
+- **[08:32]** Si no...
+- **[08:33]** Y no sé sobre todo.
+- **[08:34]** Entonces, ya se escapa eso de las manos.
+- **[08:36]** No para que tengan eso también.
+- **[08:37]** Con los cimientos.
+- **[08:39]** Bueno, que sí, creo que el informe del que también
+- **[08:42]** había avisado ustedes.
+- **[08:43]** Es decir, comieniente que es todo.
+- **[08:46]** Ya.
+- **[08:47]** Otra aspecto que hemos conversado.
+- **[08:51]** Y que alguno bueno me he inscrito
+- **[08:53]** es el tema de las actividades y parías
+- **[08:55]** con el Tribunal 200.
+- **[08:57]** Bueno, y así les mencioné de primera...
+- **[09:00]** Y desde la primera clase,
+- **[09:02]** ¿qué esos temas de recomendable
+- **[09:04]** trabajarlo directamente con el 200?
+- **[09:06]** Como ustedes saben, somos de diferentes seres.
+- **[09:09]** Yo no dispongo
+- **[09:12]** Acares en todo.
+- **[09:13]** Vengo de 200 que sean de caer la sed.
+- **[09:15]** Y que trabajen como ustedes.
+- **[09:17]** Entonces, me complica porque los compañeros iguales
+- **[09:19]** son de otra sed.
+- **[09:20]** No puedo hablar directamente o tratar de ayudar
+- **[09:24]** a el ecosistema.
+- **[09:25]** Igual yo uso los medios institucionales,
+- **[09:28]** el correo, el tins para...
+- **[09:30]** Para comentar y las cosas que ustedes me van diciendo,
+- **[09:33]** pero obviamente esto ya es un tema
+- **[09:35]** que se trata únicamente de 200 estudiantes.
+- **[09:37]** Y ahora es complicado.
+- **[09:39]** No es solo como ustedes,
+- **[09:40]** sino que en toda la materia es complicado
+- **[09:42]** que obviamente se puedan
+- **[09:44]** solventar todos esos problemas.
+- **[09:46]** El caso de un...
+- **[09:49]** de unos videos que me habían comentado
+- **[09:52]** que te había subido con Youtube
+- **[09:54]** con ciertas restricciones que tenía.
+- **[09:56]** Bueno, hay que les generar una serie de problemas.
+- **[09:58]** Pudió hablar con el 200
+- **[10:00]** y me habíamos manifestado que esto
+- **[10:02]** ya lo sabía comentado
+- **[10:03]** y que se les había hecho ustedes
+- **[10:05]** que nos suban en Youtube
+- **[10:07]** porque yo todo tienes ciertas restricciones
+- **[10:09]** y que ustedes en otros
+- **[10:11]** medios que ya se les había que ya
+- **[10:13]** había conversado con ustedes sobre el tema
+- **[10:16]** y que creo que se le dificultaba
+- **[10:19]** abres nuevamente el plazo
+- **[10:20]** porque obviamente nos toque subir las calificaciones
+- **[10:23]** de su ecuentes hasta hoy.
+- **[10:25]** Pero bueno, no solo que puede conversar con él
+- **[10:27]** si le...
+- **[10:28]** Yo les había que hacer este esquivo
+- **[10:29]** a tratar de hacerlo posible
+- **[10:31]** no sé si en esas...
+- **[10:33]** cosas que...
+- **[10:37]** yo tuvieron muchos de ustedes
+- **[10:39]** como inconvenientes de la semana pasada.
+- **[10:41]** Estas semanas se pudieron solventar
+- **[10:44]** no sé porque ya no me hubieron haber
+- **[10:46]** decernada
+- **[10:47]** pero yo...
+- **[10:48]** todas los que ustedes
+- **[10:49]** depirieron yo tratar de
+- **[10:50]** direcionar y ver qué se podía
+- **[10:52]** hacer.
+- **[10:53]** Lo que sí ustedes también
+- **[10:55]** tienen un que es sort de aula
+- **[10:57]** que también pueden utilizar
+- **[11:00]** el canal de comunicación
+- **[11:02]** con el que es sort de aula
+- **[11:04]** para ver si también les puede colaborar
+- **[11:06]** y eso se va porque obviamente
+- **[11:07]** que es sort también tiene comunicación
+- **[11:09]** con los diferentes doscentes
+- **[11:11]** del nivel.
+- **[11:12]** ¿Sí?
+- **[11:13]** ¿Alguna pregunta hasta aquí?
+- **[11:15]** No, ingenio.
+- **[11:19]** Bueno, no sé.
+- **[11:23]** Bueno, no tengo muchos estudiantes
+- **[11:25]** conitados ahora
+- **[11:26]** pero de los que no sé si
+- **[11:28]** que pudieron solventar o algo
+- **[11:30]** los problemas Dani.
+- **[11:31]** Bueno, no chees de ingeniero.
+- **[11:36]** ¿Sabes que yo?
+- **[11:37]** Yo les pidí por lo achado,
+- **[11:39]** usted.
+- **[11:40]** El plazo tengo un programa
+- **[11:41]** con el ingeniero de aplicaciones
+- **[11:42]** móviles porque
+- **[11:44]** no que pasas que el normal
+- **[11:46]** dos hernos videos de las aplicaciones
+- **[11:48]** yo en mi caso hiciera
+- **[11:49]** sus videos de las aplicaciones
+- **[11:51]** y subir los videos
+- **[11:52]** pero él dice que no he tenido
+- **[11:54]** no he podido ver los videos
+- **[11:56]** y yo provee el último
+- **[11:57]** de ver qué hice.
+- **[11:58]** Obviamente no se puede ver los videos
+- **[12:00]** pero si ustedes carga el video
+- **[12:01]** puede poner play function.
+- **[12:03]** Ahora mi pregunta es
+- **[12:04]** yo incluso al escribir
+- **[12:05]** por favor al ingeniero
+- **[12:06]** pero no me ha dado ninguna respuesta.
+- **[12:08]** Obviamente me respondré
+- **[12:10]** que no me ha dado una respuesta
+- **[12:12]** pero no me ha dado una forma
+- **[12:14]** de que eligieron.
+- **[12:15]** Bueno, en mi caso
+- **[12:16]** en mi video
+- **[12:17]** no sé si hay algunos
+- **[12:18]** confiéndoles tener un video
+- **[12:19]** plazo.
+- **[12:20]** No sé cómo se podrá
+- **[12:21]** solventar esos
+- **[12:22]** porque son como tres
+- **[12:23]** notas que no tendrían.
+- **[12:25]** Eso.
+- **[12:27]** Sí.
+- **[12:28]** Es lo que te comentes
+- **[12:29]** a yo de mi parte
+- **[12:31]** yo le coner
+- **[12:32]** y es lo que me supo decir
+- **[12:33]** es eso que el tema
+- **[12:34]** de los videos
+- **[12:35]** y a lo sabía
+- **[12:36]** conversado
+- **[12:37]** como ustedes en clases
+- **[12:38]** que les había dicho que no utilice
+- **[12:40]** ciertas páginas
+- **[12:41]** creo que yo tuvo otros.
+- **[12:42]** Sabía que ya había hablado
+- **[12:44]** como ustedes sobre esto
+- **[12:45]** ya creo que dos o tres
+- **[12:47]** veces atrás.
+- **[12:48]** Entonces
+- **[12:50]** yo les entiendo ustedes
+- **[12:51]** pero también deben entender
+- **[12:52]** el camino.
+- **[12:53]** Y tampoco podéis decir
+- **[12:54]** es el tema.
+- **[12:55]** Ya le con él.
+- **[12:56]** Yo le expliqué
+- **[12:57]** lo que tuve mencionaste
+- **[12:58]** y creo que fueron
+- **[12:59]** muchos casos
+- **[13:00]** porque recibí
+- **[13:01]** muchos
+- **[13:02]** muchas peticiones
+- **[13:04]** de problemas
+- **[13:05]** que entendieron ustedes.
+- **[13:07]** Entonces como te digo
+- **[13:08]** yo tráter
+- **[13:09]** de hablar
+- **[13:10]** y de bien
+- **[13:11]** de los
+- **[13:12]** todos lo que ustedes mencionaron
+- **[13:13]** pero ya de ahí
+- **[13:14]** y yo se escapa
+- **[13:15]** de dinmanos
+- **[13:16]** puede decir
+- **[13:17]** qué se podría hacer.
+- **[13:20]** No sé
+- **[13:21]** igual a ISIS
+- **[13:22]** que ustedes igual
+- **[13:23]** tienen clases
+- **[13:24]** mañana
+- **[13:25]** pero con él
+- **[13:26]** conversen con el
+- **[13:28]** trato de
+- **[13:29]** y asistir a las clases
+- **[13:30]** que son simple
+- **[13:31]** y no sé
+- **[13:32]** si lo harán
+- **[13:33]** porque un problema
+- **[13:34]** de la realidad
+- **[13:35]** como con este medio
+- **[13:36]** de la en línea
+- **[13:37]** es que nos dicen
+- **[13:38]** a las clases
+- **[13:39]** sincranas
+- **[13:40]** por ende a veces
+- **[13:42]** conocer algunas
+- **[13:44]** directrices
+- **[13:45]** o explicaciones
+- **[13:46]** o algo
+- **[13:47]** pasan ese tipo
+- **[13:49]** de problemas también.
+- **[13:50]** Entonces ahí
+- **[13:51]** en la clases
+- **[13:52]** sincranas
+- **[13:53]** ahí
+- **[13:54]** espacios
+- **[13:55]** para preguntas
+- **[13:56]** que ustedes deberían
+- **[13:57]** utilizarlo
+- **[13:58]** para ir plantiando
+- **[13:59]** esto.
+- **[14:00]** ¿Por qué yo?
+- **[14:02]** no sólo te ayudan
+- **[14:03]** y son algunos
+- **[14:04]** pero ya no
+- **[14:05]** podría ser más
+- **[14:06]** de ese también
+- **[14:07]** con todos
+- **[14:09]** sería
+- **[14:10]** que ustedes
+- **[14:11]** pueden conversar
+- **[14:12]** con el compañero
+- **[14:13]** tutor
+- **[14:14]** perdón gestor
+- **[14:15]** para ver si es
+- **[14:16]** que también
+- **[14:17]** intercede
+- **[14:18]** o también se puede
+- **[14:19]** por ahí
+- **[14:20]** ni nada
+- **[14:21]** no sé si
+- **[14:22]** el compañero
+- **[14:23]** gestor
+- **[14:26]** sí
+- **[14:27]** sí
+- **[14:28]** sí
+- **[14:29]** sí
+- **[14:30]** sí
+- **[14:32]** sí
+- **[14:33]** pueden comunicar
+- **[14:34]** también porque
+- **[14:35]** entonces creo que
+- **[14:36]** los gestores son
+- **[14:37]** de abato
+- **[14:38]** que también pueden tener
+- **[14:39]** un poquito más de contacto
+- **[14:40]** como
+- **[14:41]** pero yo de mi lado
+- **[14:42]** de intente
+- **[14:43]** pero como
+- **[14:44]** es digo
+- **[14:45]** es decir, no sé cuánto
+- **[14:46]** se solventaría
+- **[14:48]** entonces a bien
+- **[14:49]** ahí también
+- **[14:50]** trata de conversar
+- **[14:51]** también con el gestor
+- **[14:52]** pasarles estos
+- **[14:54]** datos a ver si es que
+- **[14:55]** de pronto ahí pueden
+- **[14:56]** comunicarse
+- **[14:57]** con el docente
+- **[14:59]** y
+- **[15:00]** igual
+- **[15:01]** creo que ustedes también
+- **[15:02]** pueden hacerlo individualmente
+- **[15:03]** porque
+- **[15:04]** por ejemplo
+- **[15:05]** dan el también
+- **[15:06]** puedes escribir
+- **[15:07]** las gestores
+- **[15:08]** y que tienes el contacto
+- **[15:09]** o el chado
+- **[15:10]** o el correo
+- **[15:11]** y comentar
+- **[15:12]** de tu caso
+- **[15:13]** como el exista
+- **[15:14]** y a veces que
+- **[15:15]** tiene más
+- **[15:16]** de pronto
+- **[15:17]** el acercamiento
+- **[15:18]** con el docente
+- **[15:19]** digamos
+- **[15:20]** los directos
+- **[15:21]** que no sé con los contactos
+- **[15:23]** yo
+- **[15:24]** pero eso
+- **[15:25]** no te he estado
+- **[15:26]** me he dicho que les iba
+- **[15:27]** a por tiempo
+- **[15:28]** pero también me he dicho
+- **[15:29]** algo como
+- **[15:30]** como le he dicho
+- **[15:31]** que no con
+- **[15:32]** de esa
+- **[15:34]** por ahí
+- **[15:35]** me has podido
+- **[15:36]** también hacer
+- **[15:37]** otras gases
+- **[15:38]** y te voy a estar
+- **[15:39]** al cuerpo
+- **[15:40]** pero se debería ver
+- **[15:41]** alguna
+- **[15:42]** por mal
+- **[15:43]** solventar porque eso
+- **[15:44]** digo
+- **[15:45]** de mi parte entregada
+- **[15:46]** las las las
+- **[15:47]** dos de vez
+- **[15:48]** que no se en solicitar
+- **[15:49]** bueno
+- **[15:50]** no sé qué pasó
+- **[15:51]** porque
+- **[15:52]** no ha revisado
+- **[15:54]** por ahora
+- **[15:55]** todo
+- **[15:56]** la
+- **[15:57]** de mi
+- **[16:02]** bueno
+- **[16:03]** eso
+- **[16:04]** que es el compañero
+- **[16:05]** también
+- **[16:06]** si es cierta
+- **[16:07]** y al menos
+- **[16:08]** como presidente
+- **[16:09]** ha estado
+- **[16:10]** así tratando de
+- **[16:11]** buscar
+- **[16:12]** alguna solución
+- **[16:13]** para las compañeras
+- **[16:14]** que me han manifestado
+- **[16:15]** los inconvenientes
+- **[16:16]** que tienes
+- **[16:17]** pero
+- **[16:18]** el problema
+- **[16:19]** es que
+- **[16:20]** no sé
+- **[16:21]** hacerles
+- **[16:22]** escriben
+- **[16:23]** así
+- **[16:24]** por
+- **[16:27]** no
+- **[16:28]** no saben
+- **[16:29]** responder
+- **[16:30]** así
+- **[16:31]** digamos
+- **[16:32]** la última vez
+- **[16:33]** que lo escribió
+- **[16:34]** el ingeniero
+- **[16:35]** porque igual no
+- **[16:36]** no le había revisado
+- **[16:37]** o sea
+- **[16:38]** le había puesto
+- **[16:39]** ser una compañera
+- **[16:40]** me acuerdo
+- **[16:41]** y le había escrito
+- **[16:43]** pero
+- **[16:44]** no se me dejó
+- **[16:45]** en visto el mensaje
+- **[16:46]** y no me dijo
+- **[16:47]** después
+- **[16:48]** ya el final
+- **[16:49]** cuando pasó notas
+- **[16:50]** y le había
+- **[16:52]** ni le había respondido
+- **[16:53]** a la compañera
+- **[16:54]** y le había puesto
+- **[16:55]** en la nota
+- **[16:57]** y
+- **[16:58]** hace antes
+- **[16:59]** y le había revisado el video
+- **[17:00]** pero
+- **[17:01]** pero y bueno
+- **[17:02]** ya hacen las dejas
+- **[17:03]** sin respuesta
+- **[17:04]** así
+- **[17:05]** a la
+- **[17:06]** con qué es
+- **[17:07]** incertitumble
+- **[17:08]** de si le iba revisero
+- **[17:09]** no le iba revisero
+- **[17:10]** de ver
+- **[17:11]** eso
+- **[17:12]** y
+- **[17:14]** y no se le iba
+- **[17:15]** al secamento
+- **[17:16]** con el gestor
+- **[17:17]** de estos casos
+- **[17:18]** de los comentarios
+- **[17:20]** es que normalmente
+- **[17:21]** cuando se le comentan
+- **[17:23]** con el gestor
+- **[17:25]** también no sabe
+- **[17:26]** que
+- **[17:27]** que tratamos de
+- **[17:28]** reglar primero
+- **[17:29]** con el dos
+- **[17:30]** pero
+- **[17:31]** por eso
+- **[17:32]** se trata
+- **[17:33]** y no es
+- **[17:35]** no es
+- **[17:36]** lo que me pasó
+- **[17:38]** que yo
+- **[17:39]** en la última tarea
+- **[17:40]** le inscribía
+- **[17:44]** la ingeniería
+- **[17:47]** y hace a los
+- **[17:49]** mayores inconvenientes
+- **[17:52]** a entender, recién no al escribizo la yo, les escribió también mi compañera,
+- **[17:56]** pero haciendo la misma pregunta para la teria, y recién no hay que ya había pasado
+- **[18:02]** al nato deyer, voy de mañana en el responder, nos dijo la única respuesta que nos dio
+- **[18:06]** a los dos, fue que me nos respondió porque he tenido problemas con el tiempo anteriormente
+- **[18:12]** sí se vea responder, pero ahora tuvimos esa, esa novedad, eso no me has dicho.
+- **[18:20]** Pero creo que en la compañera se tenía, pues, de mal realmente, con la cuenta era,
+- **[18:26]** si es que es la compañera, son de creo que si había una compañera que no podían
+- **[18:30]** ni conectarse a los niños en nuestras, ella que exista, por eso el lado de los niños.
+- **[18:35]** Sí, sí, sí, sí, sí, sí, sí, tenía un problema de una cuenta porque no sé con
+- **[18:41]** y todo una reunión, incluso nosotros que tenía de la carrera, pero bueno, entonces, eso
+- **[18:47]** con, me habéis que te dice de un mael en el gestor de pronto le comentas, Luis.
+- **[18:54]** Estimado mi jevo en las noches, bueno yo también tuvimos problema con el ingenieno de aplicaciones
+- **[18:59]** y justamente gracias al señor presidente, me dio el contacto, pero igual yo no pude
+- **[19:05]** de mandar mensajes, le mandé aguasabi, nunca me contestó, más mi, mi consulta era, hasta
+- **[19:10]** cuándo nosotros podemos asreglar las notas, hoy se sierra a frecuenteros, entonces
+- **[19:18]** ya no habría chance, sí, sí, porque tuvo un problema, bueno, tuve un inconveniente
+- **[19:22]** mi trabajo y no pude presentar ese de vez, todos los deberes también, incluso notas
+- **[19:28]** todos, pero solo ese de vez no pude presentar y justo era mi, incluso en una clase,
+- **[19:31]** yo le dije por favor, en que me dijo después de clases me contactas, le escribi, nunca me
+- **[19:36]** respondió, pero, y justo ahí, le escribi justo al presidente que me colito con el
+- **[19:40]** número telefónico, le escribi, pero no, nunca me respondió, entonces ya nada ahorita.
+- **[19:47]** Claro, bueno, que también hay no fallo, poco de verdad, tratar de comunicarnos con
+- **[19:52]** el que esto, lo que ya sabe, ahí no, eso sí, eso sí, no sé, no, no, fue el directo
+- **[19:57]** con elige, pero no, no, no, no, no, no, no, si vi después, porque es esto que me
+- **[20:01]** interactúe también directamente como ustedes, no solo con el presidente, eso también
+- **[20:05]** era de verdad eso, pero bueno, Wilma,
+- **[20:12]** Tinge van a noches, también con tema de los mañana, bueno, yo estoy casi con la
+- **[20:15]** notos bien, pero el tema del, por ejemplo, de la, de los examen, del examen, el, el, el, el,
+- **[20:21]** el primer examen, ligenieron en el 20, los cuales eran preguntas de selección y todo lo
+- **[20:27]** demás, y esta vez, y nos dio dos, dos, dos ejercicios para desarrollar, y en esos,
+- **[20:35]** 120, no se alcanzan, sinceramente, algunos personas, pues que tocó dejar haciendo,
+- **[20:39]** o sea, sí, pero en un poquito más de tiempo, y a él, como, por ejemplo, como dijo
+- **[20:44]** compañero, sabe decir, después de clases, les ayudó, pero después, como dice
+- **[20:50]** no contesta, aparte, también si te veríamos, o sea, debería un poquito ser más
+- **[20:54]** consciente, el, cuando dice, después de, después de, después de si les ayudó,
+- **[20:59]** si te vería, tu nombre te va a tomar un poquito en cuenta, esa parte, y como digo,
+- **[21:03]** este es el que vamos a también si es, porque algunos, la prueba anterior, en el primer
+- **[21:07]** parcial, todos estaban diciendo que no, no alcanzaban, o si alcanzaban, o solo alcanzaron
+- **[21:12]** a hacer un ejercicio, así es, en bien, y no, que sí, bueno, voy a tratar eso de
+- **[21:18]** conversar en algún arroño que tenemos, pero ya que tenemos en el nero, a veces que
+- **[21:22]** se pueden encontrar una solución, o también voy a hablar con el, con el gestor de
+- **[21:28]** ya, o sea, lo que vamos a decir que soy este más de él como docente, no, no creo
+- **[21:33]** que sea, en igual todos los docentes, bueno, yo en mi caso como docente, pero trata de
+- **[21:37]** tratar de contestar lo que más pueden, en cuanto a requerimiento de que se hace, pero ya
+- **[21:43]** ese sistema ya como quiera el manejo de docente, entonces ahí sí, sí, se me complico
+- **[21:47]** un poco, pero voy a ver, voy a ver que más puedo hacer, con todo, voy a comerse
+- **[21:53]** con el, con el, con el, con el llamado, también, un ingeniero para ver qué, qué se
+- **[21:58]** puede hacer ya, o sea, no se ayudó a también con el sistema de desercas un poco más
+- **[22:02]** al docente ya, y que una sola una consulta, pues, en que una consulta, cómo está el tema
+- **[22:18]** de las evaluaciones finales de este, de este primer periodo, porque hemos dado ya
+- **[22:24]** dos evaluaciones parciales, pero para las finales para cuando está, por favor, y
+- **[22:29]** otro año, la primera semana, a es para la primera semana está quedando las, de
+- **[22:34]** enero, las evaluaciones semanas del primer, si, esta semana, hasta el bien, a deben dar
+- **[22:39]** por si, al dos, no, no, no, no tenemos clases, ahí, no, de yo tiene clases, tenemos un periodo
+- **[22:50]** de, desde el 10, pero se decían desde el 18, sería, ¿no? hasta enero, creo que es 4, 4 y
+- **[23:01]** entra en la clases, 4 al 8, la semana 9, ahí tenemos las pruebas finales del primer
+- **[23:12]** periodo, aunque, ok, gracias dígico, muy genial, y en fase 1 se evaluan los contenidos académicos
+- **[23:19]** acumulados y en fase 2 se evaluan el proyecto integrador, a ver, miren aquí tengo un
+- **[23:33]** requerimiento de parte de la dirección, pues, aquí nos piden que, hasta el día 11 de
+- **[23:39]** enero del 20, 26, digo de vos subilo, el informe ya de lo que esturnit, entonces, antes
+- **[23:48]** de esa fecha, porque entre la primera semana, entre el 4 al 8, como les denciones de
+- **[23:55]** 4 o 8, que va a ser el día viernes, ustedes deberían enviarme a mí y a los documentos
+- **[24:01]** con la bance, en cuanto a la parte de metodología y la parte de, de, de, de, de, marco teórico,
+- **[24:09]** eh, pues documento, bueno, si es posible lo más avanzado que te denan en cuanto a el documento,
+- **[24:16]** porque yo tengo que pasar ese documento que ustedes tienen con una bance bastante, eh, digamos,
+- **[24:26]** sobre el 60, 70% como documento para poder pasar en el turnity, porque, porque se va a ser
+- **[24:33]** un histórico de las diferentes, de las diferentes revisiones, sí, entonces, obviamente, en el
+- **[24:41]** primer informe, puede ser que ustedes arroje en un porcentaje de, de, plagio y ya, sobre el
+- **[24:47]** 10, 20% pero yo debo dejarlo plasmado, cada uno de los informes de los, creo que somos
+- **[24:52]** ustedes, tres euros pues, que eran, de los tres euros pues, en un repositorio, y,
+- **[25:01]** y, obviamente, tener que pasarse nuevamente ese documento hasta que este, menos del 10% y,
+- **[25:07]** como documento fina, entonces lo que vamos a hacer ahora, a diferencia de otros períodos
+- **[25:13]** académicos o anteriores a períodos académicos, es que se van a generar los informes y se
+- **[25:20]** van a ir acumulando, es decir, el grupo, por ejemplo, es 4, va a tener su primera revisión el
+- **[25:25]** 11, sí, en el turnity, y va a tener, por ejemplo, una, en una semana, otra, en contra
+- **[25:33]** se van, va a tener varias revisiones, pero va a quedar el histórico de cómo va a un bajando
+- **[25:37]** y el documento, antes solo se viendará a un informe, final y, obviamente, tenía a
+- **[25:43]** la revisión, pero no, no eran, almacenadas, sino que se eran revisiones y se les
+- **[25:48]** decía, tienes plagio, tienes tanto de ella, mejora o baja esto, sí, entonces quisiera
+- **[25:58]** saber cómo van en cuanto a la grupo se se avance o voy a decir, si me ayudas como resumen
+- **[26:03]** también, o alguna pregunta, claro, en fin, y no se hasta, hasta el antes de deberíamos
+- **[26:17]** tener, ya todo el documento o lo que más se puede haber el documento, hasta lo
+- **[26:24]** hace, yo debo subir a uniformo y evidencia del proyecto, ahora, si, entre más tengan es
+- **[26:32]** mejor, yo sé que tiempo es corto, porque obviamente hablamos de, de una semana de
+- **[26:38]** trabajo, en general, pero yo entiendo que ustedes igual ya han de haber avanzado, también
+- **[26:44]** algo hasta esta fecha, entonces creo que la semana del 4, 8 es importante para que van
+- **[26:51]** en el proyecto lo que más puedan, porque, porque si ustedes representan en el documento,
+- **[26:55]** lo más avanzado, voy a votar un número difícil, pero lo creo que lo pueden lo dar
+- **[27:00]** que es 80% y yo les pasos de su informe, obviamente ustedes le da mucho tiempo para seducionar
+- **[27:06]** los eventales de su programa, a veces eso de bajar el plagio es un problema realmente fuerte,
+- **[27:17]** porque es importante que ustedes deben entender que hay que tener un documento base, no
+- **[27:23]** que sea utilizado, no te dicen formatos utilizados en lo que sea un documento totalmente
+- **[27:28]** nuevo y ahí escribí todo lo que se paga, no copi mi una palabra, porque ese tool
+- **[27:34]** ni tiene bastante ardiguros, entonces en muchos casos o detenido caso de estudiante que
+- **[27:41]** tienen que volver a escribir el documento totalmente para correr ese plagio, entonces van a
+- **[27:47]** hacer doble trabajo, el mejor escribir, pueden ustedes son 4 integrantes o van el documento
+- **[27:53]** a la nube, compartan el link y él tiene ese documento en tiempo real y todos aporte, pero
+- **[27:59]** que no se copien nada, yo sé que ustedes pueden usar la Illa para esto, toda lo que
+- **[28:03]** sea, pero lea lo que la Illa explica, lo que resuma en la Illa y traten describí, resumí y
+- **[28:09]** entender lo que están agregando en su documento, ¿dabí?
+- **[28:17]** Disculpe, dice, hasta que pete, hasta el 11 y hasta que parte tenemos que tenerle, porque
+- **[28:23]** nos hemos entrado en la aplicación del cómo nos solicito.
+- **[28:28]** O sea, lo que más se pueda yo, hago referencia el marco de teorico y marco de
+- **[28:32]** biológico, ya vamos a ver la estructura para ver las comunos, nos ubicamos en eso porque
+- **[28:37]** entre más tengas el mejor para ativinmo a tu grupo, por el informe que te voy a entregar yo
+- **[28:42]** y informa, te lo voy a entregar, entonces ahí tú tendrás el más tiempo para corregir
+- **[28:46]** sus errores en cuanto a play, ya vamos a ver la estructura, ya, Dani, y aquí es una
+- **[28:54]** pequeña estructura, lo que pasa es que en el anterior, se metré, nos dieron a chibo,
+- **[28:59]** base, por ejemplo, decía la introducción, una oje y medio, digamos las conclusiones, una
+- **[29:06]** media oja, entonces nosotros con ese chibo nosotros podemos armando el proyecto y eso nos
+- **[29:12]** veiró bastante porque, a veces, decían que era muy largo nosotros, digamos, dos
+- **[29:16]** antes de dentes, o la metodología, pero en cambio con ese chibo nosotros nos podíamos
+- **[29:21]** diarias, es más, o sea, como realmente ustedes querían, que les entreguemos el proyecto,
+- **[29:26]** no sé si sabemos, de esa de mismo chibo, oye, parece que se le había entregado, es
+- **[29:32]** vignando el cuarto, yo creo que si les había dado un formato, ¿no?
+- **[29:36]** En sí, en que está incluso en el grupo de WhatsApp de las estudiantes, si les mandé
+- **[29:42]** a regresar en esto, pero ya, o con todo el miemelo aquí, me lo aquí en el chial
+- **[29:46]** para dejarlo también en el histórico, ya, por eso, gracias, gracias, y ya lo sube
+- **[29:51]** igual ya, ya hay más, alguien más de río, algo por él, por lo tanto, entre antes
+- **[30:14]** le enviemos, el documento sería mejor, no cierto, yo de hecho se puede pasar a mí, yo les
+- **[30:21]** voy generando las, lo que necesiten para su, su, su, como es, sin forma, yo les voy
+- **[30:30]** generando, sin forma, para que puedan corregir, no, no, no sé si vuelvemos, que no, que
+- **[30:34]** nada es, tenemos, no, no, no, no, no sé, vuelve a hacer, me envían, por tince, por correo, yo
+- **[30:46]** lo le reviso y le voy contestando, pero, como si este es este documento, creo que es el
+- **[30:59]** ley que tu me hablaba de la ciudad en libertad? Sí, en exacto que se me, ya, bueno, ya no
+- **[31:06]** se va a pasar también el compañero, a ver, es el estructura, después de que intervego
+- **[31:13]** como tal, entonces, es un documento que no pasa de las veinte ojas, es un documento
+- **[31:20]** pequeño, porque tiene una base o una estructura similar a un artículo, porque en algún
+- **[31:29]** momento bueno, conversamos que la idea es que estos proyectos que ustedes genera, en
+- **[31:34]** el momento se convierte a un artículo luego de aprecentar el proyecto y todo esto, ya, ya
+- **[31:44]** entonces se compone en la siguiente estructura que es la portada que eso documento como
+- **[31:50]** tal como, como esta estructura de voce lo tiene, en verdad, es decir, lo tiene, o sea,
+- **[31:54]** les queleto, digamos, así, entonces, ya resumen, bueno, voy a dejar aquí también
+- **[32:02]** esta imagen, para que no, vamos a llevar de perdiarse, está bueno, ya, el documento llene la
+- **[32:24]** portada, ya le voy a mostrar también la estructura que se les cree que si lo tienen en
+- **[32:28]** vuestra en el engel, acá el engel de tince mismo, si luego vine el resumen, que de 150 a 250
+- **[32:36]** parlados, pero el resumen, por lo general, se lo desarrolla al final de todo el proyecto,
+- **[32:41]** porque obviamente resumen, lo que ustedes debe haber generado que es una introducción,
+- **[32:48]** si vamos acá, la estructura dice, el resumen tiene una extensión de 150, 250, 250
+- **[32:59]** parladas, ya ha abordado una cintes y te podido integrador que tiene, introducción, la
+- **[33:05]** introducción siempre va de los macros, me son miscros, si lo va a hacer nivel global, luego
+- **[33:10]** lo van bajando, sin hasta que priorizan no se centra en el problema que ustedes quieren
+- **[33:16]** generar, luego plantean el objetivo, y dicen el objetivo del presidente proyecto es tal,
+- **[33:24]** el objetivo principal general, no es específico, sin hablar un poquito sobre la actualidad
+- **[33:31]** de importancia y se van a resultados o telés, y eso es lo que se tiene como resumen,
+- **[33:40]** es el estructura de resumen de un proyecto integrador, ese es lo comento que tu tienes,
+- **[33:49]** diga de mi, o tienes otro, y dice, yo una consultita, ya, de mi verdad, el número de páginas
+- **[34:15]** del documento, es incluyendo la portada y la bibliografía o eso es la parte.
+- **[34:24]** Bueno general, los 20 páginas debes ser solo del documento fuera de lo que la portada,
+- **[34:31]** de lo que es resumen, porque como tiene la base de artículo, va a arriba el título,
+- **[34:39]** o el tema, y luego va a lo que se resultado, el resumen perdón, va a la obra esclave,
+- **[34:46]** la astrap y las palabras en inglés, entonces lo toma como, sin portada.
+- **[35:00]** Gracias, señor, ya, creo que se ascrito, ya, entonces eso es el resumen, luego viene
+- **[35:11]** introducción ante sedentes, verán aquí, y algo es importante, ya, en los ante sedentes,
+- **[35:22]** es importante que ustedes para siempre estigación, vos que en proyectos o temas similar,
+- **[35:32]** bueno, y no sé, específicamente que están haciendo ustedes como, como te van a tocar
+- **[35:36]** a ir revisando de topordad, pero puede fundamentarse en proyectos artículos, trabajos que
+- **[35:44]** tengan realizados otros investigadores, y es importante, porque incluso son preguntas
+- **[35:51]** de defensa, entonces yo no puedo preguntar, bueno, ¿qué otro proyecto existe si me la
+- **[35:56]** rató y por qué tu proyecto es diferente, es mejor, y no está ya desarrollada por otra persona,
+- **[36:05]** el proyecto es una mejora algo que está planteado, entonces esa ante sedentes es importante
+- **[36:13]** describirlo, ¿no? y buscar fuentes o proyectos o artículos o otras fuentes, que era
+- **[36:21]** referencia de lo que ustedes están planteando, si me voy a entender, bueno, eso me voy a bloquear,
+- **[37:04]** hasta van de me escuchar, porque se me bloqueo el sonido, entonces hasta que parte me escucharon,
+- **[37:22]** hasta la parte que dice que hay que buscar proyectos similar, para poder reparnos a las preguntas
+- **[37:29]** de la defensa, entonces cuando plantean temas específicos, no cierto, se les hace una pregunta,
+- **[37:40]** como les mencioné, de que específica algún tema referente o una investigación que han desarrollado
+- **[37:49]** otros autores, entonces yo les ponía el ejemplo de esta explicando que, por ejemplo, el tema de seguridad,
+- **[37:54]** como el tema de seguridad desarrollado por el ingeniero, Diego, donde se analiza una empresa de
+- **[38:00]** X, y se tuvo una vulnerabilidad por el año de nuestro tema también es aplicable, porque estamos
+- **[38:05]** verificando que existía ni un problema, algo así, algo así tiene que alillar, entonces eso es
+- **[38:11]** antecedentes o premisas que justifican su problema de investigación, luego viene el problema de investigación,
+- **[38:21]** para el problema de investigación es facilito, hace en el árbol de problema, pueden causa efecto,
+- **[38:28]** y se causa efecto lo describen, se acabó, causas efectos, solo que lo hace en la manera de parraf,
+- **[38:35]** ese es el problema de investigación, el árbol de problema, lo hacen parraf, objetivo general,
+- **[38:44]** el objetivo general es el mismo tema, pero tiene que agregarle un verbo, no, infinitivo, dos específicos,
+- **[38:53]** el primer tema, el primer objetivo específico es bibliográfico, ese segundo desde campo y el tercero,
+- **[39:04]** desde, me parece que es de la propuesta, y obviamente aquí ya entre el tema de importancia y actualidad de
+- **[39:14]** el proyecto integrado, vamos a ver qué más hay por acá en cuanto a la introducción, a bueno,
+- **[39:23]** solo es una descripción general, no, incluye antecedentes principales cosas de video respondo,
+- **[39:28]** formulación de trole, más planteamiento de objetivo, no hay mayor descripción aquí, si se no me
+- **[39:34]** en un página en esa sección, mira aquí te dice cuántas páginas tú puedes agregar aquí, que son tres,
+- **[39:40]** sí, máximo, no hay más de descripción aquí, alguna pregunta en cuanto a la introducción, pues aquí,
+- **[40:20]** la división entre fondamiento teor y que me todo lo siento, bueno, aquí ya tienen que fondamental lo que es bibliografía,
+- **[40:25]** sí, igual no copiar, pegarle ninguna fuente, simplemente escribir lo que ley y luego poner la cita,
+- **[40:36]** pues verencia que tresamos a pasiete en nuestro caso, no, y luego va a la parte de metodología,
+- **[40:43]** la metodología ha sentido una distribución que es método técnica instrumento, que está por aquí,
+- **[40:50]** mira aquí se que genera una sucategoria que se llama fondamentación teorica y luego a la metodología,
+- **[41:00]** y que pasa en la metodología, fundamentalmente se en teorica es todo lo que es teoría, lo hay más, y metodología
+- **[41:06]** se explica en tres pasos, en foque y tipo de investigación, metodó técnicas instrumentos de investigación,
+- **[41:12]** y población inmuestra, sino adilográfica, no aplicable o nepres, tienen que calcular la población,
+- **[41:19]** y la población y se decían, tener que tecular la muestra con la forma, sí, en todos los casos pueden tener
+- **[41:30]** su quítulos para distinguir en el texto, ya son nuestro la más parte de la estructura, pero la metodología
+- **[41:36]** ya tiene una estructura que imagino que ustedes incluso la llala viene desarrollando de todos los peitos
+- **[41:42]** a todas porque este formato no ha cambiado, creo que uno o dos años atrás, entonces no ha cambiado igual
+- **[41:48]** la hora, tiene el mismo enfoque, y a parte es estructura también se la usa para artículo,
+- **[41:54]** yo es el tipo de proyectos, sí, alguna pregunta hasta aquí, otra pregunta en general,
+- **[42:14]** los entregables son el PDF, el Word y obviamente todo, todo lo que es del proyecto en
+- **[42:27]** hacerlo, ya, yo siempre recomiendo que para un proyecto interno, usted tenga el PDF que
+- **[42:32]** contiene en quidad de 20 hojas, ese proyecto me monta en un cierto, pero ustedes deberían tener
+- **[42:48]** lo mejor, disculpe, se le dejo de escuchar, ya me cambia, sí, correcto, ya ver, ahí,
+- **[45:05]** eso en cambio, el PDF confirma a otra vez por favor, sí, en general el PDF, ahora sí,
+- **[45:19]** gracias, ya entonces, íbamos revisando lo que era la, me explote hace toda la verdad,
+- **[45:33]** Felipe también que te estaba pensando en el PDF, sí, era los entregables que decía el PDF de 20 hojas,
+- **[45:39]** ya el PDF tiene 20 hojas, a parte tiene que tener, ustedes es un repositorio, una carpeta
+- **[45:46]** donde tengan la aplicación como tal que van a utilizar, documentos que se estudió
+- **[45:52]** documentos únicos como PDF y de meterle a nezos, recuerdan que con la investigación a nezos,
+- **[45:59]** es todo lo que valide que es su trabajo, se hizo, se desarrolló, entonces, bueno, aquí no es
+- **[46:07]** específica, ¿no? Lo necesarios, y, David, de repente, seleccionada para completar los análisis
+- **[46:14]** de mostraciones de partes específicas de un proyecto en particular de la sección resultados,
+- **[46:19]** ¿por qué? Porque obviamente eso es lo que ustedes desarrollan como producto, entonces referencia
+- **[46:25]** resultados es un producto que es su software, entonces, en la que irá almacenando todas
+- **[46:31]** información, sí, pero debe entender que este documento de proyecto integrador es un único documento
+- **[46:37]** de 20 hojas, a parte por la ganexo 1, a nexos 2, a la nexos 3, la carpeta cumplemida, aplicación,
+- **[46:47]** en algún momento yo les voy a pedir esa carpeta, le voy a decir, suban a este repositorio
+- **[46:55]** y un grupo 1 y tenás que subir todo eso, por eso todo se va a tener como a nexos,
+- **[47:01]** a nexos 1, por ejemplo, fotografía de implementación, fotografía de capacitación,
+- **[47:07]** fichas, fichas de investigación, hicieron en cuestas la encuesta, la tabulación, aquellas
+- **[47:14]** factos que ustedes lo hacen, pero que no se plasman en el documento o en el artículo
+- **[47:19]** del proyecto, porque no se tiene tantas hojas, como para la plataforma, por ejemplo,
+- **[47:24]** a veces hacen en cuestas de 30 preguntas, y ahora, tabulares a esas preguntas, de acuerdo
+- **[47:31]** a la estructura, a una estructura de cuada es poner la gráfica, es poner una descripción,
+- **[47:40]** y si coloca, estuvo una gráfica, una estreita de 25 preguntas, te vas a tomar unas dos
+- **[47:46]** tres hojas, entonces como no se pueden tener la querirse a la parte de la nexos, fotos de que,
+- **[47:55]** por ejemplo, fiste a la presa, visitaste, te hiciste una entrevista con el loño de la empresa,
+- **[48:01]** en implementación, fotos, todas sus anexos, porque en la defensa de esos proyectos, yo les puedo decir
+- **[48:08]** a ver, felipe, por favor, demuestra que tu grupo hizo la implementación, porque, por ejemplo,
+- **[48:13]** se pueden tener como objetivo, principalmente para que se implementaron un soldo para mejorar
+- **[48:18]** el sistema de calificaciones en el colegio X de huella, y yo te digo a ver, por favor, demuestra
+- **[48:25]** que tú te utilizaste con el director del colegio, o por favor, demuestra, que tú hiciste
+- **[48:33]** implementación, o que no pueden sólo decir si no tienen que demostrar ciertas cosas,
+- **[48:41]** entonces eso tiene que ir agregando como anexos, me diste a claro hasta ahí, sí, y yo
+- **[48:52]** muchas gracias.
+- **[48:53]** Bueno, bueno, no hay que decir una pregunta, tenía un asunto con la población, y mi población
+- **[49:01]** que todos son como 49 personas, tendré que hacerlo en su totalidad para lo que es como
+- **[49:08]** decir la muestra?
+- **[49:09]** No, no vamos a hacer, es la población estatal, es que tienes que encuestrar los 49 personas,
+- **[49:15]** y yo me enseñé de suscribirse, describirse abajo y dices para la investigación, no
+- **[49:23]** sé que el colegio muestra porque no excede, porque la población excede, el síén, individuo
+- **[49:30]** o encuestados, por tanto se utiliza total de la población, es así lo describirse, así como
+- **[49:36]** te digo.
+- **[49:37]** Sí, porque no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no, no.
+- **[49:45]** Tapio, tiene mucho gracias!
+- **[49:46]** Exipdos 50 si aplicas muestra!
+- **[49:48]** Ajá, sigo que en un noroc flav olduğu, y como, dos a meses dices, igual tenemos una población
+- **[49:54]** inflera en no recordo de affirmo como era de ese dos de veces.
+- **[49:59]** án es mucho de más kimchi.
+- **[50:00]** De hecho, gracia del des, hecho, yo ya quisiera ver tus documentos como.
+- **[50:07]** ¿Cómo te지?
+- **[50:08]** ¿Cómo se te飛ió y verificando?
+- **[50:09]** Yo sé que se aumenta la tiempo y Lessen por ejemplo, ¿ y lois presentas tu documento,
+- **[50:14]** un partido y lo moviendo. Idales algunas observaciones en estas clases que
+- **[50:19]** viene. O sea, yo ya de hoy, bueno, yo he traído un tema de
+- **[50:23]** tiempo, pero desde la próxima tectoría, yo ya quisiera que ustedes me
+- **[50:27]** indiquen el documento que cogió ustedes compartan y yo le. Y de sí,
+- **[50:32]** mira, aquí te falta esto, esto, esto, ustedes compartir preguntas. Entonces,
+- **[50:36]** yo sé que son muchos grupos, pero bueno, en cuanto a tectorías, tampoco es que me
+- **[50:43]** existe en todos los grupos como tal. Entonces, creo yo que sí, en una
+- **[50:49]** tectoría siguiente, yo ya revisó unos 5, 6 grupos fuera de los que me vayan
+- **[50:54]** enviando fuera de la tectoría, digamos así. Entonces, eso es bastante
+- **[51:00]** también considerable y creo que vamos a avanzar de buena manera, que tienen
+- **[51:06]** los resultados presentación y análisis de resultados alcanzados mediante
+- **[51:11]** los distintos procedimientos investigativos, empleados y la explicación
+- **[51:16]** de la selección, integración de contenidos fundamentales por asignatura.
+- **[51:20]** No se olvide, le piquen que el integrador trata de integrar todos los
+- **[51:26]** contenidos todas las asignaturas y yo ya les pensió de la clases anterior
+- **[51:30]** que ustedes me preguntaron, ¿y cómo integró todas las materias? Pues toma el
+- **[51:35]** sí, la bó, haga un deslose de los contenidos académicos y vea que tema
+- **[51:41]** se vincula a su proyecto integrador. Entonces, cuando usted diga, en qué
+- **[51:48]** me sirvió la materia de seguridad informática, por ejemplo, me sirvió para
+- **[51:55]** tal aspecto de seguridad de acuerdo con el sí, la bócone, los temas que se
+- **[52:01]** tapan ahí, y lo aplicé acá. Me sí, la bócone, varios temas, y yo sé, estoy seguro
+- **[52:09]** que alguno de esos temas, eso, aproximadamente el sí, sí, temas, pueden ustedes
+- **[52:16]** aplicar los o podido retirar, que topen uno, dos, y a esa aplicable con, con lo
+- **[52:22]** que aprende en la materia, se me va a entender, ¿verdad? Y luego de esto ya van a
+- **[52:31]** es conclusión, que son aspectos, ha sido la referencia, los resultados, lo que se
+- **[52:36]** podría mejorar a otros autores, como se pueden vincular, te van a decir, bueno,
+- **[52:45]** la referencia, eso sí, creo que ustedes no saben, así, no, pero la referencia
+- **[52:48]** es, son de 15 a 20, cuando sé, cuando se considera aquí referencia de
+- **[52:55]** gráficas, es que fueron citados en el documento en el fondamento teorco, sólo se
+- **[53:01]** inserta como referencia de bibliográficas, las que fueron referenciadas en el
+- **[53:06]** fondamento teorico, si yo tengo acá, 15 citas, en el fondamento teorico acá, yo
+- **[53:13]** veo 15 citas, no pueden aparecer aquí 20 referencias en el fondamento teorico,
+- **[53:19]** voy a aparecer con 10, deben ser 15, 15, 20, estamos hasta ahí, y tengo 5
+- **[53:41]** minutos para trabajar con ustedes, no sé si tienen preguntas o algo que
+- **[53:46]** pueda dirección antes, no sé cuándo o si alguien de ustedes ya tiene,
+- **[53:53]** cuando yo no tengo problema aquí, igualen bien los documentos, conforme
+- **[53:57]** voy a llamar andando, me escriben por tens en un bien en el documento, me
+- **[54:00]** deja en el documento y me dicen por favor, revise, me algo, yo les me
+- **[54:05]** bien engoo y yo les pueden ver con alguna observación, algo, para ir
+- **[54:09]** haciendo en el transcurso de la semana, porque la idea es que del 4 el 8
+- **[54:13]** ustedes lo puedan hacer, uno es otra gente vamos a igual en un periodo de
+- **[54:19]** vacaciones, en el 16, en el arte, pero igual yo no tengo problema en
+- **[54:24]** ayudales en esos días, que es, digamos, del 17, en la
+- **[54:30]** línea delante, en que ustedes me dejen a documento, eso sí, me dejen a
+- **[54:33]** el documento en Teams en Word, y yo le revise y le voy pasando, ya no
+- **[54:37]** me pidan, que por ejemplo de también hoy y que les pase ese mismo
+- **[54:41]** rato, porque yo también tengo opociones, pero yo voy a tratar de ir
+- **[54:44]** les contestando en la brevera de casa, entonces la idea es, me pasé
+- **[54:50]** en el documento en Word y verificando ya la es una retrelementación
+- **[54:53]** rápida, o algo rápido, o preguntas que ustedes tengan, me las van
+- **[54:57]** dejando en ti, espero, yo quiero que próximos martes ya ver los
+- **[55:01]** documentos, ojalá se tenta 80% de avance y poder generar esa
+- **[55:08]** es informe que me piden a mí para el lancer y que todos tengan,
+- **[55:12]** ustedes son bastantes estudiantes, donde lo mismo trabajar como
+- **[55:14]** ustedes, que son 14 grupos o 13 grupos, a trabajar cuando un
+- **[55:18]** curso que existen 5 grupos, que se lo hace en seguida,
+- **[55:23]** y obviamente sus temas son un tema de niveles supríos, porque son
+- **[55:27]** séquimos ya estaban próximos a Greza, que a un nivel inferior
+- **[55:32]** realmente que son temas más sencillos que se pueden analizar
+- **[55:35]** de otro, con otro contexto, sí, entonces sí, ni que ustedes también
+- **[55:38]** entender todo esto, y la idea es que por una parte es mejor
+- **[55:44]** que se trabaje así, no, porque no hemos hasta presionado la última semana
+- **[55:47]** como ocurrido antes, o bueno, otros cursos o otros casos,
+- **[55:53]** donde la última semana se quieras hacer el proyecto 2, en su
+- **[55:58]** talidad, y eso es un problema, otros casos, por ejemplo,
+- **[56:01]** donde hay estén antes que no participan, creo que aquí tenían
+- **[56:06]** nosotros grupos que estaban con ese problema, pero creo que ya lo
+- **[56:09]** pudieron solventar, porque ya he tenido ese tipo de incamimientos.
+- **[56:13]** Entonces, todo eso que se quisiera que se voy a solventando y
+- **[56:20]** tratar de evitar que existen y esas problemas, al finalizar el
+- **[56:25]** el periodo de académico, ya, no sé si alguna pregunta o algo, no,
+- **[57:03]** tal puedo bien, ok, yo voy a revisar igual la quitos o notos que tengo
+- **[57:09]** y le voy a ver aquí, es que desea la dejada o ya no formato,
+- **[57:26]** pero voy aquí a subir
+- **[57:32]** y en esa sección de acá, aquí, voy a crear una carpeta ahorita
+- **[57:38]** y le voy a subir información y una carpeta, y aquí le voy a poner
+- **[57:45]** chicos, es difícil, no voy a poner los tipos de formato y ya,
+- **[57:57]** y en esa carpeta voy a tratar de colocar información para que ustedes
+- **[58:01]** revisan ya y voy a colocar igual lo que tiene también el compañero,
+- **[58:05]** yo creo que yo les había pasado por otro medio y voy a poner la
+- **[58:08]** carpeta para que pueda revisar ya, y a lo voy a hacer eso entre
+- **[58:13]** mañan, mañan al desalo y les subo ya, y al confirmó el
+- **[58:16]** tiempo para que pueda revisar, entonces ustedes entran aquí en
+- **[58:19]** publicaciones de tutorial, se van a compartir,
+- **[58:22]** van a ver en la carpeta que está aquí, que va a decir formatos
+- **[58:26]** y archivos y podrán revisar todo lo que tenga en cuanto
+- **[58:29]** a prohibir interno, ya, bien, vamos hasta aquí,
+- **[58:36]** a que ahora está aquí un íquamente por un día de hoy,
+- **[58:38]** cualquier novedad por favor me avisan ya,
+- **[58:41]** si la tiene en preguntas ya pueden desclamar y te hace que tenemos una
+- **[58:43]** buena noche.
+- **[58:52]** Disculpiencia una consulta, mañan al brío, me habría toda la
+- **[58:55]** tutoria que mencionó el inicio.
+- **[58:58]** Y ya he conversado donde me para ver cómo haces,
+- **[59:01]** voy a decir que ustedes tienen también la disponibilidad,
+- **[59:03]** porque no sé si ustedes pueden, y tengan en vez
+- **[59:06]** yo no tengo a mismo la actividad también. En todo caso,
+- **[59:09]** David, si tú quieres presentar igual al documento en vía,
+- **[59:12]** sí, para seguir yo revisando, si es que tienes alguna
+- **[59:14]** vance de lo comento.
+- **[59:16]** Aquí, bueno, también puedo decir yo que estoy revisando los
+- **[59:19]** como compensación a la verdad que no tuvimos la clase anterior,
+- **[59:22]** pero voy a revisar los proyectos en estos días, en ese
+- **[59:25]** transcurso.
+- **[59:27]** ¿O sea, podríamos que hacernos el programa?
+- **[59:32]** Hoy lo que podríamos hacer es,
+- **[59:34]** sino que tiene que ser sin comunidad de trabajar en el
+- **[59:36]** próximo mart, no sé, bueno,
+- **[59:37]** eso podríamos conversar, yo no tengo problema en hacer
+- **[59:40]** lo que lo hicimos más de mano,
+- **[59:41]** el otro mart es y vieron un documento vance,
+- **[59:44]** yo no tengo problema en hacerlo,
+- **[59:46]** también depende de que ustedes puedan,
+- **[59:52]** entonces ya estamos conversando con,
+- **[59:55]** con de me para ver cómo hacesmos con este tema.

@@ -1,0 +1,2374 @@
+# Transcripción: Semana_8_Instrucciones_para_autores_en_revistas_indexadas-20261214_183014-Grabaci_n_de_la_reuni_n
+
+- **Duración:** 121.0 min
+
+---
+
+- **[00:01]** sesión de clase, esta sesión número 8 de clases de hoy 14 de diciembre, es la última sesión de clase
+- **[00:11]** con respecto a lo que tiene que ver la construcción de documentos científicos, efectivamente
+- **[00:18]** como estaba conversadas en los minutos y ya están calificados los trabajos hasta la semana 7 en el blavo
+- **[00:26]** y también está su vida en el sistema en la nota. Sin embargo, al inicio voy a dar un espacio para que puedan
+- **[00:33]** formular o plantear inquietudes, sugerencias y reclamos también porque no acerca de la nota que se les ha otorgado.
+- **[00:46]** Sin embargo, no olvidar que estos trabajos fueron realizados de manera grupal y de hecho ustedes mismo me confirmaron al inicio
+- **[00:55]** de esta fase, de esta fase o uno, que están conformados por grupos por equipos y que tienen un tema entre todo,
+- **[01:07]** con el cual todos están trabajando sobre ese tema, todos los integrantes de ese equipo.
+- **[01:13]** Por tanto hubieron casos, hubieron novedades en los que los trabajos que se subieron pues no eran iguales entre todo el grupo,
+- **[01:23]** otros no subieron otros, pues subieron otro diferente, es decir, hubieron varias situaciones ahí,
+- **[01:34]** que valría la pena conversarlos en unos minutos antes de proseguir con el tema de hoy, que ya es de cara final
+- **[01:44]** a la cinaatura y por supuesto a lo que tiene que ver con la escritura de un artículo científico.
+- **[01:51]** Entonces, empezamos esta sesión de clases realizando el indice de esta reencesión.
+- **[02:03]** Hoy o tema es instrucciones para autores en revistas indexadas, es decir, lo que vamos a explicar hoy es cómo acceder a una revista.
+- **[02:16]** Como saber que esa revista está corda al artículo que acabo de publicar, y cómo descargar el formato,
+- **[02:26]** descargar el formato sobre el cual yo voy a plasmar mi informe o mi borrador de artículo que ahora,
+- **[02:36]** pues en su mayoría lo entregaron todos, no así algunos.
+- **[02:41]** Entonces, cómo descargar ese formato, cómo llenarlo a la revista, lo suben al formato,
+- **[02:49]** en borrón, latex, entonces hay que ver qué nos pide la revista que nos convenga publicar.
+- **[02:57]** ¿De acuerdo? Porque aquí sí, la revista, que es indexada, que se liga, lo va a elegir el grupo,
+- **[03:04]** nadie le va a imponer que publicen esa revista.
+- **[03:08]** Con lo general, pues se opta por revistas que son de publicación gratuita, es decir, que usted no tenga que pagar
+- **[03:18]** para que le publicen el artículo.
+- **[03:20]** Sin embargo, también existen revistas que le pide en un valor por reviciones de editor o de edición,
+- **[03:30]** porque se haya algunos artículos que llegan a la revista,
+- **[03:34]** si hay que cambiar de ser formato, porque en este formato hay que corregir falta de artículo
+- **[03:40]** afía, es decir, cuestiones de forma, entonces la revista suelen cobrar por hacer ese proceso.
+- **[03:46]** Entonces, todo dependen o todo depende de la revista que lijamos,
+- **[03:52]** según qué, según el tema que tiene, según el tema, en este caso del proyecto integrador
+- **[03:59]** que ustedes están manejadas.
+- **[04:01]** Y eso conforma ya parte del proceso de revisión, el proceso de revisión y envió de artículo
+- **[04:09]** de la artículo científico.
+- **[04:11]** No olvidar también que hoy está planificado según el silabo, la evaluación parcial,
+- **[04:19]** la evaluación de este segundo parcial, es implica que al término de esta sesión de clase
+- **[04:24]** se puede se habilitará en el bladboard, el link para que puedan inglesar y rendir la evaluación
+- **[04:34]** que corresponde a este segundo parcial.
+- **[04:39]** Bueno, entonces nos vamos con el índice de esta clase hasta tanto agradezco a quienes ya
+- **[04:45]** se conectaron a esta última sesión de clases de agradecería a humas
+- **[04:52]** y que me puedan ayudar encendiendo sus cámaras en la medida de lo posible,
+- **[04:58]** por favor, gracias a David, Jefferson, Mateo, Anthony, que nos acompañan ya en esta sesión de clase
+- **[05:05]** por favor, si nos pueden ayudar encendiendo las cámaras.
+- **[05:12]** Bueno, y como decía, hablaremos de información general de la clase,
+- **[05:19]** toparemos en este tema las notas asignadas ya en el trabajo de la semana siete,
+- **[05:28]** donde ya cada grupo, cada grupo porque así fue declarado inicialmente por ustedes,
+- **[05:36]** cada grupo entregó ya un borrador, un borrador, un bosquejo,
+- **[05:42]** de cómo va a quedar sortículo científico y en algunos de los casos pues lo hicieron muy bien,
+- **[05:48]** lo hicieron muy bien, en otros hay que mejorar, en otros hay que mejorar.
+- **[05:54]** Entonces, vale, gracias Mateo, por en la cámara,
+- **[06:00]** espero que los demás compañeros también nos puedan ayudar.
+- **[06:04]** Entonces, vamos a dar el índice de espacio, luego pasaremos hablar de lo que son objetivos
+- **[06:09]** y resultados de aprendizaje de esta sesión de clase.
+- **[06:13]** Hablaremos ya en detamente lo que son instrucciones para autores en revistas indexadas
+- **[06:18]** y así al final, haremos ya una parte práctica,
+- **[06:21]** ingresaremos una revista de la faremos en formato
+- **[06:24]** y intentaremos a complar el borrador que tienen ya ustedes
+- **[06:30]** a el formato de esta revista para hacer enviar.
+- **[06:35]** Sobre esto, va a ir la tarea o la tarea autónoma o la actividad semanal.
+- **[06:43]** Es decir, que ya una vez que los grupos tienen su borrador del artículo,
+- **[06:48]** nada más faltaría ponerle un formato.
+- **[06:51]** Y listo, ahí, estaremos terminando esta parte de la, de la sin natura.
+- **[06:57]** Finalmente cerramos con conclusiones de este tema y cierre de la misma.
+- **[07:05]** Y antes de entrar al objetivo de aprendizaje, entonces destino unos minutos
+- **[07:10]** para hablar sobre las notas que están ya en el sistema tanto del blackboard
+- **[07:16]** en la plataforma del blackboard como en el sistema de notas
+- **[07:19]** se ha consignado ya a los promedios de esta evaluación frecuente 2.
+- **[07:25]** Entonces, por favor, si me gustaría que recoger aquí las inquietudes o novedades.
+- **[07:31]** Me pedía la palabra hacia un momento de vida.
+- **[07:36]** Sí, ingeniera. En mi caso, me he salido que nos pusimos al punto 5 porque
+- **[07:43]** tienen que estar dando un poco más la cantidad de referencias,
+- **[07:48]** pero como no sabíamos bien el límite, los amos como referencia
+- **[07:52]** a lo del pay y son 15.000.
+- **[07:57]** Alrededor de 15, son las referencias.
+- **[08:00]** Por eso, tenemos 16.
+- **[08:03]** Ya, David, esta, esta inquietud que me consulta sobre,
+- **[08:10]** es para todo el grupo, o sea, está hablando usted por todo el grupo.
+- **[08:14]** Sí, ingeniera, David Macca, Alini Drogo y Joe Cadendra.
+- **[08:21]** Ya, sí, el grupo sí le tengo aquí anotados.
+- **[08:25]** Vaca, usted va a ca solita, sí, David va a ca solita,
+- **[08:32]** cadena, pineda, y drogo gomis.
+- **[08:36]** Sí, ya.
+- **[08:39]** Ya les corrigo la nota al término de la sesión de clase.
+- **[08:47]** Muchísimas gracias a seguir.
+- **[08:52]** Alguien más, levantó la mano,
+- **[08:58]** mi Fernando Fernando Raúl.
+- **[09:00]** No les pechamos Fernando.
+- **[09:13]** Ahí, entonces da ingeniera, cuando he dicho,
+- **[09:15]** le comentaba, en una tarea, revisé yo en la,
+- **[09:19]** en la plataforma que tengo 0 y otro de mis compañeros del grupo 9
+- **[09:23]** tienen otra tarea 0.
+- **[09:25]** Entonces, no sé cómo podríamos hacer,
+- **[09:27]** para ver qué nos ayudó, porque nosotros hicimos hecho las tarea,
+- **[09:30]** pero no sabemos por qué en esa tarea, no sé,
+- **[09:32]** si sé que doy en borradoro que sucedió,
+- **[09:36]** que no sé qué no aparece y tenemos 0.
+- **[09:40]** ¿En qué semana, qué actividad?
+- **[09:44]** Dejen de ver si, dejen de ver de un ratito,
+- **[09:48]** aquí tengo yo.
+- **[09:50]** No, no, no, no, no, no.
+- **[09:59]** No se mana.
+- **[10:02]** En las semanas 6 es mi caso y de mi compañero me notifico.
+- **[10:07]** Dejen de ver.
+- **[10:09]** Bueno, hablamos de su caso primero, hablamos de su caso.
+- **[10:14]** Este, a ver, Fernando Raúl Castro dice usted que tiene 0.
+- **[10:20]** Sí, y yo he estado pendiente de las tarea,
+- **[10:23]** pero no sé por qué en esa tengo 0.
+- **[10:25]** No sé si sé qué me quedó como en algún caso,
+- **[10:27]** como a otra ingeniera, no le apuesta enviar,
+- **[10:30]** si no se me quedaría quedada en borradoro.
+- **[10:33]** No sé si es del mismo caso que sucedió,
+- **[10:35]** porque si he estado pendiente de todas las tarea
+- **[10:37]** tanto grupables como individuales.
+- **[10:39]** Ya tendríamos Fernando que ingresará la plataforma
+- **[10:43]** y revisáles su caso, le parece el minuto
+- **[10:46]** al, a los últimos minutos de la clase,
+- **[10:48]** hacemos esa situación para ahora mismo
+- **[10:51]** proseguir con otras inquietudes.
+- **[10:53]** Por favor, lo que sí me haga acuerdo
+- **[10:55]** Fernando para al final entrar a la plataforma y revisáles.
+- **[10:59]** No lo hice, señora, me le hago.
+- **[11:01]** Perfecto, gracias.
+- **[11:03]** ¿Alguien más?
+- **[11:11]** ¿Alguien tú con las notas?
+- **[11:13]** Sí, bueno, no es igual.
+- **[11:15]** Mi tema también es, por ejemplo,
+- **[11:17]** hicimos de trabajo en grupo,
+- **[11:19]** pero no le, no sé, no, no al cancha cargale,
+- **[11:22]** pero mi compañero es tan, en el que haces algo,
+- **[11:24]** mi compañero es tanto a todos los nombres.
+- **[11:26]** Pues mergoma, no.
+- **[11:28]** Ya el Grupo.
+- **[11:29]** O sea,
+- **[11:30]** perdón que la interrompa o sea,
+- **[11:33]** si lo que pasa es que es incluso
+- **[11:35]** usted observa el video grabado
+- **[11:37]** y también las instrucciones dice que todos
+- **[11:40]** deben de sumir el mismo trabajo,
+- **[11:42]** todos los integrantes del Grupo.
+- **[11:49]** Si ahí usted me puede justificar
+- **[11:51]** que tuvo un impedimento
+- **[11:54]** a una situación de fuerza mayor
+- **[11:56]** que no le permitió subir el trabajo,
+- **[11:59]** pues yo le puedo justificar.
+- **[12:01]** Pero caso contrario,
+- **[12:03]** era parte de las instrucciones
+- **[12:06]** que todos suban el trabajo,
+- **[12:08]** si no,
+- **[12:09]** y desde el inicio dice dicho,
+- **[12:11]** más está con que uno suba,
+- **[12:12]** ya se califica para todos,
+- **[12:14]** no, en esta ocasión,
+- **[12:15]** y reiteradas veces,
+- **[12:17]** pedí y se puso a la instrucción
+- **[12:19]** de que todos deben subir
+- **[12:21]** el trabajo.
+- **[12:23]** Si sea el mismo trabajo,
+- **[12:24]** todos tienen que subir
+- **[12:25]** para que en el blago,
+- **[12:27]** con, bueno,
+- **[12:28]** en mi caso, en mi caso,
+- **[12:29]** a lo mejor es notas inatores distinto,
+- **[12:31]** pero en mi caso,
+- **[12:32]** todo en el blago,
+- **[12:34]** con usted que todos entrega su trabajo.
+- **[12:37]** Por eso incluso,
+- **[12:38]** no tomen cuenta el porcentaje
+- **[12:40]** de similitud de,
+- **[12:42]** de tour ni tiempo
+- **[12:44]** para que no,
+- **[12:45]** es un no influye en la nota
+- **[12:47]** que obviamente,
+- **[12:48]** casi todos salen con
+- **[12:51]** 90 o 80% de similitud
+- **[12:53]** de esa situación no tomada
+- **[12:55]** en cuenta por el mismo hecho
+- **[12:57]** de que sea,
+- **[12:58]** que suben el mismo trabajo
+- **[13:01]** varios grupos,
+- **[13:02]** entonces no hay penalidades
+- **[13:04]** por esa situación,
+- **[13:06]** pero sí la instrucción estaba de que
+- **[13:08]** todos suban el trabajo.
+- **[13:10]** No sé si vuelve
+- **[13:21]** tiene algo más que cotar.
+- **[13:24]** No hay que porque ese es
+- **[13:26]** de grieber de hiermo,
+- **[13:27]** cheque no,
+- **[13:28]** si tú dependientes,
+- **[13:30]** pero no,
+- **[13:31]** como estaba haciendo otras cosas
+- **[13:32]** del taut,
+- **[13:33]** pero el de,
+- **[13:34]** de programación,
+- **[13:35]** no,
+- **[13:36]** no,
+- **[13:37]** me olvidado cargar
+- **[13:38]** y a cuando el reviso
+- **[13:39]** y a en realidad paso a la hora.
+- **[13:41]** Claro,
+- **[13:42]** yo les habilite hasta hier
+- **[13:44]** de 50 y 9 de la noche.
+- **[13:46]** Si me presenta algo
+- **[13:51]** positificativo,
+- **[13:52]** le puedo calificar
+- **[13:55]** muy bien.
+- **[13:57]** Ok, y yo,
+- **[13:58]** muchas gracias,
+- **[13:59]** y a ver.
+- **[14:01]** En esto,
+- **[14:03]** alguien más,
+- **[14:10]** tampoco están todos conectados.
+- **[14:12]** Bueno,
+- **[14:14]** entonces,
+- **[14:15]** hacia el final,
+- **[14:16]** por favor,
+- **[14:17]** solo me quedaría
+- **[14:18]** confirmando el rago
+- **[14:19]** para revisar la plataforma
+- **[14:21]** que es lo que ha pasado
+- **[14:22]** en realidad.
+- **[14:24]** Listo,
+- **[14:25]** vamos,
+- **[14:26]** entonces,
+- **[14:27]** con el objetivo de
+- **[14:28]** esta,
+- **[14:29]** de esta sesión de clase,
+- **[14:31]** menciona el
+- **[14:32]** revisar las instrucciones
+- **[14:34]** para autores.
+- **[14:35]** Eso es lo que vamos
+- **[14:36]** a hacer hoy.
+- **[14:37]** Ya en la parte práctica
+- **[14:38]** al final,
+- **[14:39]** el revista sin dexadas
+- **[14:41]** y el proceso
+- **[14:42]** de envío de un artículo científico
+- **[14:44]** especialmente en el área de ingeniería
+- **[14:46]** de software.
+- **[14:47]** Hay veces que,
+- **[14:48]** por la temática
+- **[14:50]** que estamos
+- **[14:51]** llegando,
+- **[14:52]** puede ser una revista
+- **[14:53]** de ingeniería en general,
+- **[14:55]** como puede ser una revista
+- **[14:56]** multidisciplinar.
+- **[14:58]** ¿Sí?
+- **[15:00]** Y a lo mejor una
+- **[15:03]** revista específica
+- **[15:04]** de ingeniería de software
+- **[15:05]** no haga falta o no
+- **[15:07]** no sea necesario.
+- **[15:08]** Va a depender
+- **[15:09]** de cómo se escribió
+- **[15:10]** el artículo, no?
+- **[15:12]** mediante
+- **[15:13]** la revisión de su estructura
+- **[15:14]** y formato
+- **[15:15]** utilizando la presentación
+- **[15:17]** multimedia y herramientas
+- **[15:18]** de 2 y 3.0
+- **[15:20]** para el fortalecimiento
+- **[15:22]** de las competencias
+- **[15:24]** en redacción científica.
+- **[15:28]** Como resultado de aprendizaje
+- **[15:30]** pues arredacta
+- **[15:31]** un artículo científico
+- **[15:33]** utilizando un estilo adecuado
+- **[15:35]** en el área de conocimiento
+- **[15:37]** de su trabajo de investigación
+- **[15:39]** en este caso
+- **[15:40]** en ingeniería de software.
+- **[15:44]** Vamos entonces
+- **[15:45]** con las preguntas de activación
+- **[15:47]** o de iniciar esta sesión
+- **[15:49]** y vamos a recordar
+- **[15:50]** un artículo científico
+- **[15:53]** en ingeniería de software
+- **[15:55]** y cuál es la función
+- **[15:57]** de cada una
+- **[15:58]** por favor si nos ayudas
+- **[16:00]** recordando esta primera
+- **[16:01]** pregunta
+- **[16:02]** de vida vaca.
+- **[16:05]** ¿Qué es alguien?
+- **[16:08]** Recordar
+- **[16:10]** qué es la función de
+- **[16:11]** contener un artículo científico
+- **[16:13]** de ingeniería de software
+- **[16:14]** y cuál es la función de cada uno.
+- **[16:16]** Tiene que tener
+- **[16:17]** a ver introducción
+- **[16:19]** con accidentes
+- **[16:23]** en los objetivos
+- **[16:27]** metodología
+- **[16:31]** tenía que tener
+- **[16:33]** marcoteónico
+- **[16:34]** resultados
+- **[16:36]** conclusión
+- **[16:38]** resultados después
+- **[16:40]** era
+- **[16:41]** no conclusiones
+- **[16:43]** discusión
+- **[16:45]** en la disimientos referencias
+- **[16:47]** y anexos.
+- **[16:49]** Y anexos
+- **[16:51]** y me puedo explicar
+- **[16:52]** de mí
+- **[16:53]** para que sirve
+- **[16:54]** la sección de metodología.
+- **[16:56]** En metodología
+- **[16:57]** se especificaba
+- **[16:59]** todo lo importante
+- **[17:00]** lo que influyen
+- **[17:01]** los investigaciones
+- **[17:04]** pasadas
+- **[17:05]** que han influido
+- **[17:07]** en la investigación
+- **[17:09]** actual
+- **[17:10]** tanto
+- **[17:11]** de los temas principales
+- **[17:13]** junto
+- **[17:15]** y eso es una aplicativa
+- **[17:17]** móvil
+- **[17:20]** para una gestión académica
+- **[17:23]** como han llevado
+- **[17:24]** gestiones académicas
+- **[17:26]** a conditiones
+- **[17:28]** de mi castor
+- **[17:37]** y como les estamos llevando
+- **[17:40]** nosotros
+- **[17:42]** donde hacía que me todo lo que utilizamos, por ejemplo, en lo que es de esa
+- **[17:45]** porque eso algo es clon, cascar a todo eso, el enfoque si es cuantitativo,
+- **[17:51]** cuantitativo o cuantitualitativo, también las técnicas empleadas, eso
+- **[18:00]** me acuerdos.
+- **[18:01]** Perfecto, ahí si estamos correcto, David, muchas gracias, la intervención.
+- **[18:06]** Analicemos ahora qué diferencia es existen en derredactar un artículo.
+- **[18:12]** Y prepararlo para una revista científica, habrá alguna diferencia, no la habrá
+- **[18:18]** yo empiezo redactar y con esa redacción se queda hasta que se publica el artículo
+- **[18:24]** que opinas por favor, efernando, Fernando Raoul.
+- **[18:35]** Entonces, la primera me dijo, ¿no?
+- **[18:37]** De la segunda.
+- **[18:39]** Y definirse en redactar un artículo de prepararlo para una revista científica.
+- **[18:45]** Yo creo que la diferencia, la dica en el tema de que ya para una revista científica
+- **[18:52]** tiene que ser, tener cumplir ciertos pasos, no que ustedes nos da inventar indicando
+- **[18:59]** en esta en estas clases para que el artículo pueda ser aceptado y cumplir las normas
+- **[19:05]** para que la revista lo pueda aceptar, mientras que el edactar un artículo
+- **[19:09]** podríamos hacer de forma libre, corto, largos y cumplir muchas normas y encaviendo
+- **[19:15]** el artículo científico, si tenemos que cumplir las normas que ustedes nos indican
+- **[19:20]** en clases todo este tiempo.
+- **[19:22]** Sí, es correcto Fernando, gracias a la intervención de hecho, por la diferencia
+- **[19:28]** radica en un formato, es decir, yo puedo redactar un artículo científico libremente
+- **[19:35]** como Fernando lo mencionó y redactar lo que yo creo conveniente o los aportes que yo
+- **[19:43]** encontrado.
+- **[19:44]** Sin embargo, cuando ya lo voy a enviar a esa, a ese borrador, ya me moló a una revista,
+- **[19:51]** yo tengo que acoplarme al formato de ese revista, y para ello que necesito descargar
+- **[19:56]** el formato, o leer las instrucciones del autor, ahí le dice que me vería en la introducción,
+- **[20:04]** cuántos caracteres o palabras de detene, y así para cada sección, entonces, la diferencia
+- **[20:11]** radica en adaptarse a un formato cuando se va a enviar a una revista, y la última inquieto
+- **[20:20]** dice que puede suceder si un manuscrito presenta buenos resultados, que puede suceder
+- **[20:29]** si su investigación, si su proyecto, o si el borrador de su artículo presenta buenos
+- **[20:37]** resultados, pero incumple las instrucciones para autor, recordemos que las instrucciones
+- **[20:44]** para autor solo están dadas cuando vamos a enviar a una revista, a una revista científica.
+- **[20:52]** Entonces, ¿qué podría suceder?
+- **[20:54]** Es decir, tengo excelente resultados en mi proyecto, me fue muy bien, pues he cumplido
+- **[21:03]** los objetivos que se plantearon, pero no está bajo las instrucciones de autor de una
+- **[21:12]** revista, ¿qué puede pasar en esa situación, por favor, si me ayuda, Jefferson, Jefferson
+- **[21:19]** Mauricio.
+- **[21:21]** ¿Cómo estaba en la noche de progresión?
+- **[21:26]** Hubría pasar que se ha rechazado, no, no, no sé, el editor de volevo rechaza el manuscritos
+- **[21:35]** si enviarlos a los revisores, también sería retrasos significativos, tal vez la editoria
+- **[21:44]** al pausa el proceso, hasta que los autores corrigan el formato, eso que podría ser
+- **[21:54]** teniendo una perdida de oportunidad, no, para que la revista podría rechazar el artículo
+- **[22:01]** por falta de ajuste o formato.
+- **[22:05]** ¿Qué es ese?
+- **[22:06]** Perfecto.
+- **[22:07]** Gracias, gracias Jefferson, la intervención y efectivamente podrían darse dos situaciones,
+- **[22:16]** es decir, que la revista le diga mi de, es un buen trabajo, tiene muy buenos resultados,
+- **[22:25]** pero no está acorde al formato de la revista, o incluso le puede decir, no es pertinent
+- **[22:32]** para la revista, porque nuestra revista en ingeniería de software se enfoca solo de
+- **[22:38]** en tal edad, por ejemplo, y usted no se está mostrando un manuscrito de desarrollo, se me
+- **[22:44]** ocurre, entonces puede ser que la revista le diga mi de, aquí le rechazamos, pero no se
+- **[22:52]** preocupa en día a estas otras revistas, hay algunas revistas que si le ofrecen como
+- **[22:59]** un breve listado de qué otras revistas pueden viaar, porque sí son pertinentes,
+- **[23:06]** su manuscrito si es pertinente a esa revista, la, la, la, la, la, la pertinencia es la
+- **[23:12]** temática y revistas que se especializan, sólo en un tema y sólo sobre eso publica,
+- **[23:18]** de revistas más generales, a revistas multidisciplinarias, ya aceptan, no sólo de ingeniería,
+- **[23:25]** sino de medicina, de economía, etcétera, entonces depende de eso de la revista, entonces
+- **[23:33]** le diga mi de le rechazo, pero en día aquí, o si usted a futuro escribir tu artículo sobre
+- **[23:40]** esto le pueden viaar, entonces esa sería la un opción y la otra opción sería su manuscrito
+- **[23:50]** está aceptado bajo condiciones o está condicionado en otras palabras que significa que
+- **[24:00]** lo que tiene ahora plasmado, pues debe ponerlo en un formato en el formato de la revista y
+- **[24:06]** con eso entra para ser realizado en esa, en, a los revisores por, para, en esa revista,
+- **[24:16]** y así pues en los dirán si se aprobó, no se prueba su artículo, entonces ahí están algunos
+- **[24:22]** de las condiciones que entiendolo, lo, lo, lo, lo manejan o lo conocen al menos,
+- **[24:28]** hoy ya tiene una idea de cómo va el proceso. Perfecto, gracias, nada más recordar que ahora
+- **[24:35]** ustedes ya tienen un borrador y que antes de enviarlo un borrador de un artículo, no, de un
+- **[24:42]** posible artículo y que antes de enviarlo ustedes degan revisar pues sustruturas su formato
+- **[24:49]** y especialmente las condiciones de la revista. Bien, entonces vamos con el primer tema que dice
+- **[24:56]** instrucciones para autores en revistas indexadas, normalmente estas instrucciones del autor,
+- **[25:02]** la van a encontrar directo en la revista. Sin embargo, aquí yo doy pautas o doy información
+- **[25:13]** pues general de qué es lo que nos dice esas instrucciones para el autor. Y al final vamos a hacer
+- **[25:20]** la parte práctica de cómo encontrarle la página web y cómo pues obviamente descargarlo
+- **[25:27]** para ubicar nuestro trabajo. Bueno, en primer instancia que son las instrucciones para autores,
+- **[25:33]** no son nada más que normas territoriales. Es decir, todas las revistas tienen una casa
+- **[25:41]** editorial, que es la que se encarga de cumplir con los parámetros de calidad o con los
+- **[25:47]** estándares de calidad. Los cuales me dice, tiene que venir en este formato porque así la
+- **[25:54]** revista lo considera y no tiene que tener falta de ortografía y tiene que las figuras
+- **[26:01]** ponencias y las tablas de esta manera. Entonces, hace todas esas reviciones, pasa por toda esa
+- **[26:12]** ese proceso de calidad para poder ser publicada, especialmente que ya revistas que son indexadas
+- **[26:21]** o que pertenecen a un quartil y no o que tienen pues otras otros tipos de indexación,
+- **[26:27]** a medida más controles mayor calidad por parte de las publicaciones. No ha sido otras
+- **[26:33]** hablamos también que he revistas que no tienen un proceso rincuroso de calidad y muchas
+- **[26:41]** de ellas pues aceptan artículos pues sin hacerle ninguna corrupción ni siquiera de falta de
+- **[26:48]** ortografía. Y pasa que pues los investigadores, yo ni hora, especialmente, envían a esa
+- **[26:58]** revistas y con el tiempo esa revista se da de baja o esa revista ya entra en el en el
+- **[27:03]** estado de las revistas observadas o de la lista negra en la que esa revista ha sido observadas
+- **[27:13]** y son posibles de darse de baja de la indexación. ¿Qué quiere decir eso que ya no
+- **[27:18]** van a estar en la tiendex? ¿Qué ya no van a estar en cielo? ¿Qué ya no van a estar en scopos?
+- **[27:24]** ¿Por qué se ve que la calidad de sus manuscritos no son coherentes o no son este rigorosamente
+- **[27:37]** realizados. Entonces muchas de las ocasiones pues esas revistas se dan de baja y quién
+- **[27:47]** sale perjudicados somos nosotros, somos nosotros quienes si fue gratuito, bueno, no sé, no
+- **[27:57]** se harían pergidas de dinero y a mí no lo así, pero si pagamos para publicar en esa revista
+- **[28:03]** se dio de baja a más, de perdidas económicas y de tiempo pues también hemos perdido esa
+- **[28:11]** oportunidad de poder tener ya nuestro artículo científico publicada. Y ustedes habrán o habrán
+- **[28:19]** oído de lo que son las revistas depredadoras en las cuales pues por lo general dicen pagan,
+- **[28:27]** paga y las siguientes semanas está publicado tu artículo. Y a veces cuando uno no se
+- **[28:35]** conoce este medio uno paga y a veces el pago no es, es bajo, es alto y efectivamente lo
+- **[28:43]** tiene publicado sin pasar por una redición de calidad y pero luego de un tiempo se la debajo,
+- **[28:49]** lo que es lo peor, paga y desaparecen estas personas y nunca le publicaron en artículo.
+- **[28:57]** Entonces también hay que cuidarse de eso de que le estáven o que le roben porque la final
+- **[29:06]** no se están robando, no cierto, no es muestra una muy buena revista que está indexada pero primero
+- **[29:13]** paga y uno paga y a la final no hay nada se desaparecen con el dinero. Entonces hay que cuidarse
+- **[29:20]** también de esos temas. Entonces las instrucciones de la autor me si ven para preparar el
+- **[29:28]** mamos cripto y finalmente enviaria para ello debe conceptarse el sitio oficial ver que no sean
+- **[29:35]** sitios oficiales. Esté jacados ni que sean de revistas que están en la lista negra,
+- **[29:43]** ¿no? Además las instrucciones para autores regulan según la publicación, es decir, en la
+- **[29:51]** instrucción de la autor de la revista le dice cuál es el alcance. Entonces ellos ya saben si
+- **[29:58]** su artículo puede ir o no en esa revista, no es que ellos de mala gente le rechaza o ellos de
+- **[30:06]** mala gente le dice ni, no usted no me cae bien, no le aceptamos su artículo, no. Si ellos y su revista
+- **[30:13]** es específica en un tema no pueden aceptar todos los temas. Entonces puede darse el caso que
+- **[30:21]** la revista que el hijo no esté acorde al tema de su artículo, entonces le van a rechesar.
+- **[30:30]** Los tipos de artículos admitidos, la estructura del texto, la extensión, el resumen, las palabras
+- **[30:37]** trae, pero por lo general esto ya es una aceptación condicionada, es decir, le dicen los extensión,
+- **[30:46]** tiene que reducirla o tiene que ampliarla, según no, o tiene que poner esto en el resumen o
+- **[30:54]** ponga esto en las palabras clave, entonces le condicionan porque ya son cosas que usted como
+- **[31:01]** autor puede arreglar fácilmente y es media también de enviar. En ingeniería de software la primera
+- **[31:09]** comprobación es la pentin. A ver, como grupo, porque por lo general, los artículos envían en
+- **[31:16]** grupo también se envían invidualmente, ojo con eso. Entonces, se ha individuado, se agrupan,
+- **[31:24]** usted se liga en una revista porque es gratuita, que está muy bien, y dicen es pertinente,
+- **[31:30]** es decir, los temas que publica esta revista están acorde al tema que yo voy a enviar, es el primer filtro.
+- **[31:40]** Si la revista pública sobre desarrollo de software, y mi artículo habla de desarrollo de software,
+- **[31:47]** si es pertinente, porque es muy seguro que lo digan sí, es pertinente a esta revista, no, no, no, no hay
+- **[31:56]** ofjeción alguna, pero si pasa lo contrario, si las revistas de desarrollo de software, y usted escribió sobre,
+- **[32:03]** sobre una religión, me todo lógica, que a lo mejor no implica desarrollo, es muy probable
+- **[32:12]** que le rechase. Entonces, el estudio sobre desarrollo, pruebas, calidad, datos, sistemas, concide
+- **[32:22]** con los temas que publican en la revista que ustedes selecciona, es la pertinencia, es el primer
+- **[32:29]** paso que deben ustedes cumplir ya de cara cuando vayan a enviar su artículo. La idea clave es que
+- **[32:38]** cumplir el formato es necesario, si no le rechaza, pero el hecho de cumplir el formato no sustituye la
+- **[32:47]** calidad metodológica, decir, yo puedo poner en el formato de la revista, pero eso no quita de que
+- **[32:55]** los editores de la revista diga, aquí hay falta de autografía, aquí las imágenes no están claras,
+- **[33:02]** aquí las tablas no se entienden, verdad, y por tanto le rechazamos, así ahí está en el formato
+- **[33:12]** de la revista, entonces no garantiza una aceptación editorial, editorial el hecho que está en el formato,
+- **[33:20]** hay más cosas que se deben de realizar, antes de seleccionar una revista hay cuatro puntos
+- **[33:31]** importantes, primero, verificar la enfoque y el alcance de la revista que tiene que ver con la pertinencia,
+- **[33:38]** frente a las preguntas de investigación que yo estoy formulando en mi artículo, sí, porque si no
+- **[33:49]** son preguntas de investigación tengo hipótesis, o si no tengo hipótesis, tengo los objetivos,
+- **[33:55]** ya, los objetivos, las hipótesis, o las preguntas o la pregunta de investigación que formule está
+- **[34:04]** corte al alcance de la revista que estamos elegiendo, primero paso, segundo paso, comprobar su indexa
+- **[34:11]** indexación directamente en la fuente correspondiente, es decir, no porque aparece que en una página web,
+- **[34:19]** ya la revista está indexada, no hay que verificar las fuentes de indexación de estas revistas, por ejemplo,
+- **[34:30]** si hablamos de scopus, tengo que verificar que esta revista scopus es derranqueada, por ejemplo,
+- **[34:41]** en Shimago, Shimago, Jornal Rang, es un nombre lo dice, es un ranking de revistas que son, pues,
+- **[34:51]** validas que no son depredadoras y que por lo general, algunas de ellas tienen un quartil, están ubicadas
+- **[34:58]** en cuatro quartiles y usted tendría la plena confianza de que su artículo va a ser publica,
+- **[35:05]** más aún si es parado porque en scopus, pues muchas de las revistas son pagadas, entonces si usted
+- **[35:13]** paga, usted busca que esa revista aparece en Shimago, Jornal Rang, y ahí usted dice, sí,
+- **[35:22]** es confiable y entonces, algo, o también otros autores lo que hacen es conversar directamente con
+- **[35:29]** el editor de la revista, el editor le dice, sí, nuestro editor ella son más de diez años y tenemos
+- **[35:36]** este criterios de calidad, estandares de calidad y así, así, y usted dice, sí, confío,
+- **[35:45]** confío y, entonces, pago a la revista, si fuera el caso, lo mismo para las revistas gratuitas,
+- **[35:52]** ver si indexasión, ver si una latina exista también indexada con un de o a jota y decir,
+- **[36:01]** hay que conocer y hay que saber que estas revistas nada, nada más aparezcan en un portal web, en una página web,
+- **[36:09]** sino que también se verifique su indexasión.
+- **[36:13]** No, en tercero, revisar los tipos de manuscritos, idioma, la política de acceso abierto,
+- **[36:22]** los costos y los procedimientos de revisión por par.
+- **[36:26]** Todo esto le va a decir en las instrucciones de la autor de la revista, y usted verifique
+- **[36:32]** a ver sus sus manuscritos.
+- **[36:36]** Y punto cuatro y identificar directrices sobre ética, hay revistas que cuando usted,
+- **[36:41]** por ejemplo, ha trabajado con una muestra o una población de personas, le dicen,
+- **[36:49]** como trabajaste con este grupo de personas, tiene que tu artículo venir con la aprobación
+- **[36:55]** de un comité de ética, que es un comité de ética, un comité de ética que por lo general
+- **[37:01]** no era lo que no es la universidad o el ministerio de salud.
+- **[37:06]** Por ejemplo, esa que ella, aquel organismo, en el que dice muy bien,
+- **[37:11]** este estudio de estos autores con estas personas van a medir tales cosas,
+- **[37:17]** y eso les afecta o eso insibe directamente en la salud físicamente
+- **[37:25]** o su situación de evidencia diaria de estas personas,
+- **[37:31]** si es así como cuál es esa afectación en qué grado
+- **[37:36]** y qué proponen los investigadores para solventar esa afectación.
+- **[37:42]** Si los investigadores no justifican, no les apruebe el comité de ética,
+- **[37:48]** porque va a encontrar de sus derechos, va a encontrar de sus salud, va a encontrar
+- **[37:54]** de múltiples cosas de la muestra de la población o de ese universo de la población.
+- **[38:01]** Pero si el comité de ética dice muy bien,
+- **[38:04]** esto es todo duro que desarrollaron estos autores que han trabajado con esta población,
+- **[38:09]** esta muestra no afecta en nada, ni directa, ni directamente su salud,
+- **[38:14]** su derecho, su bienestar, como personas, entonces el comité de ética le aprueba.
+- **[38:20]** Hay revistas que piden eso.
+- **[38:23]** Pero por lo general, más se van al tema de la medicina,
+- **[38:28]** al tema de la medicina, a veces en el tema jurídico,
+- **[38:33]** muy pocas veces en el área informática, a no ser que su software sea relacionada con el área de medicina.
+- **[38:40]** Ticia un software en el que usted utilice, no sé, es censores,
+- **[38:45]** para el cerebro, utilice algún otro tipo de tecnología que invada a el ser humano al cuerpo o a la mente.
+- **[38:56]** Entonces la revista le pida eso.
+- **[38:59]** Habrán revistas, esto ya depende de las revistas, como como el muy expico.
+- **[39:04]** También habla a brancasos de conflictos intereses,
+- **[39:10]** es decir, si yo soy el dueño de una empresa, yo no puedo figure como autor de ese artículo.
+- **[39:16]** Por ejemplo, o también hay que terios de autoría, quiénes son los autores,
+- **[39:25]** quién se la autor de correspondencia, hablar de la originalidad de la artículo,
+- **[39:31]** de la disponibilidad de datos y del uso declarado de herramientas cuando proceda.
+- **[39:37]** Bueno, sé el caso, ¿no? Entonces con estos cuatro puntos,
+- **[39:41]** yo puedo seleccionar la revista,
+- **[39:44]** pretendo publicar en la que pretendo publicar.
+- **[39:51]** Como un caso orientador, un artículo sobrevalasión,
+- **[39:55]** por ejemplo, de mantenigilidad, debe dirigirse a una revista que recibe trabajos de ingeniería,
+- **[40:01]** puede ser de ingeniería general o una revista que reciba trabajos de calidad de sola.
+- **[40:08]** Y no únicamente verificarnos por su quartilo, hoy es quartiluno, quartil dos,
+- **[40:13]** en bien los aquí, no necesariamente nos vamos a guía por el quartilo,
+- **[40:18]** sino por la pertenencia de las publicaciones.
+- **[40:26]** ¿Qué más? Hablamos un poco sobre lo que es la estructura y el formato del manuscrito.
+- **[40:31]** Es decir, la revista puede establecer cómo va en título los autores,
+- **[40:37]** la afiliación, eso va a depender y va a variar entre revistas.
+- **[40:41]** Nunca va a ser igual.
+- **[40:44]** Aunque, por ejemplo, lo que son revistas regionales,
+- **[40:48]** como la Tindex, tienen como que mismo estilo,
+- **[40:51]** tienen como que mismo formato.
+- **[40:54]** Pero no siempre suele suceder así,
+- **[40:57]** entonces depende de la revista que se lija.
+- **[41:00]** Ellos dicen como van las afiliaciones,
+- **[41:03]** lo de sumen en las palabras claves,
+- **[41:05]** entonces llevamos a ver al finad.
+- **[41:07]** También se debe de revisar la extección máxima y mínima,
+- **[41:12]** cuántas palabras, por ejemplo,
+- **[41:14]** bien uspuso en ejemplo David, nos decía en el informato,
+- **[41:19]** de 15 referencias.
+- **[41:22]** Yo le puse 16, ¿no?
+- **[41:25]** O 15 le puse 14.
+- **[41:27]** Entonces todo eso le va a decirla,
+- **[41:28]** revista el idioma, la plantilla,
+- **[41:31]** estilos de títulos de cómo número las tablas,
+- **[41:34]** las figuras, los elementos, las ecuaciones,
+- **[41:38]** todo eso le dice el formato.
+- **[41:40]** En un artículo adigenidad de software,
+- **[41:43]** se debe de describir con precisión,
+- **[41:45]** el sistema estudiado,
+- **[41:47]** las versiones de las herramientas,
+- **[41:49]** el conjunto, no sé,
+- **[41:51]** porque esta redista adigenidad de software que va a pedir,
+- **[41:54]** pues va a pedir cómo se hizo el desarrollo,
+- **[41:56]** ¿no?
+- **[41:57]** O qué no ve da eso,
+- **[41:59]** qué innovación,
+- **[42:02]** usted está presentando
+- **[42:04]** con respecto al desarrollo,
+- **[42:06]** entonces tiene que obligatoriamente
+- **[42:08]** incluir las versiones de David,
+- **[42:11]** del sistema,
+- **[42:12]** el conjunto de datos,
+- **[42:13]** de los horas de hacer,
+- **[42:15]** con qué métricas valido,
+- **[42:18]** es decir,
+- **[42:19]** no porque yo creo una solución
+- **[42:21]** y a significa que puedo ponerle
+- **[42:23]** en el mercado,
+- **[42:24]** si yo creo una app,
+- **[42:25]** ya significa que le puedo poner
+- **[42:27]** en Google Play
+- **[42:29]** para que todo mundo la descargue,
+- **[42:31]** no,
+- **[42:32]** tiene que pasar por un proceso de
+- **[42:35]** validación,
+- **[42:36]** por un proceso de revisión
+- **[42:38]** de métricas,
+- **[42:39]** y por qué no,
+- **[42:41]** que uso de más usuarios
+- **[42:44]** valgan a resundancia,
+- **[42:46]** para yo,
+- **[42:47]** finalmente,
+- **[42:48]** puede decir,
+- **[42:49]** esta lista para venderse,
+- **[42:53]** una comprobación práctica
+- **[42:55]** es contrastar cada sección
+- **[42:58]** del borrador
+- **[42:59]** con la guiedita,
+- **[43:01]** ya es un mayoría,
+- **[43:03]** tienes un borrador
+- **[43:05]** del artículo,
+- **[43:07]** con algunas observaciones
+- **[43:09]** que he hecho en algunos casos,
+- **[43:11]** otras,
+- **[43:12]** otras,
+- **[43:13]** ya lo tienen bien completo,
+- **[43:15]** a lo mejor,
+- **[43:16]** entiendo,
+- **[43:17]** se fijaron como,
+- **[43:18]** como es un artículo,
+- **[43:20]** entonces,
+- **[43:21]** con ese borrador,
+- **[43:22]** porque no es todavía el final,
+- **[43:24]** con ese borrador,
+- **[43:25]** usted va comparando
+- **[43:26]** con las instrucciones
+- **[43:27]** de la autor,
+- **[43:28]** con el guieditorial,
+- **[43:30]** y van otando que le falta,
+- **[43:32]** o qué,
+- **[43:33]** o qué,
+- **[43:34]** está de más,
+- **[43:35]** eso lo deja,
+- **[43:36]** y puede inmigrando,
+- **[43:38]** su borrador hacia el formato de la revista,
+- **[43:43]** ojo,
+- **[43:44]** no asumir que todas las revistas
+- **[43:46]** tienen la misma estructura,
+- **[43:47]** no va a pasar así,
+- **[43:48]** al menos,
+- **[43:49]** si es que en las latins,
+- **[43:51]** por ejemplo,
+- **[43:52]** son iguales,
+- **[43:53]** el encarzado cambia,
+- **[43:54]** porque el encarzado va al título
+- **[43:56]** en la revista,
+- **[43:57]** los títulos son distintos,
+- **[43:58]** entonces,
+- **[43:59]** no todas las revistas se emplean,
+- **[44:02]** siempre la misma estructura.
+- **[44:05]** Hablen un poco de lo que es la situación,
+- **[44:10]** en cuanto a la situación,
+- **[44:12]** o referencias,
+- **[44:13]** o referencias,
+- **[44:15]** las excienda referencias
+- **[44:16]** debe corresponderse
+- **[44:17]** con las fuentes de realmente citadas.
+- **[44:21]** Sí,
+- **[44:22]** no me ocurrió eso en lo que me dice,
+- **[44:25]** pero a veces suele pasar
+- **[44:27]** que cuando pasamos
+- **[44:28]** del borrador al formato de la revista,
+- **[44:31]** se nos quedan a referencias.
+- **[44:33]** Tens que era un parrafo sin citar,
+- **[44:36]** o pasamos el parrafo citado,
+- **[44:38]** pero no lo ponemos en el final
+- **[44:40]** en la sección de bibliografía.
+- **[44:43]** Entonces,
+- **[44:45]** por eso,
+- **[44:46]** cuando lo trabajan en equipo,
+- **[44:48]** es me,
+- **[44:49]** y cuando todos participan,
+- **[44:50]** es mejor porque uno dice bien,
+- **[44:52]** yo no paseía al formato,
+- **[44:54]** pero otros dice,
+- **[44:55]** deja revisar,
+- **[44:56]** deja checar,
+- **[44:57]** si está bien todo,
+- **[44:58]** mira aquí te ha faltado
+- **[44:59]** una referencia de bibliografía.
+- **[45:02]** Ya,
+- **[45:03]** entonces,
+- **[45:04]** es importante ese trabajo en equipo,
+- **[45:08]** antes del envío,
+- **[45:09]** confirmarse,
+- **[45:10]** la revista,
+- **[45:11]** elige,
+- **[45:12]** evigida,
+- **[45:13]** el eje,
+- **[45:14]** exige el formato,
+- **[45:15]** a,
+- **[45:16]** a,
+- **[45:17]** a,
+- **[45:18]** por ejemplo,
+- **[45:19]** ahora vamos a ver una revista
+- **[45:20]** sobre la ingeniería de software
+- **[45:21]** y que vee,
+- **[45:22]** yo es así,
+- **[45:23]** que me pide la referencia
+- **[45:25]** en y triple,
+- **[45:26]** en el formato y triple.
+- **[45:28]** Entonces,
+- **[45:29]** eso está como estudiante,
+- **[45:30]** pero,
+- **[45:31]** pero la profesora,
+- **[45:32]** no se enseñó en a,
+- **[45:34]** y así,
+- **[45:35]** nos pidió la signatura y la revista
+- **[45:37]** me dice en y triple,
+- **[45:38]** es,
+- **[45:41]** ser difícil,
+- **[45:42]** no se lo difícil,
+- **[45:43]** como es el formato y triple,
+- **[45:44]** es,
+- **[45:45]** sí,
+- **[45:46]** y realmente,
+- **[45:47]** no es difícil,
+- **[45:48]** no es toda
+- **[45:49]** las citas,
+- **[45:50]** tienen su estructura,
+- **[45:51]** a,
+- **[45:52]** a,
+- **[45:53]** chica,
+- **[45:54]** o triple,
+- **[45:55]** etcétera,
+- **[45:56]** y hoy en día,
+- **[45:57]** pues,
+- **[45:58]** contamos con herramientas,
+- **[45:59]** que no permiten hacer ese cambio,
+- **[46:00]** inmediato,
+- **[46:01]** entonces,
+- **[46:02]** no aceptarse con eso,
+- **[46:04]** y sí,
+- **[46:05]** adelantarme a decir que,
+- **[46:06]** si va a publicar en una revista
+- **[46:08]** de ingeniería de software
+- **[46:10]** propia mente,
+- **[46:11]** la referencia es un triple,
+- **[46:13]** la referencia es un triple,
+- **[46:14]** la referencia es un triple,
+- **[46:16]** cuando ese es copus,
+- **[46:18]** cuando ese es copus va
+- **[46:20]** y triple,
+- **[46:21]** no hay otra,
+- **[46:22]** pero algunas regionales,
+- **[46:23]** como la tindexo,
+- **[46:24]** si el o sí suelen aceptar
+- **[46:26]** en formato,
+- **[46:27]** a,
+- **[46:28]** entonces,
+- **[46:29]** todo depende de la revista,
+- **[46:31]** no olvidar preparar
+- **[46:34]** en estos repositorios de código,
+- **[46:36]** datos,
+- **[46:37]** un hija por ahí,
+- **[46:38]** cuestionarios,
+- **[46:39]** protocolos,
+- **[46:40]** archivos,
+- **[46:41]** suplementarios,
+- **[46:42]** porque eso le va a pedir
+- **[46:44]** la revista.
+- **[46:45]** En general,
+- **[46:46]** el software una descripción
+- **[46:48]** replicable,
+- **[46:49]** precisa,
+- **[46:50]** cuál es el entorno de ejecución,
+- **[46:52]** que parámetros,
+- **[46:53]** que artefactos,
+- **[46:55]** claro,
+- **[46:57]** respetando,
+- **[46:58]** confidencialidad,
+- **[47:00]** licencias,
+- **[47:01]** pero,
+- **[47:02]** que era la única manera
+- **[47:05]** de que otro investigador
+- **[47:07]** pueda venir y
+- **[47:08]** replicar su experimenta.
+- **[47:15]** Hablamos un poco
+- **[47:16]** también de lo que tiene
+- **[47:18]** que ver con la revisión
+- **[47:20]** ética.
+- **[47:22]** Decía su momento,
+- **[47:23]** la revisión del comité de ética,
+- **[47:25]** pero también
+- **[47:26]** la revisión ética
+- **[47:28]** y documental,
+- **[47:29]** antes de el envío.
+- **[47:30]** ¿Qué quiere decir eso?
+- **[47:32]** Vamos con el tema de la autoría.
+- **[47:34]** Es decir,
+- **[47:35]** ¿Qué son los autores de este artículo?
+- **[47:38]** Porque algún compañero
+- **[47:40]** me ayudó,
+- **[47:41]** que se yo,
+- **[47:42]** traduciendo algo de vivir
+- **[47:44]** como autor.
+- **[47:46]** Sí,
+- **[47:47]** se entiende.
+- **[47:48]** Entonces,
+- **[47:49]** comprobar que todas las personas
+- **[47:51]** incluidas
+- **[47:52]** compren los criterios acordados.
+- **[47:54]** ¿Quién hizo que
+- **[47:55]** van a ver algunas revistas
+- **[47:57]** en ingenieres software que le digan
+- **[47:59]** a ver?
+- **[48:00]** Son cuatro autores,
+- **[48:01]** o tres.
+- **[48:02]** ¿Qué hizo el primero?
+- **[48:03]** ¿Qué hizo el segundo?
+- **[48:04]** ¿Qué hizo el tercero?
+- **[48:05]** ¿Declare?
+- **[48:06]** ponga en el manuscrito.
+- **[48:08]** ¿Quién dio la idea?
+- **[48:10]** ¿Quién redactó?
+- **[48:11]** ¿Quién desarrolló?
+- **[48:12]** ¿Quién verificó?
+- **[48:14]** ¿Quién valido?
+- **[48:15]** Sí.
+- **[48:16]** Entonces,
+- **[48:17]** importante ese tema
+- **[48:19]** con respecto a la originalidad
+- **[48:22]** no presenta.
+- **[48:24]** ¿Y escucha en ingenieres?
+- **[48:41]** Sí,
+- **[48:42]** se le apagó el micrófono.
+- **[48:43]** Sí,
+- **[48:47]** en inglés culpas.
+- **[48:48]** Ahí se escucha.
+- **[48:49]** Sí,
+- **[48:50]** ¿qué significa?
+- **[48:52]** Perfecto.
+- **[48:53]** Hablaba de la originalidad,
+- **[48:55]** creo que hay me que ve.
+- **[48:56]** Entonces, en la originalidad
+- **[48:58]** decía que a la revistas
+- **[49:01]** no les gusta
+- **[49:03]** que usted envía
+- **[49:04]** a dos revistas
+- **[49:05]** distintas el mismo artículo.
+- **[49:07]** A ver qué se aprobaba.
+- **[49:09]** A ver en cuál revistas se aprobaba
+- **[49:11]** primero.
+- **[49:12]** Entonces,
+- **[49:14]** lo mejor ahí es
+- **[49:16]** elegirla más pertinente
+- **[49:18]** a nuestro estudio.
+- **[49:20]** Enviarla
+- **[49:22]** esperar que no saben observaciones.
+- **[49:24]** Si no rechazar,
+- **[49:25]** inmediatamente envió a otra.
+- **[49:27]** Si no,
+- **[49:28]** si hicieron observaciones
+- **[49:29]** y nos dijeron,
+- **[49:30]** corrija esto,
+- **[49:31]** las hacemos
+- **[49:32]** y ya tenemos una idea
+- **[49:33]** por dónde va el manuscrito.
+- **[49:35]** Las corregimos
+- **[49:37]** y luego sí,
+- **[49:38]** luego sí,
+- **[49:39]** los revisores
+- **[49:40]** por pares nos van a decir
+- **[49:41]** está aceptada
+- **[49:42]** o está rechazada.
+- **[49:44]** Claro,
+- **[49:45]** se pierde un poco de tiempo
+- **[49:47]** ahí,
+- **[49:48]** pero es preferible
+- **[49:50]** eso
+- **[49:51]** a que
+- **[49:52]** a que en las dos revistas
+- **[49:53]** me nieguen
+- **[49:54]** por haberla sentía
+- **[49:55]** por ver enviado
+- **[49:56]** el mismo manuscrito
+- **[49:57]** a las dos revistas.
+- **[49:59]** Entonces,
+- **[50:00]** si la una revista
+- **[50:02]** me,
+- **[50:03]** me,
+- **[50:05]** me niega
+- **[50:08]** por tal herrasones
+- **[50:09]** porque yo siempre le dicen
+- **[50:10]** se rechaza
+- **[50:11]** por estas situaciones.
+- **[50:13]** Yo la corrijo
+- **[50:14]** y con eso
+- **[50:15]** en día a otra revista.
+- **[50:17]** Y tengo mayor probabilidad de que me provee
+- **[50:20]** en la otra revista.
+- **[50:22]** Sí.
+- **[50:24]** En
+- **[50:26]** la transparencia
+- **[50:28]** incluir lo que es
+- **[50:30]** financiamiento,
+- **[50:31]** esto va en agradecimiento
+- **[50:32]** y muchos de ustedes se me pusieron.
+- **[50:34]** Algo grupo me vea
+- **[50:36]** puesto los agradecimientos
+- **[50:37]** alnis,
+- **[50:38]** así como una tesis.
+- **[50:40]** Y de hecho,
+- **[50:41]** la tesis pasa eso,
+- **[50:42]** no,
+- **[50:43]** en las tesis ponemos alnisio
+- **[50:45]** de la quince dedicada a la dedicatoria.
+- **[50:48]** Pero no,
+- **[50:49]** en un artículo es distinto
+- **[50:50]** de hecho eso no va.
+- **[50:51]** Y lo que es todo
+- **[50:52]** lo que tenga que ver
+- **[50:53]** con agradecimientos
+- **[50:54]** de financiación
+- **[50:56]** de profesores,
+- **[50:57]** por ejemplo,
+- **[50:58]** de tutores,
+- **[50:59]** todo eso al final.
+- **[51:00]** Al último,
+- **[51:01]** hay unos
+- **[51:02]** tres,
+- **[51:03]** cuatro,
+- **[51:04]** para que usted puede incluir
+- **[51:06]** las
+- **[51:07]** los agradecimientos.
+- **[51:10]** Entonces,
+- **[51:11]** incluir
+- **[51:12]** lo que es la financiación
+- **[51:14]** conflictos de intereses
+- **[51:16]** permisos de clasión
+- **[51:17]** isécticas
+- **[51:18]** y disponibilidad de datos
+- **[51:20]** cuando la revista
+- **[51:21]** lo solicit.
+- **[51:25]** Un contra final
+- **[51:26]** sería realizar
+- **[51:27]** los nombres de los
+- **[51:28]** archivos,
+- **[51:29]** los metadatos,
+- **[51:30]** la anonymización
+- **[51:31]** si es que el caso
+- **[51:32]** lo hum,
+- **[51:33]** a verita,
+- **[51:37]** la calidad
+- **[51:38]** de la redacción
+- **[51:39]** y coherencia
+- **[51:41]** entre citas
+- **[51:42]** y referencia.
+- **[51:44]** Lo que si te en parrofos
+- **[51:47]** al inicio
+- **[51:48]** de conste al último
+- **[51:50]** en la sección de bibliografía.
+- **[51:52]** Vamos a ver un ejemplo
+- **[51:55]** para ir cerrando
+- **[51:56]** esta primera parte
+- **[51:57]** dice el ejemplo
+- **[51:58]** de idáctico
+- **[52:00]** sobre pruebas automatos
+- **[52:03]** automatizadas.
+- **[52:05]** Entonces,
+- **[52:06]** un casi potético
+- **[52:07]** dice un equipo
+- **[52:08]** redacta
+- **[52:10]** evaluación
+- **[52:11]** de una estrategia
+- **[52:12]** de pruebas automatizadas
+- **[52:14]** en una aplicación académica.
+- **[52:17]** Es un título
+- **[52:19]** pues
+- **[52:21]** y potético
+- **[52:23]** el illustrativo
+- **[52:24]** no es que haya sido tomado
+- **[52:26]** de ningún trabajo
+- **[52:27]** ni que se haya
+- **[52:28]** en experimento
+- **[52:29]** con resultados verificados
+- **[52:30]** no, es un ejemplo
+- **[52:32]** de ejemplo dice
+- **[52:33]** evaluación
+- **[52:34]** de una estrategia de pruebas
+- **[52:36]** automatizadas
+- **[52:40]** en una aplicación académica.
+- **[52:43]** Entonces,
+- **[52:44]** ¿cuándo se invins de artículo
+- **[52:46]** con este título?
+- **[52:48]** Se hace una revisión
+- **[52:50]** de perquinesia
+- **[52:51]** que significa
+- **[52:53]** comprobar que la revista
+- **[52:55]** que seleccionamos
+- **[52:57]** pública
+- **[52:59]** trabajos sobre pruebas
+- **[53:01]** y calidad de software.
+- **[53:03]** Si la revista
+- **[53:05]** no lo publica,
+- **[53:06]** nos van a rechazar
+- **[53:08]** no porque esté mal
+- **[53:09]** el artículo
+- **[53:10]** sino porque no es
+- **[53:11]** pertinente
+- **[53:12]** con
+- **[53:13]** la revista
+- **[53:15]** ojo con eso.
+- **[53:17]** Además de ello
+- **[53:19]** van a realizar el contenido
+- **[53:21]** es decir,
+- **[53:22]** objetivos
+- **[53:23]** el diseño
+- **[53:24]** o la metodología
+- **[53:26]** en
+- **[53:28]** la aplicación
+- **[53:30]** la apel software
+- **[53:32]** las herramientas
+- **[53:33]** usadas
+- **[53:34]** y sus versiones
+- **[53:39]** las métricas
+- **[53:40]** los resultados
+- **[53:43]** entre
+- **[53:44]** principales secciones
+- **[53:45]** que van a realizar
+- **[53:46]** en nuestro artículo.
+- **[53:48]** Y finalmente,
+- **[53:49]** ya viene
+- **[53:50]** la parte
+- **[53:51]** de religión editorial
+- **[53:52]** en donde
+- **[53:53]** te dice
+- **[53:54]** cómo está tu resumen
+- **[53:56]** las palabras clave,
+- **[53:57]** la longitud,
+- **[53:58]** las citas,
+- **[53:59]** las referencias
+- **[54:01]** declaraciones
+- **[54:02]** etcétera
+- **[54:03]** que tenga
+- **[54:04]** la revista
+- **[54:05]** elegida.
+- **[54:06]** ¿Y acuerdo?
+- **[54:07]** Entonces,
+- **[54:08]** miren,
+- **[54:09]** voy recalcando
+- **[54:10]** y a lo mejor suena
+- **[54:12]** todo depende de lo que la revista nos pida.
+- **[54:14]** Pero el primer paso
+- **[54:16]** siempre es
+- **[54:17]** elegir la revista
+- **[54:18]** que sea pertinente
+- **[54:20]** a nuestro estudio,
+- **[54:22]** a nuestro investigación
+- **[54:23]** al borrador
+- **[54:24]** que ustedes ya ahora
+- **[54:25]** tienen,
+- **[54:26]** el borrador
+- **[54:27]** que nació
+- **[54:28]** del proyecto integrador
+- **[54:29]** es perfectamente
+- **[54:32]** viable
+- **[54:33]** para hacer
+- **[54:34]** enviado a una revista científica.
+- **[54:36]** Obviamente que falta
+- **[54:38]** en la mayoría
+- **[54:39]** de los casos
+- **[54:40]** y aquí sí habrá un paréntesis
+- **[54:42]** en la mayoría de los casos
+- **[54:44]** falta el tema
+- **[54:45]** de los resultados
+- **[54:47]** y por tanto
+- **[54:48]** de las conclusiones
+- **[54:49]** porque sé que estos resultados
+- **[54:51]** muy bien varios grupos
+- **[54:53]** me pusieron
+- **[54:55]** resultados
+- **[54:56]** de una simulación
+- **[54:59]** perfecto
+- **[55:00]** simularon
+- **[55:02]** su software
+- **[55:04]** y obtuvieron estos resultados
+- **[55:06]** y en base a eso
+- **[55:07]** escribieron el borrador
+- **[55:09]** está muy bien
+- **[55:11]** o en algún caso
+- **[55:12]** me pusieron
+- **[55:13]** resultados
+- **[55:15]** proyectados
+- **[55:17]** y en base a eso
+- **[55:18]** escribieron la sección
+- **[55:19]** de resultados
+- **[55:21]** Entonces hay falta
+- **[55:22]** todavía trabajar
+- **[55:23]** lo porque la revista le va
+- **[55:24]** decir bueno
+- **[55:25]** y aquí que pasó
+- **[55:26]** los resultados no son
+- **[55:28]** o sea cada revista
+- **[55:29]** tiene su especial
+- **[55:30]** especialista
+- **[55:31]** y más aún sí
+- **[55:33]** si la revista estés
+- **[55:34]** especializada
+- **[55:35]** y genera de software
+- **[55:37]** tiene personal
+- **[55:39]** especializada
+- **[55:40]** y generos
+- **[55:41]** más terse a cheves
+- **[55:43]** que revisan esa parte
+- **[55:44]** y le dicen sí
+- **[55:45]** esta bien
+- **[55:46]** esto resultado
+- **[55:47]** no que pasó
+- **[55:48]** aquí no hay resultados
+- **[55:49]** y yo sé que
+- **[55:51]** en la mayoría de grupos
+- **[55:53]** no hay resultados todavía
+- **[55:55]** son resultados
+- **[55:56]** simulados
+- **[55:57]** son resultados proyectados
+- **[55:59]** y hubieron grupos
+- **[56:01]** que no me pusieron
+- **[56:02]** un parrofo que decía
+- **[56:05]** se pretende obtener
+- **[56:07]** pero no hay resultados
+- **[56:09]** yo lo sé
+- **[56:10]** pero la tarea era
+- **[56:11]** de simularlos
+- **[56:12]** o de proyectar
+- **[56:14]** pero no me deje
+- **[56:15]** hay un parrofo
+- **[56:16]** que diga
+- **[56:17]** en otras palabras
+- **[56:18]** aún no hay resultados
+- **[56:20]** que tiene razón
+- **[56:22]** pero que yo quería
+- **[56:23]** en esta signatura
+- **[56:24]** la habilidad de redactar
+- **[56:26]** si la habilidad de redactar
+- **[56:28]** no que me cuelte que no tiene
+- **[56:30]** la habilidad de redactar
+- **[56:33]** porque yo ya lo sé
+- **[56:35]** yo ya sé que todos los grupos
+- **[56:36]** o la mayoría uno tiene resultados
+- **[56:39]** sino que esta signatura
+- **[56:40]** lo que pretende desarrollar
+- **[56:42]** en ustedes esa habilidad de
+- **[56:43]** esa competencia de
+- **[56:46]** resonamiento
+- **[56:47]** de cómo escribir
+- **[56:48]** de qué pongo aquí a ver
+- **[56:50]** por último
+- **[56:51]** me invento los resultados
+- **[56:53]** pero redactes
+- **[56:54]** de esa forma
+- **[56:56]** de él sí
+- **[56:57]** ese sentido de cómo quedaría
+- **[56:59]** no hay resultados
+- **[57:01]** y de hecho
+- **[57:02]** ahí
+- **[57:03]** tiene toda la razón
+- **[57:05]** pero cuando ya veíamos
+- **[57:07]** enviara una redista
+- **[57:09]** real
+- **[57:10]** tiene que estar
+- **[57:11]** finalizado
+- **[57:12]** el proyecto
+- **[57:13]** tienen que haber los resultados
+- **[57:15]** para poder escribir
+- **[57:16]** con mayor
+- **[57:17]** vehemencia
+- **[57:18]** y con mayor
+- **[57:19]** justificación
+- **[57:21]** sin eso
+- **[57:23]** pues obviamente
+- **[57:24]** que no les van a probar
+- **[57:26]** o sea así como
+- **[57:27]** está ahorita el borrador
+- **[57:29]** no les dan a probar
+- **[57:31]** la última parte
+- **[57:33]** resultados
+- **[57:34]** conclusiones falta
+- **[57:35]** todavía trabajarlas
+- **[57:37]** pero eso obvio
+- **[57:38]** que toma su tiempo
+- **[57:40]** a ustedes
+- **[57:41]** como estudiantes
+- **[57:42]** y también
+- **[57:43]** como investigadores
+- **[57:45]** y en cuanto a la
+- **[57:47]** revisiona editorial
+- **[57:48]** pues ya decía
+- **[57:49]** se rediza
+- **[57:50]** justamente sus detalles
+- **[57:52]** de resumen
+- **[57:53]** de palabras clave
+- **[57:54]** y un gituir
+- **[57:56]** y vamos a ver
+- **[57:57]** ya
+- **[57:58]** en un momento
+- **[57:59]** en una revista
+- **[58:01]** hasta aquí
+- **[58:07]** alguna pregunta
+- **[58:08]** por favor
+- **[58:09]** no entonces
+- **[58:21]** continuamos
+- **[58:22]** vamos ahora
+- **[58:23]** con lo que es el proceso de
+- **[58:24]** revisión y envío de
+- **[58:25]** los artículos
+- **[58:26]** es decir
+- **[58:27]** una vez que nos hemos bajado
+- **[58:30]** la guía de autor
+- **[58:31]** una vez que ya tenemos
+- **[58:32]** en formato
+- **[58:33]** alguna revista
+- **[58:34]** si lo suben en bor
+- **[58:36]** otra revista
+- **[58:37]** solo lo cuentan
+- **[58:39]** solo lo ponen en la página
+- **[58:40]** y dice
+- **[58:41]** en la introducción
+- **[58:42]** de poner así
+- **[58:43]** en la metodología
+- **[58:44]** de poner así
+- **[58:45]** entonces
+- **[58:46]** uno tiene que ir leyendo
+- **[58:47]** y ubicando en el bor
+- **[58:49]** otras le dicen
+- **[58:50]** de scargue el bor
+- **[58:52]** y ubica
+- **[58:53]** y el artigo
+- **[58:55]** otras le dicen
+- **[58:56]** le da una versión
+- **[58:57]** de latex
+- **[58:59]** este
+- **[59:00]** para que
+- **[59:01]** usted le
+- **[59:03]** no sé si se ha utilizado
+- **[59:04]** esa herramienta
+- **[59:05]** le ponga y la
+- **[59:06]** nuevo
+- **[59:09]** va a depender nuevamente
+- **[59:11]** de la revista
+- **[59:12]** de cómo usted se maneje
+- **[59:13]** hay otras
+- **[59:14]** cas
+- **[59:15]** revistas
+- **[59:16]** como por ejemplo
+- **[59:18]** que tiene
+- **[59:19]** la editorial
+- **[59:20]** springer
+- **[59:21]** que hablamos
+- **[59:22]** ya de scopos
+- **[59:23]** que le dicen
+- **[59:24]** de scargue
+- **[59:25]** este plugin
+- **[59:26]** de
+- **[59:27]** la
+- **[59:28]** del encarizado de bor
+- **[59:30]** usted lo descarga
+- **[59:32]** en el bor
+- **[59:33]** se instala
+- **[59:35]** una barra
+- **[59:36]** le da de springer
+- **[59:38]** en donde
+- **[59:40]** si usted quiere poner un título
+- **[59:41]** tiene que darle click al botón
+- **[59:43]** título y lo poni
+- **[59:44]** si usted quiere escribir la introducción
+- **[59:46]** le da click al botón
+- **[59:48]** introducción y lo poni
+- **[59:50]** quien no sea ya es springer
+- **[59:51]** le dice
+- **[59:52]** para escribir tu artigo
+- **[59:54]** en el bor
+- **[59:55]** y descarga
+- **[59:56]** de esto instala
+- **[59:57]** en el bor
+- **[59:58]** y ahí los crees
+- **[59:59]** caso contrario
+- **[60:01]** no te aceptamos
+- **[60:02]** en el bor
+- **[60:03]** sencillo
+- **[60:07]** el proceso de revisión
+- **[60:10]** y envío de artículos
+- **[60:11]** ya consiste cuando
+- **[60:12]** tenemos el formato
+- **[60:14]** ya le hemos puesto en el formato
+- **[60:15]** y ahora vamos a
+- **[60:17]** enviarlo
+- **[60:18]** a la revista
+- **[60:20]** entonces
+- **[60:21]** que consideración
+- **[60:22]** estén
+- **[60:23]** menos
+- **[60:24]** hablamos
+- **[60:30]** de las etapas
+- **[60:31]** porque
+- **[60:32]** tapa
+- **[60:33]** una vez que ya
+- **[60:34]** esté el artículo list
+- **[60:36]** perfecto
+- **[60:37]** le hemos analizado
+- **[60:38]** le hemos visto
+- **[60:39]** le hemos revisado
+- **[60:40]** por plé
+- **[60:41]** con los criterios de autor
+- **[60:43]** que viene luego
+- **[60:45]** que hay ahora
+- **[60:46]** que se tiene que hacer
+- **[60:47]** primero
+- **[60:48]** vamos con la preparación
+- **[60:49]** es decir
+- **[60:50]** verificar
+- **[60:52]** la adecuación
+- **[60:53]** del manuscrito
+- **[60:54]** a las inscripciones del autor
+- **[60:56]** y reunirlos documentos
+- **[60:58]** exigidos por la revista
+- **[60:59]** que ya hablamos
+- **[61:01]** hace un momento
+- **[61:02]** segundo
+- **[61:04]** el envío
+- **[61:05]** ya estamos aquí
+- **[61:06]** en el envío
+- **[61:07]** registrar el manuscrito
+- **[61:08]** mediante el sistema oficial
+- **[61:09]** es decir que en las páginas
+- **[61:11]** hueve de la revista
+- **[61:12]** vale si le
+- **[61:14]** ingrese
+- **[61:16]** o creen
+- **[61:17]** un usuario y una
+- **[61:18]** contrasey
+- **[61:19]** y en algunos
+- **[61:20]** y en otros
+- **[61:21]** no
+- **[61:22]** es abierto
+- **[61:23]** si hablamos
+- **[61:24]** de
+- **[61:25]** escopos
+- **[61:26]** siempre le van a pedir
+- **[61:27]** un usuario
+- **[61:28]** y contraseña
+- **[61:29]** o y si hueve
+- **[61:30]** en las regionales
+- **[61:32]** depende de las revistas
+- **[61:34]** a algunas que no le piden
+- **[61:35]** crearse
+- **[61:36]** un usuario y una contraseña
+- **[61:39]** y completar metadatos
+- **[61:40]** cargar archivos
+- **[61:41]** según
+- **[61:42]** la convocatoria
+- **[61:43]** que significa
+- **[61:44]** esto
+- **[61:45]** hay veristas
+- **[61:46]** que sacan una edición
+- **[61:47]** especial
+- **[61:48]** entonces dice
+- **[61:49]** para esta edición
+- **[61:50]** especial
+- **[61:51]** a más del manuscrito
+- **[61:52]** en bienes
+- **[61:53]** tal escos
+- **[61:54]** sí
+- **[61:55]** otras son
+- **[61:56]** pues normal
+- **[61:57]** y simplemente
+- **[61:58]** en bienes un manuscrito
+- **[61:59]** o también
+- **[62:00]** en bienes
+- **[62:01]** papeles o más
+- **[62:02]** evidencia
+- **[62:04]** de la investigación realiza
+- **[62:08]** la siguiente etapa es la revisión inicial
+- **[62:10]** el equipo editorial
+- **[62:11]** puede comprobar
+- **[62:12]** la pertenencia,
+- **[62:13]** la originalidad
+- **[62:14]** los requisitos
+- **[62:19]** y la suficiencia
+- **[62:20]** de información
+- **[62:24]** luego sigue
+- **[62:25]** la fase
+- **[62:26]** o la etapa
+- **[62:27]** de elevación
+- **[62:28]** por pares
+- **[62:29]** en
+- **[62:31]** cuando procede
+- **[62:33]** los especialistas
+- **[62:35]** que ya decíamos que
+- **[62:36]** digamos
+- **[62:37]** lo como que expertos
+- **[62:38]** en la materia
+- **[62:40]** que hablamos de ingeniería de software
+- **[62:42]** pues son expertos
+- **[62:43]** en ingeniería de software
+- **[62:44]** que significa
+- **[62:45]** que expertos
+- **[62:46]** que tiene una trayectoria
+- **[62:48]** que son ingenieros
+- **[62:50]** que saben de desarrollo
+- **[62:52]** y que ya
+- **[62:53]** han desarrollado
+- **[62:54]** y han tenido proyectos
+- **[62:56]** y han sido
+- **[62:57]** y han formado partes
+- **[62:59]** de revisiones
+- **[63:01]** de otros artículos
+- **[63:02]** entonces ellos ya
+- **[63:04]** conocen
+- **[63:05]** o dominan
+- **[63:06]** digamos así
+- **[63:08]** de desarrollo
+- **[63:10]** de software
+- **[63:11]** entonces
+- **[63:12]** esto se llama
+- **[63:13]** pares
+- **[63:14]** que también se conocen
+- **[63:15]** como pares ciegos
+- **[63:16]** porque ciegos
+- **[63:18]** porque ni usted
+- **[63:19]** nos conocen
+- **[63:20]** ni ellos le conocen
+- **[63:22]** para entrar
+- **[63:23]** cualquier
+- **[63:25]** relación
+- **[63:26]** que puede existir ahí
+- **[63:27]** entonces ellos
+- **[63:28]** muy objetivamente
+- **[63:30]** le analizan
+- **[63:31]** sortículo
+- **[63:32]** y le aprueban
+- **[63:33]** o le envían cambios
+- **[63:35]** o le reches
+- **[63:37]** la última etapa
+- **[63:38]** es la decisión editorial
+- **[63:41]** en este etapa
+- **[63:46]** el manuscrito
+- **[63:47]** puede requerir
+- **[63:49]** reliciones
+- **[63:50]** arrechazado
+- **[63:51]** recibir aceptación
+- **[63:53]** y en las etapas
+- **[63:55]** y denominaciones
+- **[63:56]** varían y en realidad
+- **[63:57]** revistas
+- **[63:58]** pero todas se maneja
+- **[63:59]** en esos estados
+- **[64:01]** recibidos
+- **[64:04]** condicionados
+- **[64:06]** arrechazados
+- **[64:09]** o aceptados
+- **[64:10]** ya formalmente
+- **[64:12]** se le llen un correo
+- **[64:13]** que le dice
+- **[64:14]** se le felicita
+- **[64:15]** su artículo
+- **[64:16]** aceptado
+- **[64:21]** e
+- **[64:23]** preparamos
+- **[64:24]** ahora los archivos
+- **[64:25]** para el envío
+- **[64:26]** es decir
+- **[64:27]** se prepara el manuscrito
+- **[64:28]** principal
+- **[64:29]** que es la
+- **[64:30]** la versión final
+- **[64:31]** ya de su artículo
+- **[64:33]** con toda la sección
+- **[64:34]** de las referencias
+- **[64:36]** ahora
+- **[64:37]** en la tarea
+- **[64:39]** siete
+- **[64:40]** que solo me enviaron las conclusiones
+- **[64:42]** y lo anterior
+- **[64:46]** yo sé que
+- **[64:48]** presentaron
+- **[64:49]** en el trabajo
+- **[64:51]** cuatro
+- **[64:52]** me parece de la semana
+- **[64:54]** cuatro
+- **[64:55]** pero estaba en completo
+- **[64:56]** llegaban hasta
+- **[64:57]** la introducción
+- **[64:58]** antecedentes
+- **[64:59]** algunos le pusieron
+- **[65:00]** que todo lo gia otro
+- **[65:01]** me pusieron resultados
+- **[65:03]** otros no
+- **[65:04]** porque les dije
+- **[65:05]** sobre o que no tienen resultados todavía
+- **[65:07]** pero en este trabajo
+- **[65:09]** de la semana siete
+- **[65:10]** de hoy
+- **[65:12]** algunos grupos
+- **[65:13]** no le apostos sólo
+- **[65:14]** las conclusiones
+- **[65:16]** entonces
+- **[65:17]** ahí está
+- **[65:18]** también la nota
+- **[65:19]** porque
+- **[65:21]** yo pedí en clase
+- **[65:22]** si querés revisé
+- **[65:23]** el vídeo
+- **[65:24]** si querés revisé
+- **[65:25]** las
+- **[65:26]** instrucciones
+- **[65:27]** en el blapor
+- **[65:28]** suba todas
+- **[65:29]** las secciones
+- **[65:30]** de cuenta
+- **[65:31]** que ya finalizó
+- **[65:32]** todo el artículo
+- **[65:33]** por eso yo le llame
+- **[65:34]** borrador
+- **[65:35]** del artículo
+- **[65:36]** pero no porque
+- **[65:37]** se llame borrador
+- **[65:38]** con conclusiones
+- **[65:40]** entonces
+- **[65:43]** les informo
+- **[65:44]** también esa parte
+- **[65:46]** el
+- **[65:47]** qué más para preparar el archivo
+- **[65:49]** debemos
+- **[65:50]** detener
+- **[65:52]** el título
+- **[65:53]** los datos de la autoría
+- **[65:55]** a veces
+- **[65:56]** cuando ya finalizamos
+- **[65:57]** describir
+- **[65:58]** nos vamos cuenta
+- **[65:59]** que el título
+- **[66:00]** no va así
+- **[66:01]** que debe cambiar algo
+- **[66:03]** que lo debe enfocar
+- **[66:04]** desde
+- **[66:05]** con otras palabras
+- **[66:07]** entonces tranquilamente
+- **[66:09]** puedo cambiar el título
+- **[66:11]** al final
+- **[66:12]** tranquilamente
+- **[66:13]** lo puedo cambiar
+- **[66:14]** la declaración
+- **[66:15]** y documentos
+- **[66:16]** pero
+- **[66:20]** algunas revistas
+- **[66:21]** le piden la carta
+- **[66:22]** de presentación
+- **[66:23]** y dicen
+- **[66:24]** yo como
+- **[66:25]** autor te corresponde
+- **[66:26]** en sí
+- **[66:27]** pues me presento
+- **[66:28]** y en biesto artículo
+- **[66:29]** que ha sido
+- **[66:30]** fruto
+- **[66:31]** de un trabajo
+- **[66:32]** de una universidad
+- **[66:33]** entre un proyecto
+- **[66:35]** de etcétera
+- **[66:36]** y
+- **[66:37]** claro quién hizo
+- **[66:38]** qué que son las contribuciones
+- **[66:40]** que en financió
+- **[66:41]** es financiamiento propio
+- **[66:43]** o es financiamiento
+- **[66:44]** de la universidad
+- **[66:45]** o de una empresa
+- **[66:50]** que no tengo conflictos
+- **[66:52]** de interés
+- **[66:53]** porque si hay conflictos
+- **[66:54]** interés no le van a publicar
+- **[66:56]** entonces
+- **[66:58]** mejor
+- **[67:00]** y mejor
+- **[67:01]** con el clio
+- **[67:02]** en realidad no caer en
+- **[67:04]** eso no caer en conflictos
+- **[67:06]** de interés
+- **[67:07]** para cualquier problema
+- **[67:09]** de los elementos solicitados
+- **[67:11]** por la revista
+- **[67:13]** además
+- **[67:14]** se debe tener
+- **[67:15]** ya listo
+- **[67:16]** los archinos
+- **[67:17]** de respaldo
+- **[67:18]** como código
+- **[67:19]** datos instrumentos
+- **[67:20]** que
+- **[67:21]** puedan difundirse
+- **[67:22]** legalmente
+- **[67:24]** si yo por ejemplo
+- **[67:25]** tengo un excel
+- **[67:26]** con usuarios
+- **[67:27]** y contra señas
+- **[67:29]** de
+- **[67:30]** de los usuarios
+- **[67:32]** y eso envía
+- **[67:33]** la revista
+- **[67:36]** ni es ético
+- **[67:38]** y es legal
+- **[67:39]** porque
+- **[67:40]** como voy a enviar
+- **[67:41]** esa información
+- **[67:42]** tan sensible
+- **[67:43]** a la revista
+- **[67:44]** si
+- **[67:45]** en tal caso
+- **[67:46]** le envío
+- **[67:47]** que cosa
+- **[67:48]** ha nominizado
+- **[67:49]** de tal manera
+- **[67:51]** que
+- **[67:52]** no se conocen
+- **[67:53]** quien el persona
+- **[67:54]** mi tanto se conocen
+- **[67:55]** contra señas
+- **[67:57]** o por ejemplo
+- **[67:58]** tengo un excel
+- **[67:59]** con todos los datos
+- **[68:00]** demográficos
+- **[68:01]** de los usuarios
+- **[68:02]** donde viven
+- **[68:03]** número de segura
+- **[68:05]** correo
+- **[68:06]** en otras palabras
+- **[68:08]** que se envía eso a la revista
+- **[68:10]** no porque
+- **[68:11]** sea el autor
+- **[68:12]** tiene el derecho
+- **[68:13]** de enviar información
+- **[68:14]** de terceros
+- **[68:15]** así hayan formado
+- **[68:16]** parte de su proyecto
+- **[68:18]** así sean su familia
+- **[68:20]** no pueden enviar datos
+- **[68:21]** de nada
+- **[68:22]** y más que no sean suyos
+- **[68:24]** entonces
+- **[68:26]** ojo
+- **[68:27]** no todo
+- **[68:28]** lo que la revista
+- **[68:29]** le pide
+- **[68:30]** y le quendierse
+- **[68:31]** tal cual
+- **[68:32]** si la revista le dice
+- **[68:33]** mieme
+- **[68:34]** el data set
+- **[68:35]** perfecto
+- **[68:36]** lo que me ha nominizado
+- **[68:38]** usted le envía
+- **[68:39]** sin datos
+- **[68:40]** sensibles
+- **[68:41]** que
+- **[68:42]** que puedan
+- **[68:43]** aludir
+- **[68:44]** a los usuarios
+- **[68:46]** que en pocas palabras
+- **[68:48]** le ayudaron a probar
+- **[68:49]** su app o su software
+- **[68:51]** entonces
+- **[68:52]** cuidado con eso
+- **[68:54]** y antes de cargar
+- **[68:56]** comprobar
+- **[68:57]** y temas
+- **[68:58]** de extensiones
+- **[68:59]** de nombres de archivos
+- **[69:00]** de permisos de acceso
+- **[69:04]** en el hija, por ejemplo
+- **[69:06]** si no lo hago publico
+- **[69:08]** no nadie tiene acceso
+- **[69:10]** a menos los de la revista
+- **[69:12]** entonces cómo comprevan
+- **[69:15]** que está y el código
+- **[69:16]** etcétera
+- **[69:17]** cómo se reprican
+- **[69:18]** y el experimento
+- **[69:20]** eso hay que
+- **[69:21]** dar el acceso
+- **[69:22]** o subirlo en otro sitio
+- **[69:24]** que no sea el hija
+- **[69:25]** pero que pueda verse
+- **[69:27]** toda la información
+- **[69:30]** que necesitan para
+- **[69:34]** la realidad del proyecto
+- **[69:36]** y que no comprometa
+- **[69:38]** a los usuarios
+- **[69:41]** es decir
+- **[69:42]** que se anonimise
+- **[69:43]** o que siga
+- **[69:44]** algún procedimiento
+- **[69:45]** para preservar
+- **[69:47]** la integridad
+- **[69:48]** de los usuarios
+- **[69:50]** que más con respecto
+- **[69:52]** al registro
+- **[69:53]** del envío
+- **[69:54]** y comprobación
+- **[69:56]** en la plataforma editorial
+- **[69:58]** o sea en la página
+- **[69:59]** de la revista
+- **[70:00]** de un director
+- **[70:02]** introducirlo
+- **[70:03]** lo que le pide
+- **[70:04]** no mucha revista
+- **[70:05]** tiene un formato
+- **[70:06]** en línea
+- **[70:08]** una plantilla en línea
+- **[70:10]** que le dice
+- **[70:11]** ponga el ritito
+- **[70:12]** lo ponga el resumpo
+- **[70:13]** la primera parte
+- **[70:14]** sobre el encabezado
+- **[70:15]** con el título
+- **[70:16]** resumen
+- **[70:17]** palabras clave
+- **[70:18]** autores afiliaciones
+- **[70:20]** correos
+- **[70:21]** y por lo generar
+- **[70:22]** son correos institucionales
+- **[70:24]** no son correos personales
+- **[70:27]** los artículos
+- **[70:29]** tienen que salir
+- **[70:30]** con correos institucionales
+- **[70:32]** no personales
+- **[70:34]** después seleccionar
+- **[70:36]** el tipo de artículo
+- **[70:38]** adjuntar los artigos
+- **[70:39]** esto como
+- **[70:40]** ya enviar el artículo
+- **[70:42]** es indispensable
+- **[70:45]** revisar la vista previa
+- **[70:46]** como quedó
+- **[70:47]** a lo mejor sumo
+- **[70:48]** la versión equivocada
+- **[70:49]** a lo mejor pasado
+- **[70:50]** es indispensable
+- **[70:51]** revisar
+- **[70:52]** como quedaron
+- **[70:53]** las fórmulas
+- **[70:54]** las referencias
+- **[70:55]** las tablas
+- **[70:57]** sí
+- **[70:59]** confirmar el envío
+- **[71:00]** únicamente
+- **[71:01]** cuando la información
+- **[71:02]** esté
+- **[71:03]** que cosa
+- **[71:04]** completa
+- **[71:05]** importante
+- **[71:08]** cargar
+- **[71:09]** archivos no equivale
+- **[71:10]** a tener un artículo
+- **[71:11]** aceptado
+- **[71:12]** muchas de las veces
+- **[71:13]** la revista les da un formato en línea
+- **[71:14]** donde
+- **[71:15]** sobre la primera parte
+- **[71:16]** título
+- **[71:17]** todas las
+- **[71:18]** y dicen bien
+- **[71:19]** y estoy señal en
+- **[71:20]** bien artículo
+- **[71:21]** y me lo aceptaron
+- **[71:22]** porque no me dio
+- **[71:23]** no me rechazaron
+- **[71:24]** no me dio
+- **[71:25]** no señal recién
+- **[71:26]** lo cargo
+- **[71:27]** al artículo
+- **[71:28]** ahora
+- **[71:29]** que esperan el proceso
+- **[71:30]** que hablé hace un momento
+- **[71:32]** que les revicen
+- **[71:33]** el editor que les revicen
+- **[71:35]** los pares
+- **[71:36]** para decirle
+- **[71:37]** le acepto
+- **[71:38]** o le rechazo
+- **[71:39]** o le
+- **[71:40]** o le acepto
+- **[71:41]** con cambios
+- **[71:43]** que son
+- **[71:44]** los tres estados
+- **[71:45]** que suele tener un artículo
+- **[71:47]** entonces
+- **[71:48]** no se confie
+- **[71:49]** porque lo carga
+- **[71:50]** la redista
+- **[71:51]** ya está aprobada
+- **[71:52]** no
+- **[71:56]** la redición
+- **[71:57]** el que más
+- **[71:58]** es sobre esto
+- **[71:59]** el editor determinado
+- **[72:01]** el procedimiento que sigue a la revista
+- **[72:03]** que por lo general
+- **[72:04]** tiene los pasos que le mencioné
+- **[72:08]** los revisores
+- **[72:09]** pueden pedir aclaraciones
+- **[72:11]** también pasa
+- **[72:12]** aclar en esta parte
+- **[72:13]** de cómo utilizó estas
+- **[72:15]** métricas
+- **[72:16]** para validar
+- **[72:17]** este
+- **[72:18]** software
+- **[72:19]** cómo seleccionó
+- **[72:20]** los datos
+- **[72:21]** cómo seleccionó
+- **[72:22]** la muestra
+- **[72:23]** a veces sí le pregunta
+- **[72:24]** y os tienen que contestar
+- **[72:26]** porque se entiende que hizo el trabajo
+- **[72:29]** por la respuesta
+- **[72:30]** a revisores
+- **[72:32]** debe ser respetosa
+- **[72:34]** aquí me la otra parte
+- **[72:35]** ¿no?
+- **[72:36]** por lo generar las revistas
+- **[72:37]** piden un autor de correspondencia
+- **[72:39]** quién dice
+- **[72:40]** con quién
+- **[72:41]** la redista se va a comunicar
+- **[72:43]** porque la redista
+- **[72:44]** no le va a contar a toda
+- **[72:46]** todos
+- **[72:47]** que no le va a contar
+- **[72:48]** la autor de correspondencia
+- **[72:49]** que la aplicación
+- **[72:50]** le dice
+- **[72:51]** en el formato
+- **[72:52]** le dice
+- **[72:53]** cuál es el autor de
+- **[72:54]** correspondencia
+- **[72:55]** con ese hablante
+- **[72:56]** y él tiene que estar pendiente
+- **[72:58]** y si pon un correo que no es
+- **[73:00]** pues nunca se va a enterar
+- **[73:02]** y se perdieron ese artículo
+- **[73:04]** entonces el autor de correspondencia
+- **[73:06]** tiene que estar pendiente
+- **[73:07]** el correo que pone
+- **[73:08]** que debe ser institucional
+- **[73:10]** y contestarle a la redista
+- **[73:12]** contestarle
+- **[73:13]** o sea estar en ese
+- **[73:14]** en ese
+- **[73:15]** pregunta y responde
+- **[73:16]** hasta que
+- **[73:17]** si fue el caso
+- **[73:19]** hasta que se apruebe el artículo
+- **[73:21]** cómo debo responder a los
+- **[73:23]** revisores de manera
+- **[73:24]** respetosa
+- **[73:26]** que claro hoy en día
+- **[73:27]** ya es una parte que
+- **[73:29]** que se pierden
+- **[73:30]** entonces no pensemos
+- **[73:31]** de qué
+- **[73:32]** porque es un editor
+- **[73:33]** porque es una redista
+- **[73:34]** y el polsiró
+- **[73:35]** y mira
+- **[73:36]** porque no me aceptaste
+- **[73:37]** el artículo que malo
+- **[73:38]** no podemos
+- **[73:39]** estar en esos términos
+- **[73:41]** que no dirigimos
+- **[73:42]** de manera respectosa
+- **[73:43]** específica
+- **[73:44]** que puede explicar
+- **[73:45]** qué pasó
+- **[73:46]** si fue el caso
+- **[73:47]** o deensitar
+- **[73:48]** esta observación
+- **[73:49]** porque me dice
+- **[73:50]** que esto no tiene
+- **[73:51]** o explicar qué pasó
+- **[73:53]** si no se acepta
+- **[73:56]** una sugerencia
+- **[73:58]** pues
+- **[73:59]** se puede justificar
+- **[74:00]** no se puede decir
+- **[74:01]** bueno
+- **[74:02]** vamos a estar en
+- **[74:03]** todo lo que ha portado
+- **[74:04]** razón
+- **[74:05]** pero lo que no se
+- **[74:07]** vales inventarse
+- **[74:08]** el resultado
+- **[74:09]** como por ejemplo
+- **[74:10]** los que ahora tienen
+- **[74:11]** ustedes
+- **[74:12]** los resultados que pusieron
+- **[74:13]** en su artículo
+- **[74:14]** pues
+- **[74:15]** son inventados
+- **[74:16]** o son su puestos
+- **[74:17]** y me gola así
+- **[74:19]** ya para la revista
+- **[74:21]** tiene que ser real
+- **[74:24]** verificados
+- **[74:25]** comprovables
+- **[74:27]** en inglés
+- **[74:28]** de software
+- **[74:29]** acompañar cambios
+- **[74:30]** de procedimientos
+- **[74:32]** con información
+- **[74:34]** de que sea reproducible
+- **[74:35]** que significa
+- **[74:36]** esto
+- **[74:37]** que estés
+- **[74:38]** sobre el código
+- **[74:39]** que sube los datos
+- **[74:41]** que sube todas las herramientas
+- **[74:43]** para que un tercero
+- **[74:44]** lo pueda realizar
+- **[74:46]** y con eso
+- **[74:47]** está diciendo
+- **[74:48]** yo
+- **[74:49]** a mi la ella
+- **[74:50]** no me lo hizo
+- **[74:51]** al artículo
+- **[74:52]** aquí nosotros lo probamos
+- **[74:54]** lo desarrolló
+- **[74:55]** que la ella nos ayudó
+- **[74:57]** que se yo
+- **[74:59]** arredactare
+- **[75:00]** el documento
+- **[75:02]** me ayudó
+- **[75:03]** que se yo
+- **[75:04]** a buscar las fuentes bibliográficas
+- **[75:07]** ya peces
+- **[75:08]** una cosa
+- **[75:09]** porque es una herramienta
+- **[75:11]** la ella
+- **[75:12]** pero la ella nos encargo
+- **[75:13]** de hacer todo el proyecto
+- **[75:14]** y hacerme todo el artículo
+- **[75:16]** entonces
+- **[75:17]** tener pendientes aparte
+- **[75:22]** y luego de eso viene la parte
+- **[75:24]** ya de la decisión de la revista
+- **[75:26]** de la decisión de que de editorial
+- **[75:29]** que dice la decisión
+- **[75:31]** la decisión dice
+- **[75:33]** una solicitud de revisión
+- **[75:35]** no constituye
+- **[75:36]** que ya le hayan aceptado
+- **[75:38]** no está en fase de revisión
+- **[75:41]** una aceptación de
+- **[75:42]** proceder de los canales
+- **[75:44]** oficiales de la revista
+- **[75:46]** exact
+- **[75:47]** el editor tiene que decirle
+- **[75:49]** su artículo está en
+- **[75:50]** una idea
+- **[75:52]** una idea
+- **[75:53]** una idea
+- **[75:54]** una idea
+- **[75:55]** una solicitud de cambios
+- **[75:57]** usted que tiene que hacer
+- **[75:58]** preparar una versión revisada
+- **[76:00]** una respuesta
+- **[76:01]** punto
+- **[76:02]** punto
+- **[76:03]** el editor dice
+- **[76:04]** en esta parte
+- **[76:05]** haga esto
+- **[76:06]** en esto es otro
+- **[76:07]** y por cada
+- **[76:08]** punto
+- **[76:09]** hay que responderle
+- **[76:11]** dentro de dice
+- **[76:12]** le damos un plazo
+- **[76:13]** de cinco días
+- **[76:14]** para que corriga
+- **[76:16]** usted tiene que cumplir con el plazo
+- **[76:19]** y no le rechazan
+- **[76:21]** sino le rechazan
+- **[76:24]** la aceptación puede irseguir
+- **[76:25]** de una corrección de pruebas
+- **[76:27]** si fuera el caso
+- **[76:29]** una verificación de metadatos
+- **[76:31]** licencias
+- **[76:32]** o pagos
+- **[76:34]** si es que así fuera
+- **[76:35]** que la revista
+- **[76:37]** conservar
+- **[76:39]** las comunicaciones
+- **[76:41]** y versiones del manuscrito
+- **[76:42]** atender errores
+- **[76:44]** incluso después de la publicación
+- **[76:47]** es una práctica
+- **[76:49]** ya para quienes
+- **[76:51]** ya está en este mundo
+- **[76:53]** de la escritura
+- **[76:55]** veamos un ejemplo
+- **[76:57]** práctico
+- **[76:58]** dice aquí
+- **[76:59]** cómo quedaría la respuesta
+- **[77:01]** a una observación de una editorial
+- **[77:04]** casi potético
+- **[77:06]** el revisor dice
+- **[77:08]** no se indica
+- **[77:10]** la versión del herramienta
+- **[77:12]** osada
+- **[77:13]** en las pruebas del sistema
+- **[77:14]** esto es lo que uno de los revisores
+- **[77:16]** le puede decir a su trabajo
+- **[77:18]** y a su proyecto integrador
+- **[77:20]** suponamos que le enviaron a una revista
+- **[77:23]** no se indica la versión
+- **[77:25]** de la herramienta osada
+- **[77:27]** en las pruebas del sistema
+- **[77:29]** se les olvidó poner
+- **[77:31]** o no lo pusieron
+- **[77:33]** o no sabían que hay que poner
+- **[77:35]** ya
+- **[77:37]** entonces
+- **[77:38]** una respuesta
+- **[77:39]** indadecuada
+- **[77:41]** sería
+- **[77:43]** se corrigió el trabajo
+- **[77:48]** estoy mal dedito
+- **[77:49]** se corrigió el trabajo
+- **[77:51]** no
+- **[77:52]** no estaría bien
+- **[77:53]** no identificar el cambio
+- **[77:56]** ni dice cómo
+- **[77:57]** ni en qué
+- **[77:58]** con qué evidencia
+- **[77:59]** no no se observan nada
+- **[78:02]** como debería ir la respuesta
+- **[78:04]** como debería estar
+- **[78:05]** esa respuesta
+- **[78:08]** correcta
+- **[78:09]** al editor de esa revista
+- **[78:11]** algo así como
+- **[78:13]** se incorporó
+- **[78:14]** en materiales y metodos
+- **[78:17]** la versión de la herramienta
+- **[78:19]** efectivamente utilizada
+- **[78:21]** y la configuración del entorno
+- **[78:23]** se señala la ubicación
+- **[78:25]** exacta en mi manuscrito
+- **[78:27]** revisa
+- **[78:29]** incluso hay algunos que envían
+- **[78:31]** la correctión con control de cambios
+- **[78:33]** entonces en el górle dice
+- **[78:35]** está el control de cambios
+- **[78:36]** en esta parte
+- **[78:37]** se incorporó
+- **[78:38]** se corrigió, se abregó
+- **[78:40]** alguna pregunta
+- **[78:46]** de esta parte
+- **[78:58]** lo que está en la información
+- **[79:00]** más que
+- **[79:01]** está ahí por favor
+- **[79:03]** y con eso llegamos a la actividad
+- **[79:06]** número dos, esta actividad
+- **[79:08]** synchronous en patlet en la
+- **[79:10]** cual ustedes van a tener
+- **[79:12]** una intensificación
+- **[79:15]** un juego lúdico
+- **[79:17]** sobre lo que son las
+- **[79:19]** excciones de lärtico
+- **[79:21]** entonces van a ver ahí
+- **[79:24]** en las funciones de cada parte, es decir, que va en cada sección como el destructura
+- **[79:33]** que aporte ese, se pueden brindar cuando un escribió un artículo científico, la competencia
+- **[79:39]** desarrollada, pues que estructura y organiza el artículo científico captura esta pantalla
+- **[79:46]** y lo sube en Blackboard en la parte de evaluaciones, ahí está la evaluación de esta
+- **[79:51]** semana ocho acerca del envío de los artículos, entonces como siempre dejó ahí, el
+- **[80:02]** inglace para que usted pueda acceder y me comuniquen cualquier novedad, lo comparto en el
+- **[80:12]** chat, ahí está para que me dicen si hay algún inquieto para acceder a esta actividad,
+- **[80:39]** sí, es una agonificación de preguntas y respuestas y trata de resubiló que nos hablaba
+- **[80:46]** en esta clase, ¿no? Vean su vídeo, veamos un vídeo para luego revisar las conclusiones,
+- **[80:57]** y antes de explicar el trabajo hacia esta parte práctica que les mencionaba el inicio,
+- **[81:03]** vamos a realizar un vídeo de unos cinco minutos, si no hay preguntas sobre la actividad
+- **[81:11]** dos, para someter un artículo científico en la revista científica de la Universidad Nacional
+- **[81:44]** de San Martin, es importante tener presente que antes de realizar dicho proceso de ver a examinar
+- **[81:50]** las políticas de publicación y directrices de mío de los manuscritos para someter un artículo
+- **[81:56]** a una revista científica, ello permitirá cumplir con los criterios de editoriales exigidos y evitar
+- **[82:04]** la posibilidad de rechazo. En esta ocasión someteremos un artículo científico en la revista
+- **[82:11]** agrotrino logica Amazoní, para continuar haz clic en entrar, ingresas un nombre de usuario
+- **[82:20]** y contraseña, y luego haz clic en entrar, a continuación se cargará la ventana de sometimientos
+- **[82:29]** en la plataforma OpenJournalSist de la revista científica, para continuar haz clic en la
+- **[82:37]** barra nuevo en bio, una vez se actualice la pestaña deberá seguir los cinco pasos de sometimiento
+- **[82:46]** de la plataforma o jota ese, como se muestra en la pantalla, paso 1 inicio, en esta sección
+- **[82:54]** seleccionará el idioma de envío del manuscrito, seleccionará el tipo de documento, marcarar
+- **[83:03]** todas las casillas de requisitos, realizará un comentario al editor y marcarar las casillas de contacto
+- **[83:15]** y consentimiento, al finalizar haz clic en guardar y continuar, paso 2 cargar el envío,
+- **[83:25]** en esta sección subirá el archivo o documento del artículo científico de acuerdo los apartados
+- **[83:31]** de carga de envío, para ello seleccione el componente del artículo y haz clic en subir
+- **[83:41]** el fichero para subir el mismo, esperamos unos segundos y luego araclic en continuar,
+- **[83:55]** en meta de datos deberá verificar si el documento cargado es el correcto y luego araclic
+- **[84:02]** en continuar, en finalizar deberá subir otro archivo complementario si es necesario,
+- **[84:12]** luego araclic en completar y finalmente en opción guardar y continuar, paso 3 introducir
+- **[84:22]** los metadatos, en esta sección registrada los metadatos de artículos científicos de manera
+- **[84:28]** obligatoria, para ello deberá completar el formulario proporcionado, título del artículo
+- **[84:36]** en español y en inglés, resumen del artículo en español y en inglés, añadirá con
+- **[84:46]** laboradores o cautores del artículo si fuese necesario, para ello deberá hacer clic en añadir
+- **[84:53]** colaborador, ingresará el nombre y apellido del mismo, ingresará el país de origen y ingresará
+- **[85:06]** el orsi del colaborador y su afilación, ingresará su resumen biográfico, seleccionará
+- **[85:15]** el rol del colaborador, seleccionará la opción de inclusión y al finalizar a la clic
+- **[85:24]** en guardar, luego ingresará las palabras claves del artículo en español y en inglés, ingresará
+- **[85:33]** la referencia según el mismo y al finalizar a la clic en guardar y continuar, paso 4 confirmación
+- **[85:44]** en esta sección se finaliza el proceso de sometimiento al artículo científico, para ello
+- **[85:50]** haz clic en finalizar en mío, se abrirá una ventana de confirmación del sometimiento
+- **[85:57]** con el deberá hacer clic en aceptar para continuar, paso 5, siguientes pasos, en esta sección
+- **[86:06]** se visualizará el mensaje de envío completo del artículo científico a la revista
+- **[86:11]** al tecnología Amazonica, para cuestiones de revisión del sometimiento deberá hacer clic
+- **[86:18]** en opción revisa este envío, en este apartado podrá observar los artículos enviados y
+- **[86:28]** al sí mismo podrá descargarlos haciendo clic en descarga todos los archivos, una vez culminado
+- **[86:36]** el proceso de sometimiento el editor revisará la notificación de su envío de la plataforma
+- **[86:42]** o jota ese, es importante que usted con investigador despeda la respuesta de aceptación
+- **[86:49]** para su revisión doble cielo, esto se notificará a su correo electrónico registrado y mediante
+- **[86:58]** la sección revisión de la plataforma o jota ese, listo como ustedes pudieron observar en este video
+- **[87:14]** esta revista de Perú, esta revista de Perú sobre temas de ingeniería, menciona paso a paso
+- **[87:26]** y de hecho es un video cargado de esta revista, menciona paso a paso cómo hacer el envío
+- **[87:34]** de la revista del artículo, entonces ahí le iba diciendo este como, primero, lo que hace,
+- **[87:43]** no cierto o iniciar sesión, con su oricontras señas y luego ir poniendo todo lo que se
+- **[87:49]** entítulo para la brazclave y seguir los 5, 6 pasos que menciona la revista, para hacer
+- **[87:55]** esto usted tiene que tenería el artículo en el formato porque por ahí en paso le dice
+- **[88:01]** carga el artículo, carga el artículo, entonces eso es de lo carga y lo demás lo va
+- **[88:07]** cargando según el artículo, ingresa el título copia del humor, digamos así va poniendo
+- **[88:14]** en la página, habría una parte que decía y no se si habrá preguntas del video habría una parte
+- **[88:21]** que decir ingresa a los co-autores, por lo general el autor es el que va primero en un artículo,
+- **[88:29]** es el primerito que consta que se ve en el artículo y los que les siguen son co-autores, quiere decir
+- **[88:38]** que hicieron también el trabajo, pero quien se lleva la mayoría de créditos es el primer
+- **[88:46]** autor, porque fue el mentor, porque fue el que hizo el desarrollo, fue el que hizo revisiones y hizo
+- **[88:54]** co-rexiones etcétera, pues ahí, si todos hicieron todo, no habría que dudarlo un poco porque
+- **[89:02]** uno siempre alguien que lideró entonces, el la investigación que va como primera autor, el resto
+- **[89:10]** co-autores significa que también son autores, por lo que decía, agrega más co-autores, entonces agrega
+- **[89:16]** a las nobre, el ors y agregaba son poco más de cosas, significa que también son autores pero
+- **[89:23]** que no van primer, no significa que sea menos o que no se les amerite créditos, no, es simplemente que
+- **[89:33]** que la redista sabe quién fue el primer autor y quienes les siguen co-autores, y el último
+- **[89:40]** por lo general es el autor de correspondencia, y que es el que decía con el que se comunica
+- **[89:47]** la revista, pero que a la final de cuentas, a veces es el que tiene más peso, el autor
+- **[89:57]** de correspondencia, a veces es el profesor, el tutor, el director de PSYS, cuando una pieza
+- **[90:06]** escribieron artículo es bueno empezar a escribir con alguien que ya hay escrito, en el hábito
+- **[90:13]** académico estamos hablando de los profesores, de los tutores de Texas, quienes ya tienen un
+- **[90:20]** camino en cuanto a lo que es escritor y publicación de artículos, y que por ejemplo, si el autor
+- **[90:26]** de correspondencia es este profesor que suele publicar mucho en esta revista, le en que llega
+- **[90:33]** un artículo de este profesor dice en allá el profesor le conocemos, está bien, pero ahora viene
+- **[90:38]** con más co-autores o con más autores, que probablemente sean ustedes como estudiantes y que
+- **[90:45]** les ha padre in el artículo, no sé si me explico, se ha cuando oscricuan, empiezan a escribir
+- **[90:51]** un artículo de la mano con un profesor, por ejemplo, como que este profesor que ya es
+- **[90:57]** escrito a Padre Inna, que significa que como ya le han aceptado el profesor artículo
+- **[91:04]** antes, es me probable que ven a nos artículos bien, bien escrito, se mueve un formato,
+- **[91:11]** a que los seditores de esa revista no conozcan nadie de los autores, y diga un, pues
+- **[91:18]** que dudamos, hay que ver si lo hicieron bien, revice todo, al editor le dicen, revice
+- **[91:25]** todo, no sé si me explique, alguna pregunta por favor del vídeo, no, bueno, la parte antes
+- **[91:42]** de malas conclusiones, y voy a hacer la parte práctica que les mencionaba, vamos a
+- **[91:49]** ser una revista que encontré que está indexada en la tindex, en cielo, es regional, para
+- **[92:04]** que ustedes ya van acercándose un poco a cómo es el proceso de real, si es que ya no tiene
+- **[92:12]** han tenido esta experiencia antes de publicar, entonces por ejemplo, encontré aquí esta
+- **[92:18]** revista, entiendo si se está compartiendo, se llama Take Nura, es de la Universidad
+- **[92:28]** Distrito Francisco José de Caldas, es en Colombia, en esta página, mi rey me explica
+- **[92:42]** al rapido que es la revista, dice es una publicación institucional de la facultad de tecnología,
+- **[92:50]** es un periodo trimestreal, para 3 meses saca una nueva edición, en que meses se publica,
+- **[92:59]** desde cuando está, y qué áreas temáticas, mire, dice está enfocadas en avance y desarrollo
+- **[93:05]** tecnológico, esta un poco general pero ya me dice avance, si desarrollo tecnológico, y tranquilamente
+- **[93:14]** desarrolló de software pueden traer en cómo desarrollo tecnológico, dentro del campo de la
+- **[93:20]** ingeniería aplicada a la sociedad de la cultura, entonces digamos que es una revista, miren,
+- **[93:28]** ¿qué dice aquí? la revista pública, únicamente artículos, investigación científica y tecnológica,
+- **[93:36]** de revisión sistemática y escepcionalmente de reflexión, o sea que también si usted dice
+- **[93:46]** no, yo voy a hacer una solo revisión bibliográfica de una metodología, sí le pubica,
+- **[93:51]** si le pubica, de desarrollo y de revisión bibliográfica, se cuáran que hablábamos de dos títulos,
+- **[93:58]** y escepcionalmente de reflexión, dice así, porque porque es más técnica, ¿no? entonces
+- **[94:06]** a esta LSSN, que me permite saber toda la revista, tiene que tener su ESSN, o su ESSN digital
+- **[94:18]** electrónico, entonces se llama ESSSN, en lo que se preso, los otros digital tienen ese doy y en
+- **[94:30]** la periódicidad, de la área, bueno, entonces ya está aquí todo, miren, ¿qué artículos
+- **[94:36]** han publicado? por ejemplo dice, siempre empieza con la nota del editor, dice sistema de recogida
+- **[94:45]** de papel de reciclaje y despacho de paquetes en interiores usando robot móvil, deligencia
+- **[94:53]** artificial aplicada a un sistema de gestión educativa mediante camins, análisis de texto y
+- **[94:59]** análisis de sentimientos, diseño de un triturador de material orgánico o implementación
+- **[95:05]** de un prototipo escala, y me, y así, acá hay artículos de revisión, de desarrollo tecnológico
+- **[95:13]** de máquinas para producir filamentos 3D, abajo se hacen la seguridad de sistemas en
+- **[95:21]** bebidos, ahí está, entonces este sería una revista que ustedes pudiesen optar para publicar,
+- **[95:30]** ¿qué necesito primero saber es pertinente? sí, porque habla sobre desarrollo y revición
+- **[95:35]** sistemática, entonces puedo publicar, ahora me voy a donde, a la, al formato, entonces por aquí
+- **[95:45]** musco acerca de miren aquí está acerca de, normas para autores, le damos clic en un
+- **[95:51]** normas para autores y ahí les dice bueno, los autores tienen que tener todo esta lista de
+- **[95:57]** comprobación para los invíos, al juntar la carta de presentación, la accesión de derecho,
+- **[96:03]** se formato, la plantilla de gór, en este caso la guía dice que usa para la situación normas
+- **[96:14]** apas, no sé si se está viendo, normas y triplea perdón, aquí está, debe citar en y triplea,
+- **[96:21]** aquí le va diciendo miren, todos los autores tienen que tener orgs y, tata, tata, tata,
+- **[96:28]** esto aquí hablado de la guía, dice, si no soya, de igualmente declarar el uso, si a
+- **[96:37]** dirigenciado la declaración de uso deía generativa en el último apartado, antes de las referencias,
+- **[96:45]** ponga lo, use la guía para hacer tal cosa y si no lo uso, igualmente ponga lo, declaré lo,
+- **[96:52]** y así viene que usted cumplir con los requisitos que le dice esta revista y finalmente por acá
+- **[96:59]** está el humor, por aquí dice la plantilla de goraquista, le damos clica aquí a la plantilla
+- **[97:07]** de gora o de látex, si maneja en esta herramienta, compartamos el humor, déjame comparto
+- **[97:17]** que el humor que se descargo, entonces tiene un encabezado propio de la revista, en este
+- **[97:44]** caso de la universidad, todo esto corresponde a la parti inicial a la revista, lo podéis
+- **[97:52]** ser título del idioma, aquí ustedes tienen que escribir su título, en tal cual como
+- **[97:59]** está ahí, no cambiarle formatos nada, ya le deja listo para que usted ponga el título
+- **[98:05]** de su artículo, luego acabajo en letras como que son reedas o plomas lo ponen inglés
+- **[98:13]** y así usted es uno va cambiando a todo uno entonces aquí usted empieza poniendo como usted
+- **[98:18]** se haya, yo me llamas y sus anajas harías de siempre y uno y aquí me toca poner mi orsid y
+- **[98:30]** así el autor dos y el autor tres, por lo general este autor tres es el de correspondencia que
+- **[98:37]** va luz, la fecha de la recepción que esto no, esto le deja para que le dan y ellos porque
+- **[98:42]** usted no, no, no sabéis, como sitar en y triple aquí le dice como sitar y bueno acá
+- **[98:50]** ve la abstract, primero el abstract y luego resumen en mire, a veces ponen primero el abstract
+- **[98:57]** en inglés para que si indexe y lo lean en todo el mundo, entonces en el contexto ponen
+- **[99:03]** el contexto en inglés, los objetivos, la metodología, los resultados, las conclusiones,
+- **[99:11]** los quibor, o palabras que ya recé que está doble para foli, forma si está doble para
+- **[99:18]** que sí, entonces tal cual como está luego acá el resumen en español lo mismo, no?
+- **[99:25]** Así van llenando, van llenando aquí una biografía corta mire, de los tres autores, una biografía
+- **[99:33]** corta con su email, entonces aquí, por ejemplo, están diciendo, así, no, no, no, no,
+- **[99:43]** bien para uno en su sana, entonces esa zona hay Matei, como tsi, que ni
+- **[99:54]** por mat que, y así no, o se van contando toda la en la... una dos gle lined ho una linea
+- **[100:02]** son una línea de biografía del segundo autor y del tercer autor con su correr con su
+- **[100:08]** su correo que sea institucional. Van avanzando, entonces aquí pueden
+- **[100:16]** como un encabezado el título original con los autores y acá y empiezan
+- **[100:23]** con la introducción. Entonces empiezan a escribir aquí lo que es la
+- **[100:28]** introducción si erro y encabezadra aquí. Entonces empiezan a
+- **[100:32]** escribir la introducción. Me está con estas letras rojas, pues se
+- **[100:35]** queda ahí la introducción luego va a la metodología se va a
+- **[100:43]** primer nivel según la nivel como queda la tabla. Un ejemplo de cómo que
+- **[100:49]** debe quedar las tablas. Un ejemplo como debe quedar las figuras
+- **[100:56]** centradas acá viene a la parte de los presentados, la parte de las
+- **[101:02]** conclusiones y la referencia en IEEE.
+- **[101:06]** Es verdad, referencia, referencia, si miren, no son una ni dos
+- **[101:15]** y termina. Una vez que termina de completar el formato, tienen ya
+- **[101:22]** listo el artículo para enviar a la revista. Aquí finalizamos esta
+- **[101:31]** sinatura con este formato, entonces la tarea para esta semana es que en
+- **[101:38]** el grupo se va a elegir una revista y van a descargarse el formato y lo
+- **[101:43]** van a poner en este formato. Así como les mostreo y en aquí en el
+- **[101:48]** video. Y eso lo sube que pueden aprovechar ahí algunos ojo con esto,
+- **[101:55]** pueden aprovechar algunos autores para subir el artículo en grupo porque
+- **[101:59]** no me lo subieron, solo subieron conclusiones. Pues aprovechan no para
+- **[102:04]** subir aquí ya en un formato. La revista no les voy a dar yo. La
+- **[102:08]** revista ustedes tienen que buscarla y la que se adapte mejor. Si ustedes me
+- **[102:12]** dicen, y en general, esa revista me sirvió, veo que es bueno esta
+- **[102:15]** revista se llama Teknura. Yo quiero. Uselo, Usela, ahí está el
+- **[102:21]** formato, ahí está la página. Uselse este formato si es de su, si es
+- **[102:28]** pertinente a su trabajo. Si no, busque se otro descargar el formato y
+- **[102:33]** ponga lo en ese formato. Y eso me va a subir como trabajo para
+- **[102:38]** esta última semana. Y eso es lo que voy a explicar que a continuación en la
+- **[102:46]** de positiva. Ya vemos las conclusiones y explico el trabajo que ya
+- **[103:05]** ya les mencioné de que va. Hemos visto entonces en, en las instrucciones
+- **[103:13]** editoriales orientan la preparación del artículo y permite verificar que
+- **[103:17]** su contenido formato y documentación sean compatibles con la revista. La
+- **[103:22]** elección de la revista exige a comprobar pertinencia y eso lo hace cada
+- **[103:28]** grupo o cada autor. Processo editorial e indexación en fuentes verificables no
+- **[103:34]** basta con la publicidad del tercero, es que porque mi compañero, mi amigo, mi
+- **[103:39]** conocido público en esa revista, yo también publico ahí no, no siempre es
+- **[103:43]** te da, porque porque depende del tema de su artículo. Para trabajo,
+- **[103:51]** ingeniería de software la descripción metodológica los datos, el entorno de
+- **[103:55]** ejecución y las referencias deben sostener la transparencia, es decir,
+- **[104:00]** cargar código, cargar este herramientas, data sets, datos y cargar los
+- **[104:12]** aniexos de las encuestas, de las entrevistas, etcétera. El envío editorial
+- **[104:20]** comprende preparación, registro, verificación, evaluación y comunicación de
+- **[104:26]** las decisiones. Aquí le comunican al autor de corresponde, cada revista establece
+- **[104:33]** sus propias reglas y plazos. La revista por pares busca valorar la
+- **[104:39]** pertinencia y solidez del manuscrito, responder observaciones y requiere
+- **[104:44]** constificar cambios, si es que lo subiera y conservar la traza vida de las
+- **[104:50]** versias. Y esto es lo que tienen como actividad tres entregar este
+- **[104:58]** borrador. Yo le sigo conservando el formato a sea, por qué? Porque han venido
+- **[105:05]** trabajando así. Pero por ejemplo el caso que les di es en formato
+- **[105:08]** triple, pero como digo con la tecnología ahora se va a ser muy fácil que
+- **[105:12]** camin de un estilo otro estilo. Entonces la tarea para esta semana es pues
+- **[105:21]** colocar el borrador que ya tiene en un formato de una revista en donde ustedes
+- **[105:28]** van a poner ahí o sea, o de hecho en el formato mismo sale, el link de la revista.
+- **[105:34]** Si el formato no lo tiene, ni usted lo pone, en la que yo les mostré arriba
+- **[105:38]** estar el link de la revista de tal manera que yo le doy clic y veo que la
+- **[105:42]** revista existe, no, o qué es la vida, o sea. Para comprobar que efectivamente
+- **[105:48]** de esa revista se han descargado el formato y ustedes lo ha
+- **[105:52]** acoplado a ese formato. Ahí, ahí, ahí termina esta simulatura porque ya
+- **[105:57]** estaría listo el artículo para ser enviado. Obviamente que a este borrador
+- **[106:04]** ustedes lo tienen pues siguió una revición es de su tutor, de su director de
+- **[106:11]** tesis, de sus compañeros y dijeron esta listo y ahora si lo ponemos en el
+- **[106:17]** formato y le enviamos. Entonces como les explique aquí en clases, ese sería ya el
+- **[106:24]** último paso para esta de cierre ya para esta simulatura. Y entregarlo eso como
+- **[106:37]** evidencia en el blavo para esta simulatura. Preguntas por favor, no está claro que
+- **[106:56]** en listo. Y eso entonces ya indicarlo de la evaluación
+- **[107:06]** parcial que se abileterá exactamente a las 8 y 40 de hoy, 8 40 de la noche se
+- **[107:15]** abilita la evaluación del segundo parcial que estará abilitada durante 24 horas.
+- **[107:25]** Sí, por favor no descuidarse y yo sé que pasa y yo sé que ustedes tienen sus
+- **[107:32]** obligaciones, sus trabajos y siempre sucede que mañana después de la
+- **[107:38]** noche media o ya les doy paso. Al día miércoles recién me dicen profesora no puedo
+- **[107:46]** ingresar porque estaba trabajando a mi ícteme de la prueba. Yo sé que se puede habilitar
+- **[107:52]** antes de subir notas pero por favor procure procure, procure dar en las 24 horas
+- **[108:01]** que está habilitar del examin. No se descuile, sabe que está en semana de pruebas en semana de
+- **[108:07]** evaluaciones. Entonces si se resulta un poco difícil decirme al viguel a la prueba no o
+- **[108:14]** os tuve tan ocupado que no lo puede hacer, o sea, procuremos por favor dar la prueba en
+- **[108:20]** este 24 horas que se abilita el examin. Adelante Roberto Roberto Carlos.
+- **[108:27]** Buenas noches de genera, solamente quería hacerle una consultita respecto a una nota
+- **[108:32]** que no refleja, ya que soy igual del grupo 9 y ellos tienen la nota y yo no sé si me
+- **[108:39]** podría ayudarme por favor. Sí, ya justamente con esto que estoy acabando pues ya del doy
+- **[108:46]** paso también a ver el revisar notas que tenía cremlando rogul y en este caso usted
+- **[108:51]** Roberto Carlos que me dice alguna novedad con las notas que incluso fuera de clase nos
+- **[108:58]** podemos también quedar realizando. No hay problema, ya la redizamos. Y en finalizamos ya
+- **[109:06]** esta parte de la presentación con la actividad 5 la lectura guiada sobre lo que son criterios o
+- **[109:13]** instrucciones para los autores en redistas indexadas y que usted puede desarrollar a esta
+- **[109:18]** competencia de gestionar fuentes y de lectura académica en cuanto a la escritura de artículo científicos.
+- **[109:26]** No requieren entrega y pues claro ya no habrá una siguiente sesión pero quedará el la comprensión
+- **[109:35]** de este tema en la actividad 8 que es la que le quedaría por subir como grupo no y dejo la bibliografía
+- **[109:44]** básica pues que hemos usado durante esta esta sinatura tanto acá como es básica de ricar
+- **[109:52]** va al saldiva como también la complementaria. Ahí finalizamos esta sesión de clases y me quedó
+- **[110:02]** con el tema de las notas de algunos estudiantes que tenían algún observación. Entonces en piezo
+- **[110:13]** con Fernando Raul que había que realizarle en la plataforma verdad. No es la ingresión.
+- **[110:22]** Ya, perfecto. Sin no creo que vieron inquietudes de los temas que que revisamos ya me voy a la plataforma
+- **[110:37]** a revisarle y semana 6 me dijo Fernando ya Fernando las semanas 6 ha sido de hacer unos ejemplos
+- **[111:08]** de hecho son 13 ejemplos que en clases les plantea y que ustedes tenían que re adaptar la
+- **[111:19]** sección de discusión y conclusiones en base a los ejemplos presentados. Veamos el caso de Castro
+- **[111:27]** Fernando. Castro Fernando, aquí está Fernando Raul Castro no resulta la tarea sin abrir la tarea.
+- **[111:44]** Por eso tiene cero Fernando. Sí, yo hice la tarea pero no sé por qué no usted no le ha pasado
+- **[111:51]** contado porque si me acuerdo fue el deber que no era de hacer en grupo si no era de hacer individuole.
+- **[111:57]** Sí, individual. Entonces no, por eso no sé por qué no se ha apuntado porque si le acuerdo la tarea
+- **[112:05]** y le acuerdo a todos los ejemplos que estaban ahí que eran tres. Entonces no se hay allí como
+- **[112:11]** como podemos hacer como puede ayudar porque no sé por qué no se ha contado y si le
+- **[112:16]** visé la tarea. Y de hecho le comento que usted es el único que no tiene todos los demás en
+- **[112:22]** entrega. Aquí estoy revisando todos tienen no todos los demás. Cuando ve, nosotros siempre estamos pendiente
+- **[112:34]** de hacermos a cuerdos de su pila tarea y todo y sí se me me sorprendí que no tengo eso tarea.
+- **[112:41]** Pero sí verifico que no está aljuntonada. Sí, sí, sí, siempre yo en la hasta donde me deja en
+- **[112:47]** re la plataforma entre y veo que es como que no estaba la tarea subida no hay nada.
+- **[112:53]** Y sabe que también otro otro aspecto que le doy aquí dice sin abrir. O sea como que o sea le
+- **[113:01]** cuento lo que el sistema me reflecte yo yo veo y califico en base a lo que en insisten está cargado.
+- **[113:08]** Entonces aquí dice sin abrir y con retraso porque hay hay ocasiones en las que los estudiantes
+- **[113:15]** pues lo abre y efectivamente ya se ha acabado el tiempo y ya no lograron subir. Entonces dice a
+- **[113:22]** abierto con retraso y ya no lo pude un subir. Pero en el estudio dice sin abrir con retraso.
+- **[113:30]** Medante en ver a mí de que no lo abrió que nunca mirirá tarea. Nunca abrir la tarea y por lo tanto nunca
+- **[113:37]** la cargado. Eso es lo que puedo leer. De hecho si quiere le comparto la pantalla porque no es lo que
+- **[113:43]** es difícil porque sí eso debe salir en el sistema, pero no yo he estado pendiente de las tarea
+- **[113:50]** y como vamos a aprender en la parte de derecha no sale todo lo listado de tarea que tenemos para
+- **[113:56]** recordar las fechas. No sé yo de ahí se ingresar directo las tarea pero no sé por qué y es el caso
+- **[114:02]** son en su material y es la budica tarea que no está en lo subir. Y él le diré Fernando. Y como puedes
+- **[114:09]** dar la que para ayudas. Para ayudarle a usted porque todos los demás subieron y ninguno tiene
+- **[114:16]** más cero que para que usted, todos los demás este organizando y todos tienen entregado. O sea que le
+- **[114:27]** puedo decir hasta mañana hay plazo para subir en el sistema en las notas. No sé si le puede
+- **[114:35]** activar la tarea para subirle hasta digo que se la es donde la noche dio la noche y ingreso y su
+- **[114:41]** vuelvo en el documento. Pero o sea que jostificación le ponemos Fernando porque es que no sé que
+- **[114:50]** nos va a quedarle porque si es todo el pendiente de la tarea no puedo decir de estudio en enfermo
+- **[114:55]** o en el privé de viaje en el paso al ven el trabajo porque si es todo el pendiente de las tarea.
+- **[115:00]** Claro, claro, o sea le entienda y creo también me entiende a mí que no tengo a inada
+- **[115:08]** clarificar porque no veo nada, no se cargado nada, o sea lo que puedo hacer es darle unos minutos
+- **[115:15]** para que cargue este momento a la tarea. Así le podría ayudar. Ya porque siempre que ya la tiene
+- **[115:22]** los de hecha, ¿no? Entonces aquí le agregó una excepción hoy tía estamos catores. Lo que pasa también
+- **[115:41]** este Fernando y si le pide que me llude porque cuando hago esto yo ya paso yo ya pasé el promedio. Luego
+- **[115:51]** me olvido de que usted volve a cargar y se queda con el promediente de hora. Entonces le hago me dice pero
+- **[115:56]** yo si le subí ustedes y me abilitó claro lo que pasa que yo ya pasé la nota y a la abril en nuevamente
+- **[116:03]** estoy al espera de que suba no suba. Entonces cuando ya suba dice me, a dice me diga me ingeneda y
+- **[116:09]** ya está cargado. Así le califico y le cambio la nota en el sistema. Si no esto no me abiza, me explico que no me
+- **[116:18]** cuesta. Si no no me abiza esto y yo me quedo, pues con usted se queda con la nota anterior.
+- **[116:25]** ¿Apartenemos 20? ¿Le parece hasta el 21 horas? Sí, sí, por favor. Ya lo subé y me abiza por algún medio
+- **[116:37]** o si creo que les he dado hasta el mismo número de celular. Sí, para que me voy para. Entonces
+- **[116:43]** usted me abiza que ya está ese momento le cambio si no se queda con la nota anterior si no me abiza.
+- **[116:50]** ¿Es el que termina en 32 de los tres un número verdad? Creo que sí, sí.
+- **[116:56]** Ya, sí, pero si yo ya está, a la pese que está ya para que les uno lo he besado.
+- **[117:06]** ¿Y en más? ¿Roberto Carlos? Sí, que tengo un comienete en la semana cuatro.
+- **[117:15]** Y claro, diga mí. Ahí no refleja ninguna nota, pero si está subido el documento, no sé si me puede darme revisando.
+- **[117:23]** Porque somos grupos nuevas. Y a usted, claro, lo que pasa es que nuestro abajo se califica, por eso yo
+- **[117:30]** pedí que todos suban su trabajo. Entonces, está bien lo del grupo, pero a cada uno se les califica
+- **[117:40]** en la plataforma. ¿Usted Roberto Carlos que ha pedido es? ¿Paché corcos?
+- **[117:49]** Paché con. A ver aquí estoy en la actividad cuatro. Ahí está. ¿Roberto Carlos? Paché corcos,
+- **[118:02]** sin abrir la actividad con retraso, por eso tiene un cero.
+- **[118:09]** Enge esa tarea, si la hicimos, pero no subido al, al, al, al braco, no sé si hay la posibilidad de subirla,
+- **[118:17]** porque hicimos rupales, así era esa tarea grupad. ¿Y por qué no subió Roberto?
+- **[118:24]** Lo que pasa como ya tenemos nosotros en grupo y vamos subiendo las tarea, y en ese, en ese que subimos,
+- **[118:32]** si la ha pasado por alto esa tarea y queñera. A ver, de la misma manera, hasta las 21 horas de hoy,
+- **[118:44]** por favor, y a vista. Por avisarme, si no se quedan con el cero, si no me avisan que la cargaron.
+- **[118:53]** Avíse que no. Sí, avíse y me avés de nuevo. Hoy es 14 de diciembre, hasta las 21 horas,
+- **[119:04]** argar el trabajo. Ya, ahí está, habilitado Roberto para que lo subo.
+- **[119:15]** Gracias, Virginia. ¿Y más?
+- **[119:21]** Y en general, como está buenas noches. Sí, yo tengo una novedad con la tarea de la semana 7.
+- **[119:30]** Les hicimos rupal, ahí están los compañeros que se han subido, pero yo por temas laborales, se me
+- **[119:37]** pasó, que aquí se subido y la fecha ya ha caducado a la tarea, entonces no, la, la, la, la, la,
+- **[119:42]** no sé si me puede, por favor, dlabilitarlo para subirla.
+- **[119:46]** En chica y esa? ¿Y por favor? Sí, bien esero, dice, sin abrir con retras,
+- **[119:53]** ya le ha Billy, ahora que no suceden este en el examen. Allo de meta,
+- **[119:57]** también porque claro, yo entiendo y les estoy ayudando. Pero ayudenme también, que no pase esto
+- **[120:02]** elevar la ciencia en parciach, porque por el trabajo y sus subilaciones que todos tenemos. Yo también
+- **[120:08]** las tengo, no van avanzada a la del exame, no sé si por favor, me refiero para todos, no sólo
+- **[120:20]** para usted, Wilson, dar la evaluación en las horas que están habilidades, luego se complica
+- **[120:28]** bastante habilidades el examen y sobre todo pasa de que se quedan con la nota anterior y
+- **[120:33]** ya subieron el nuevo trabajo y no se actualiza la nueva nota, y entonces es una cadena de...
+- **[120:41]** entonces ayúdenme por favor tanto la evaluación que ya se habiliten unos minutos en la fecha
+- **[120:49]** en la hora que es, debo de detener la evaluación porque ya me estoy clasando de la hora, vamos un inquito
+- **[120:54]** y ya
